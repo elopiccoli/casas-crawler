@@ -12,25 +12,6 @@ on:
       - "firebase.json"
       - ".github/workflows/deploy-firebase.yml"
   workflow_dispatch:
-    inputs:
-      operation:
-        description: "Filtrar publicaciones por operación"
-        required: true
-        type: choice
-        options:
-          - Todos
-          - Venta
-          - Alquiler
-      property_type:
-        description: "Filtrar publicaciones por tipo"
-        required: true
-        type: choice
-        options:
-          - Todos
-          - Casa
-          - Departamento
-          - Terreno
-          - Lote
   schedule:
     - cron: "0 10 * * *"
 
@@ -67,8 +48,7 @@ jobs:
       - name: Generar publicaciones
         if: github.event_name != 'push'
         env:
-          CRAWLER_OPERATION: ${{ inputs.operation }}
-          CRAWLER_PROPERTY_TYPE: ${{ inputs.property_type }}
+          CRAWLER_BASELINE_URL: https://casas-crawler.web.app/publicaciones.json
         run: npm run crawl:web
 
       - name: Conservar los resultados publicados al actualizar la interfaz

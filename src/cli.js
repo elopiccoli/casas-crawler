@@ -1,9 +1,11 @@
 #!/usr/bin/env node
 import path from "node:path";
+import { readFile } from "node:fs/promises";
 import { loadConfig } from "./config.js";
 import { crawlSources } from "./crawler.js";
 import { writeListingsWorkbook } from "./excel.js";
 import { writeListingsJson } from "./json.js";
+import { mergeListings, mergeSnapshots } from "./incremental.js";
 import { sleep } from "./utils.js";
 
 const args = parseArgs(process.argv.slice(2));
@@ -26,36 +28,37 @@ do {
 
 async function runOnce(configPath, outputPath) {
   const config = await loadConfig(configPath);
-  const operation = process.env.CRAWLER_OPERATION?.trim();
-  const propertyType = process.env.CRAWLER_PROPERTY_TYPE?.trim();
+  const jsonPath = args["json-output"] ? path.resolve(args["json-output"]) : "";
+  const saved = jsonPath
+    ? JSON.parse(await readFile(jsonPath, "utf8").catch((error) => {
+      if (error.code === "ENOENT") return '{"listings":[]}';
+      throw error;
+    }))
+    : { listings: [] };
+  const published = process.env.CRAWLER_BASELINE_URL
+    ? await fetch(process.env.CRAWLER_BASELINE_URL, {
+      cache: "no-store", signal: AbortSignal.timeout(60000)
+    }).then((response) => {
+      if (!response.ok) throw new Error(`No se pudieron cargar los resultados publicados: HTTP ${response.status}`);
+      return response.json();
+    })
+    : saved;
+  const previous = jsonPath ? mergeSnapshots(saved, published) : [];
 
-  config.filters ||= {};
-
-  if (operation && operation !== "Todos") {
-    config.filters.operation = operation;
-  } else if (operation === "Todos") {
-    delete config.filters.operation;
-  }
-
-  if (propertyType && propertyType !== "Todos") {
-    config.filters.propertyTypes = [propertyType];
-  } else if (propertyType === "Todos") {
-    delete config.filters.propertyTypes;
-  }
-
-
-  const listings = await crawlSources(config, {
+  const fresh = await crawlSources(config, {
     logger: (message) => console.log(message)
   });
+  const listings = jsonPath ? mergeListings(previous, fresh) : fresh;
+  if (jsonPath) console.log(`Nuevas/actualizadas: ${fresh.length}. Conservadas del historial: ${listings.length - fresh.length}.`);
 
   await writeListingsWorkbook(listings, outputPath, {
     ...(config.excel || {})
   });
-  if (args["json-output"]) {
-    await writeListingsJson(listings, path.resolve(args["json-output"]), config);
+  if (jsonPath) {
+    await writeListingsJson(listings, jsonPath, config);
   }
   console.log(`Exportadas ${listings.length} publicaciones a ${outputPath}`);
-  if (args["json-output"]) console.log(`JSON actualizado en ${path.resolve(args["json-output"])}`);
+  if (jsonPath) console.log(`JSON actualizado en ${jsonPath}`);
 }
 
 function parseArgs(argv) {

@@ -66,6 +66,49 @@ test("publishing local additions preserves live results and the newest version o
   assert.equal(merged.find(row=>row.url.endsWith("/1")).priceAmount, 100);
 });
 
+test("full web refresh keeps saved and published agencies when a source returns no listings", async () => {
+  const server = createServer((req, res) => {
+    res.setHeader("Content-Type", "application/json");
+    if (req.url === "/published") {
+      res.end(JSON.stringify({ listings: [{ inmobiliaria: "Published", link: "https://published.example/p/2", operacion: "Venta", fechaExtraccion: "2026-10-25" }] }));
+    } else {
+      res.statusCode = 404;
+      res.end("{}");
+    }
+  });
+  await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  const dir = await mkdtemp(path.join(tmpdir(), "casas-refresh-"));
+  try {
+    await mkdir(path.join(dir, "web"));
+    await writeFile(path.join(dir, "config.yml"), yaml.dump({
+      request: { timeoutMs: 1000, delayMs: 1 },
+      sources: [{ name: "Unavailable", startUrls: [`http://127.0.0.1:${server.address().port}/missing`], listingSelector: "a[href]" }]
+    }));
+    await writeFile(path.join(dir, "web/publicaciones.json"), JSON.stringify({
+      listings: [{ inmobiliaria: "Saved", link: "https://saved.example/p/1", operacion: "Venta", fechaExtraccion: "2026-10-26" }]
+    }));
+    const child = spawn(process.execPath, [fileURLToPath(new URL("../src/cli.js", import.meta.url)),
+      "--config", "config.yml", "--output", "outputs/publicaciones.xlsx", "--json-output", "web/publicaciones.json"], {
+      cwd: dir,
+      env: { ...process.env, CRAWLER_BASELINE_URL: `http://127.0.0.1:${server.address().port}/published` }
+    });
+    let output = "";
+    child.stdout.on("data", data => output += data);
+    child.stderr.on("data", data => output += data);
+    const code = await new Promise((resolve, reject) => {
+      child.on("error", reject);
+      child.on("close", resolve);
+    });
+    assert.equal(code, 0, output);
+    const payload = JSON.parse(await readFile(path.join(dir, "web/publicaciones.json"), "utf8"));
+    assert.equal(payload.count, 2);
+    assert.deepEqual(new Set(payload.listings.map(item => item.inmobiliaria)), new Set(["Saved", "Published"]));
+  } finally {
+    await new Promise(resolve => server.close(resolve));
+    await rm(dir, { recursive: true, force: true });
+  }
+});
+
 test("403 diagnostics explain the rejection and preservation of existing results", () => {
   const report = incrementalReport([{ name: "Bartolini" }], [], ["  Bartolini: listado https://example.com: HTTP 403 al descargar https://example.com"]);
   assert.equal(report.blocked, true);

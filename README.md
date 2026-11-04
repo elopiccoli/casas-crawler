@@ -94,6 +94,8 @@ El workflow `.github/workflows/deploy-firebase.yml` permite actualizar la web de
 - automaticamente todos los dias a las 10:00 UTC
 - al subir cambios de `web/` a `master`, publica los datos guardados sin ejecutar nuevamente el crawler.
 
+Cada corrida completa combina las fichas nuevas con el JSON guardado en GitHub y el ya publicado. Las fichas de una inmobiliaria que falle temporalmente siguen visibles con su fecha de extracción original. Operación, tipo y barrio se filtran desde la web, sin reducir el archivo publicado.
+
 Para que funcione, el repositorio de GitHub necesita el secret `FIREBASE_SERVICE_ACCOUNT` con el JSON de la cuenta de servicio autorizada a publicar en Firebase Hosting. El workflow usa un archivo temporal de credenciales y lo elimina al terminar. GitHub corre:
 
 ```powershell
