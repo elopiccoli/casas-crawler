@@ -46,13 +46,13 @@ jobs:
         run: npm test && npm run check
 
       - name: Generar publicaciones
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[full-crawl]')
         env:
           CRAWLER_BASELINE_URL: https://casas-crawler.web.app/publicaciones.json
         run: npm run crawl:web
 
       - name: Conservar los resultados publicados al actualizar la interfaz
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' && !contains(github.event.head_commit.message, '[full-crawl]')
         run: node scripts/sync_published.mjs
 
       - name: Publicar en Firebase Hosting
