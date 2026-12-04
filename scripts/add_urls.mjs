@@ -5,6 +5,7 @@ import { crawlSources } from "../src/crawler.js";
 import { writeListingsJson } from "../src/json.js";
 import { writeListingsWorkbook } from "../src/excel.js";
 import { parseUrls, planSources, mergeSnapshots, mergeListings, registerSources, incrementalReport } from "../src/incremental.js";
+import { matchesCatalogScope } from "../web/listing-filters.js";
 
 async function main() {
 const config = await loadConfig("config.yml");
@@ -20,10 +21,13 @@ const baseline = process.env.CRAWLER_BASELINE_URL
     return response.json();
   })
   : saved;
-const previous = mergeSnapshots(saved, baseline);
+const previous = mergeSnapshots(saved, baseline).filter(listing => matchesCatalogScope(listing, config.filters));
 console.log(`Se consultarán sólo ${sources.length} fuentes seleccionadas; se conservan ${previous.length} publicaciones.`);
 const messages = [];
-const crawled = await crawlSources({ ...config, sources }, { logger: message => { messages.push(message); console.log(message); } });
+const crawled = await crawlSources({ ...config, sources }, {
+  deferPriceFilter: true,
+  logger: message => { messages.push(message); console.log(message); }
+});
 const results = crawled.filter(item => item.title && (item.propertyType || item.address) && !item.issues?.some(issue => issue.startsWith("page:")));
 if (results.length !== crawled.length) console.log(`Se descartaron ${crawled.length - results.length} fichas sin datos suficientes o con errores de descarga.`);
 await mkdir("outputs", { recursive: true });
@@ -34,7 +38,7 @@ if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SU
 if (!results.length) throw new Error(report.blocked
   ? "HTTP 403: el sitio rechazó el acceso desde esta ejecución. No se extrajeron publicaciones ni se modificaron resultados. Revisá el resumen; si el sitio responde en tu computadora, usá npm run crawl:add -- URL."
   : "No se extrajeron publicaciones. Se conservan los resultados y fuentes anteriores. Revisá las URLs o los selectores de la nueva inmobiliaria.");
-const listings = mergeListings(previous, results);
+const listings = mergeListings(previous, results).filter(listing => matchesCatalogScope(listing, config.filters));
 const successful = sources.filter(source => results.some(item => item.sourceName === source.name));
 const extra = yaml.load(await readFile("config.extra.yml", "utf8"));
 await writeFile("config.extra.yml", yaml.dump(registerSources(extra, successful), { lineWidth: -1, noRefs: true }));

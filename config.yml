@@ -5,19 +5,29 @@ request:
 excel:
   sheetName: Publicaciones
 filters:
+  operation: Venta
   price:
     min: null
-    max: null
-    currency: null
+    max: 700000
+    currency: USD
+    requireKnown: true
   propertyTypes:
     - Casa
     - Chalet
-    - Departamento
-    - Terreno
-    - Lote
   city: Mar del Plata
-  neighborhoods: []
+  neighborhoods:
+    - Divino Rostro
+    - Loma de Stella Maris
+    - Stella Maris
+    - Los Troncos
+    - Playa Grande
+    - Güemes
 sources:
+  - name: Robles Casas & Campos
+    format: roblesCatalog
+    siteUrl: https://roblescasascampos.com/
+    startUrls:
+      - https://roblescasascampos.com/propiedades/catalogo
   - name: Russillo Asesores Inmobiliarios
     startUrls:
       - https://www.russilloinmobiliaria.com/Alquiler
@@ -1426,10 +1436,9 @@ sources:
       delayMs: 5000
   - name: Zamboni Propiedades
     startUrls:
-      - https://www.zambonipropiedades.com.ar/Alquiler
       - https://www.zambonipropiedades.com.ar/Venta
     pagination:
-      maxPages: 5
+      maxPages: 15
       pageParam: p
       firstPage: 2
       params:
@@ -1450,7 +1459,7 @@ sources:
       summary: '#descripcion, .property-description, .description'
     website: https://www.zambonipropiedades.com.ar/
     enabled: true
-    notes: Dominio correcto .com.ar verificado; catálogo Tokko de ventas y alquileres. Reemplaza la entrada antigua deshabilitada de zambonipropiedades.com.
+    notes: Catálogo Tokko de ventas con paginación verificada.
   - startUrls:
       - https://desantispropiedades.com.ar/venta
       - https://desantispropiedades.com.ar/alquiler
@@ -1678,6 +1687,7 @@ sources:
       rooms: ambientes
       areaM2: superficie
       summary: descripcion
+      images: imagenes
   - name: Scutella Propiedades
     startUrls:
       - https://scutellapropiedades.com.ar/casa-chalet-en-alquiler.html

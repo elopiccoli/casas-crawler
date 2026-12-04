@@ -1,6 +1,7 @@
 import * as cheerio from "cheerio";
 import { finalizeListing } from "./listing.js";
 import { matchesFilters, sleep } from "./utils.js";
+import { imageFromPropertyHtml } from "./property-images.js";
 
 export function adincoFields(property) {
   const counts = [property.garages, property.coveredGarages, property.semiCoveredGarages].filter(value=>value != null);
@@ -53,9 +54,12 @@ export async function crawlAdinco(source, requestConfig, globalFilters, logger) 
       try {
         const detail = await fetch(url, { signal: AbortSignal.timeout(requestConfig.timeoutMs || 20000) });
         if (!detail.ok) throw new Error(`HTTP ${detail.status} al descargar ${url}`);
-        const property = adincoPropertyFromHtml(await detail.text());
+        const html = await detail.text();
+        const property = adincoPropertyFromHtml(html);
         if (String(property.id) !== String(item.id)) throw new Error("La ficha no corresponde al inmueble solicitado");
-        const listing = finalizeListing(source.name, url, adincoFields(property));
+        const listing = finalizeListing(source.name, url, {
+          ...adincoFields(property), imageUrl: imageFromPropertyHtml(cheerio.load(html), url)
+        });
         if (matchesFilters(listing, filters)) listings.push(listing);
       } catch (error) { logger?.(`  ${source.name}: ficha ${url}: ${error.message}`); }
       await sleep(requestConfig.delayMs || 1000);

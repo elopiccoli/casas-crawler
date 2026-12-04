@@ -630,3 +630,23 @@ sources:
     startUrls:
       - https://www.beberinmobiliariacentro.com.ar/busqueda/
     notes: Catálogo público de la propia web (MediaCore/Tokko), consulta de búsqueda sin credenciales. Se conservan las operaciones, precios y medidas informadas por propiedad.
+  - name: Michalopulos Propiedades
+    website: https://www.michalopulosprop.com.ar/
+    startUrls:
+      - https://www.michalopulosprop.com.ar/Venta
+    pagination:
+      maxPages: 15
+      pageParam: p
+      firstPage: 2
+      params:
+        o: 2,2
+    listingSelector: a[href^='/p/']
+    publicationUrlRegex: /p/\d+
+    detailFields:
+      title: meta[property='og:title']::attr(content)
+      city: .slider-thumb::attr(alt)
+      address: .title-address
+      area: "#lista_superficies li:contains('Cubierta:'), #lista_superficies li:contains('Terreno:')"
+      propertyType: .ficha_detalle_item:has(b:contains('Tipo de Propiedad'))
+    preferConfiguredFields: true
+    skipJsonLdRooms: true

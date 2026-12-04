@@ -63,6 +63,16 @@ test("catalog fields respect explicit location, decimal prices and labeled areas
   assert.equal(finalizeListing("Robles", "https://agency.com/property", catalogFields({ ...item, web_price: false })).priceAmount, null);
 });
 
+test("the property catalog prefers its selected cover and skips floor plans", () => {
+  const photos = [
+    { image: "https://cdn.example/floor.jpg", is_blueprint: true, is_front_cover: true },
+    { image: "https://cdn.example/room.jpg" },
+    { image: "https://cdn.example/cover.jpg", is_front_cover: true }
+  ];
+  assert.equal(catalogFields({ photos }).imageUrl, "https://cdn.example/cover.jpg");
+  assert.equal(catalogFields({ photos: photos.slice(0, 1) }).imageUrl, "");
+});
+
 test("JSON-LD preserves currency and area units", () => {
   const html = `<script type="application/ld+json">{"@type":"House","name":"Casa","address":{"streetAddress":"Rawson 842","addressLocality":"Mar del Plata"},"offers":{"price":250000.5,"priceCurrency":"USD"},"floorSize":{"value":140,"unitCode":"MTK"}}</script>`;
   const listing = finalizeListing("Example", "https://agency.com/p/123", extractDetailListing(html, {}));

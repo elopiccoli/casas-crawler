@@ -1,5 +1,5 @@
 import * as cheerio from "cheerio";
-import { normalizeField } from "../web/property-fields.js";
+import { listingImageUrl, normalizeField } from "../web/property-fields.js";
 
 const slug = value => normalizeField(value).replace(/[^a-z0-9\s-]/g, "").trim().replace(/\s+/g, "-");
 
@@ -14,8 +14,10 @@ export function mardelCatalogFields(item) {
   const covered = pick("sup_cubierta") || pick("sup_oficina");
   const land = pick("sup_terreno");
   const currency = Number(item.moneda) === 1 ? "$" : Number(item.moneda) === 2 ? "USD" : "";
+  const image = item.imagen_principal;
   const fields = {
     title: item.titulo, address: [item.calle, item.numero].filter(Boolean).join(" "),
+    imageUrl: listingImageUrl(image, "https://api.mardelinmueble.com/uploads/inmuebles/thumbnails/"),
     city: item.ciudad, neighborhood: item.barrio_nombre,
     operation: item.tipo_operacion, propertyType: item.tipo_inmueble,
     roomsRaw: rooms > 0 ? String(rooms) : "",

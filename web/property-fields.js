@@ -2,6 +2,18 @@ export function normalizeField(value) {
   return String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 }
 
+export function listingImageUrl(value, baseUrl) {
+  if (typeof value !== "string" || !value.trim() || /^(?:#.*|null|undefined)$/i.test(value.trim())) return "";
+  try {
+    const url = new URL(value, baseUrl || undefined);
+    if (!["http:", "https:"].includes(url.protocol) || url.username || url.password) return "";
+    if (/(?:^|[\/_.-])(?:og-marca|logo|placeholder|sin[-_]?(?:foto|imagen)|no[-_]?image|spacer)(?:[\/_.-]|$)/i.test(url.pathname)) return "";
+    return url.href;
+  } catch {
+    return "";
+  }
+}
+
 export function urlPath(value) {
   try { return decodeURIComponent(new URL(value).pathname).replace(/[-_]/g, " "); }
   catch { return ""; }
@@ -24,10 +36,10 @@ export function operationFor(listing) {
 }
 
 const neighborhoods = [
-  ["Loma de Stella Maris", ["loma de stella maris", "lomas de stella maris", "loma stella maris"]],
+  ["Loma de Stella Maris", ["loma de stella maris", "lomas de stella maris", "loma stella maris", "lomas stella maris"]],
   ["Stella Maris", ["stella maris"]],
   ["Los Troncos", ["los troncos"]],
-  ["Guemes", ["guemes"]],
+  ["Güemes", ["guemes"]],
   ["Playa Grande", ["playa grande"]],
   ["Divino Rostro", ["divino rostro"]]
 ];
@@ -54,10 +66,11 @@ export function neighborhoodFor(listing) {
   const explicit = String(listing.neighborhood || listing.barrio || "").trim();
   if (explicit && explicit.length <= 80 && !/[<>@]/.test(explicit)) {
     if (/[|/;]/.test(explicit)) return "";
-    const canonical = neighborhoodIn(explicit);
-    if (canonical) return canonical;
-    if (neighborhoods.filter(([, aliases]) => aliases.some((a) => normalizeField(explicit).includes(a))).length > 1) return "";
-    return explicit.replace(/^(?:barrio|zona|localidad)(?:\s*:\s*|\s+)/i, "");
+    const name = explicit.replace(/^(?:barrio|zona|localidad)(?:\s*:\s*|\s+)/i, "")
+      .replace(/,\s*Mar del Plata$/i, "").replace(/\s+/g, " ");
+    const normalized = normalizeField(name).replace(/[-_]/g, " ");
+    const canonical = neighborhoods.find(([, aliases]) => aliases.includes(normalized));
+    return canonical?.[0] || name;
   }
   for (const value of [listing.address || listing.direccion, urlPath(listing.url || listing.link), listing.title || listing.titulo]) {
     const name = neighborhoodIn(value);
@@ -79,4 +92,10 @@ export function propertyTypeFor(value) {
   if (matches.length === 2 && matches.every(([name]) => ["Terreno", "Lote"].includes(name))) return "Lote";
   if (matches.length === 2 && matches.every(([name]) => ["Casa", "Chalet"].includes(name))) return "Chalet";
   return matches.length === 1 ? matches[0][0] : "";
+}
+
+export function listingPropertyType(item) {
+  return propertyTypeFor(item.propertyType || item.tipo)
+    || propertyTypeFor(urlPath(item.url || item.link))
+    || propertyTypeFor(item.title || item.titulo);
 }

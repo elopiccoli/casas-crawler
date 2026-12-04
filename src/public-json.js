@@ -1,4 +1,5 @@
 import { normalizeText } from './utils.js';
+import { firstImage } from './property-images.js';
 
 export function jsonValue(item, column) {
   return String(column || '').split('.').reduce((value, key) => value?.[key], item);
@@ -16,6 +17,8 @@ export function publicJsonFields(item, source) {
     fields.evidence[field] = {selector:`public catalog: ${column}`, value:fields[field]};
   };
   for(const field of ['title','address','city','neighborhood','propertyType','operation','summary']) put(field,read(field),columns[field]);
+  const images = read('images');
+  fields.imageUrl = firstImage(Array.isArray(images) ? images : [images], source.website);
   const rooms=Number(read('rooms'));
   if(rooms>0) put('roomsRaw',String(rooms),columns.rooms);
   if(read('parking')!=null) put('parkingRaw',typeof read('parking')==='boolean' ? read('parking')?'Con cochera':'Sin cochera' : read('parking'),columns.parking);

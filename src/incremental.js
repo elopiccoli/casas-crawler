@@ -1,4 +1,4 @@
-import { normalizeField } from "../web/property-fields.js";
+import { listingImageUrl, normalizeField } from "../web/property-fields.js";
 import { totalAreaFor } from "../web/listing-filters.js";
 
 const host = value => new URL(value).hostname.toLowerCase().replace(/^www\./, "");
@@ -55,6 +55,7 @@ export function importListings(payload) {
   }
   return payload.listings.map(item => ({
     sourceName: item.inmobiliaria, url: item.link, address: item.direccion, neighborhood: item.barrio,
+    imageUrl: Object.hasOwn(item, "fotoPortada") ? listingImageUrl(item.fotoPortada, item.link) || null : undefined,
     operation: item.operacion, propertyType: item.tipo, rooms: item.ambientes ?? null,
     parking: item.cochera || "No informado", areaM2: item.metros, areaKind: item.superficieTipo,
     totalAreaM2: totalAreaFor(item) ?? (Object.hasOwn(item, "metrosTotales") ? null : undefined),
@@ -79,10 +80,13 @@ export function mergeListings(previous, added) {
     const previous = merged.get(key);
     // Legacy snapshots do not carry this column. Preserve enrichment while
     // allowing a fresh extraction's explicit null to clear unavailable data.
-    merged.set(key, item.totalAreaM2 === undefined && previous?.totalAreaM2 != null
+    const enriched = item.totalAreaM2 === undefined && previous?.totalAreaM2 != null
       ? { ...item, totalAreaM2: previous.totalAreaM2,
         evidence: { ...item.evidence, totalAreaRaw: previous.evidence?.totalAreaRaw } }
-      : item);
+      : item;
+    merged.set(key, item.imageUrl === undefined && previous?.imageUrl
+      ? { ...enriched, imageUrl: previous.imageUrl }
+      : enriched);
   }
   return [...merged.values()];
 }

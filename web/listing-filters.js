@@ -1,4 +1,39 @@
-import { normalizeField, propertyTypeFor } from "./property-fields.js";
+import { listingPropertyType, neighborhoodFor, normalizeField, operationFor } from "./property-fields.js";
+
+export function matchesCatalogScope(item, { operation, neighborhoods, price, propertyTypes } = {}) {
+  if (!matchesPrice(item, price)) return false;
+  if (propertyTypes?.length) {
+    const type = normalizeField(listingPropertyType(item));
+    if (!type || !propertyTypes.some(name => normalizeField(name) === type)) return false;
+  }
+
+  const requested = normalizeField(operation);
+  if (requested && requested !== "todos") {
+    const actual = normalizeField(operationFor(item));
+    if (actual !== requested && !(actual === "venta / alquiler" && requested === "alquiler")) return false;
+  }
+
+  if (!neighborhoods?.length) return true;
+  const actual = normalizeField(neighborhoodFor(item));
+  return Boolean(actual) && neighborhoods.some(name => normalizeField(neighborhoodFor({ neighborhood: name })) === actual);
+}
+
+function matchesPrice(item, filter) {
+  if (!filter) return true;
+  const amount = item.priceAmount ?? item.precio;
+  const currency = normalizeCurrency(item.currency ?? item.moneda);
+  const numericAmount = Number(amount);
+  if (filter.requireKnown && (!Number.isFinite(numericAmount) || numericAmount <= 0 || !currency)) return false;
+  if (filter.currency && currency && currency !== normalizeCurrency(filter.currency)) return false;
+  if (amount == null) return true;
+  if (filter.min != null && numericAmount < Number(filter.min)) return false;
+  if (filter.max != null && numericAmount > Number(filter.max)) return false;
+  return true;
+}
+
+function normalizeCurrency(value) {
+  return String(value ?? "").trim().toUpperCase().replace(/^(?:US\$|U\$S|U\$D)$/, "USD");
+}
 
 export function totalAreaFor(item) {
   const value = Number(item.metrosTotales ?? (item.superficieTipo === "total" ? item.metros : null));
@@ -31,7 +66,5 @@ export function matchesParking(item, selected) {
 }
 
 export function matchesPropertyType(item, selected) {
-  if (!selected) return true;
-  const type = propertyTypeFor(item.tipo || item.titulo || item.link);
-  return selected === "Casa" ? ["Casa", "Chalet"].includes(type) : type === selected;
+  return !selected || listingPropertyType(item) === selected;
 }

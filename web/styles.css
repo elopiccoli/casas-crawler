@@ -192,6 +192,20 @@ select {
   gap: 10px;
 }
 
+.show-more {
+  margin: 14px auto 0;
+  padding: 10px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--accent-dark);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.show-more:not([hidden]) { display: block; }
+
 .listing {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -206,6 +220,19 @@ select {
   margin: 0 0 6px;
   font-size: 17px;
   overflow-wrap: anywhere;
+}
+
+.listing:has(.listing-cover) {
+  grid-template-columns: clamp(112px, 17vw, 176px) minmax(0, 1fr) auto;
+}
+
+.listing-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  background: var(--bg);
 }
 
 .meta {
@@ -254,9 +281,12 @@ select {
 
   .filters > label:first-child { grid-column: auto; }
 
-  .listing {
+  .listing,
+  .listing:has(.listing-cover) {
     grid-template-columns: 1fr;
   }
+
+  .listing-cover { aspect-ratio: 16 / 9; }
 
   .price,
   .open {

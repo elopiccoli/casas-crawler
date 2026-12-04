@@ -66,11 +66,17 @@ test("publishing local additions preserves live results and the newest version o
   assert.equal(merged.find(row=>row.url.endsWith("/1")).priceAmount, 100);
 });
 
-test("full web refresh keeps saved and published agencies when a source returns no listings", async () => {
+test("full web refresh keeps eligible history and removes listings whose price now exceeds the limit", async () => {
   const server = createServer((req, res) => {
     res.setHeader("Content-Type", "application/json");
     if (req.url === "/published") {
-      res.end(JSON.stringify({ listings: [{ inmobiliaria: "Published", link: "https://published.example/p/2", operacion: "Venta", fechaExtraccion: "2026-10-25" }] }));
+      res.end(JSON.stringify({ listings: [
+        { inmobiliaria: "Published", link: "https://published.example/p/2", operacion: "Venta", barrio: "Güemes", precio: 700000, moneda: "USD", fechaExtraccion: "2026-10-25" },
+        { inmobiliaria: "Outside", link: "https://published.example/p/3", operacion: "Venta", barrio: "Centro", precio: 300000, moneda: "USD" }
+      ] }));
+    } else if (req.url === "/p/5") {
+      res.setHeader("Content-Type", "text/html");
+      res.end('<h1>Casa en venta en Guemes</h1><span class="price">USD 750.000</span>');
     } else {
       res.statusCode = 404;
       res.end("{}");
@@ -78,14 +84,24 @@ test("full web refresh keeps saved and published agencies when a source returns 
   });
   await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
   const dir = await mkdtemp(path.join(tmpdir(), "casas-refresh-"));
+  const refreshedUrl = `http://127.0.0.1:${server.address().port}/p/5`;
+  const price = { max: 700000, currency: "USD", requireKnown: true };
   try {
     await mkdir(path.join(dir, "web"));
     await writeFile(path.join(dir, "config.yml"), yaml.dump({
       request: { timeoutMs: 1000, delayMs: 1 },
-      sources: [{ name: "Unavailable", startUrls: [`http://127.0.0.1:${server.address().port}/missing`], listingSelector: "a[href]" }]
+      filters: { operation: "Venta", neighborhoods: ["Güemes"], price },
+      sources: [
+        { name: "Unavailable", startUrls: [`http://127.0.0.1:${server.address().port}/missing`], listingSelector: "a[href]" },
+        { name: "Increased", detailUrls: [refreshedUrl], detailFields: { title: "h1", price: ".price" } }
+      ]
     }));
     await writeFile(path.join(dir, "web/publicaciones.json"), JSON.stringify({
-      listings: [{ inmobiliaria: "Saved", link: "https://saved.example/p/1", operacion: "Venta", fechaExtraccion: "2026-10-26" }]
+      listings: [
+        { inmobiliaria: "Saved", link: "https://saved.example/p/1", operacion: "Venta", barrio: "Guemes", precio: 500000, moneda: "USD", fechaExtraccion: "2026-10-26" },
+        { inmobiliaria: "Rental", link: "https://saved.example/p/4", operacion: "Alquiler", barrio: "Guemes", precio: 3000, moneda: "USD" },
+        { inmobiliaria: "Increased", link: refreshedUrl, operacion: "Venta", barrio: "Guemes", precio: 650000, moneda: "USD" }
+      ]
     }));
     const child = spawn(process.execPath, [fileURLToPath(new URL("../src/cli.js", import.meta.url)),
       "--config", "config.yml", "--output", "outputs/publicaciones.xlsx", "--json-output", "web/publicaciones.json"], {
@@ -102,6 +118,8 @@ test("full web refresh keeps saved and published agencies when a source returns 
     assert.equal(code, 0, output);
     const payload = JSON.parse(await readFile(path.join(dir, "web/publicaciones.json"), "utf8"));
     assert.equal(payload.count, 2);
+    assert.deepEqual(payload.neighborhoods, ["Güemes"]);
+    assert.deepEqual(payload.price, price);
     assert.deepEqual(new Set(payload.listings.map(item => item.inmobiliaria)), new Set(["Saved", "Published"]));
   } finally {
     await new Promise(resolve => server.close(resolve));

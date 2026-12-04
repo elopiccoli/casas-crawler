@@ -6,18 +6,58 @@ import { crawlSources, extractDetailListing } from "../src/crawler.js";
 import { finalizeListing } from "../src/listing.js";
 import { matchesFilters } from "../src/utils.js";
 
-test("active configuration includes apartment rentals and accepts peso prices", async () => {
+test("active configuration lists sales up to its published USD limit", async () => {
   const config = yaml.load(await readFile(new URL("../config.yml", import.meta.url), "utf8"));
-  assert.equal(config.filters.price.currency, null);
-  assert(config.filters.propertyTypes.includes("Departamento"));
-  assert(matchesFilters({ propertyType: "Departamento", title: "Departamento en alquiler en Mar del Plata", priceAmount: 406000, currency: "$" }, config.filters));
-  for (const source of config.sources.filter(s => s.enabled !== false)) {
-    if (source.startUrls.some(url => new URL(url).pathname === "/Venta")) {
-      assert(source.startUrls.some(url => new URL(url).pathname === "/Alquiler"), source.name);
-    }
+  assert.equal(config.filters.price.currency, "USD");
+  assert.deepEqual(config.filters.propertyTypes, ["Casa", "Chalet"]);
+  const listing = { propertyType: "Casa", city: "Mar del Plata", neighborhood: "Guemes", priceAmount: 700000, currency: "USD" };
+  assert(matchesFilters({ ...listing, operation: "Venta" }, config.filters));
+  assert(matchesFilters({ ...listing, operation: "Venta", propertyType: "Chalet" }, config.filters));
+  assert.equal(matchesFilters({ ...listing, operation: "Venta", propertyType: "Departamento" }, config.filters), false);
+  assert.equal(matchesFilters({ ...listing, operation: "Venta", priceAmount: 700001 }, config.filters), false);
+  assert.equal(matchesFilters({ ...listing, operation: "Venta", currency: "$" }, config.filters), false);
+  assert.equal(matchesFilters({ ...listing, operation: "Venta", priceAmount: null }, config.filters), false);
+  assert.equal(matchesFilters({ ...listing, operation: "Venta", currency: "" }, config.filters), false);
+  for (const operation of ["Alquiler", "Alquiler temporario", "Venta / Alquiler", ""]) {
+    assert.equal(matchesFilters({ ...listing, operation }, config.filters), false, operation);
   }
-  assert(!config.sources.some(s => /robles|pernice/i.test(s.name)));
-  assert.deepEqual(config.filters.neighborhoods, []);
+  assert(!config.sources.some(s => /pernice/i.test(s.name)));
+  assert(matchesFilters({ ...listing, operation: "Venta", neighborhood: "Lomas de Stella Maris" }, config.filters));
+  assert.equal(matchesFilters({ ...listing, operation: "Venta", neighborhood: "Centro" }, config.filters), false);
+});
+
+test("sale crawl skips known rental URLs and applies the neighborhood list to direct links", async () => {
+  const originalFetch = globalThis.fetch;
+  const visited = [];
+  globalThis.fetch = async value => {
+    const url = new URL(value);
+    visited.push(url.pathname + url.search);
+    switch (url.pathname) {
+      case "/": return new Response('<a href="/Venta">Venta</a><a href="/Alquiler">Alquiler</a>');
+      case "/Venta": return new Response('<a href="/p/1">Ficha</a><a href="/p/2-alquiler">Ficha</a><a href="/p/3">Ficha</a>');
+      case "/p/1": return new Response('<h1>Casa en venta</h1><p class="zone">Guemes</p>');
+      case "/p/3": return new Response('<h1>Casa en alquiler</h1><p class="zone">Guemes</p>');
+      case "/p/4": return new Response('<h1>Casa en venta</h1><p class="zone">Loma de Stella Maris</p>');
+      default: throw new Error(`Unexpected URL ${url}`);
+    }
+  };
+  try {
+    const listings = await crawlSources({
+      filters: { operation: "Venta", neighborhoods: ["Güemes", "Stella Maris"] },
+      request: { delayMs: 1 },
+      sources: [{
+        name: "Example",
+        startUrls: ["https://agency.com/", "https://agency.com/listing?purpose=rent"],
+        detailUrls: ["https://agency.com/p/4", "https://agency.com/p/5-alquiler"],
+        discoverCatalogs: true, listingSelector: "a[href]", publicationUrlRegex: "/p/",
+        detailFields: { title: "h1", neighborhood: ".zone" }
+      }]
+    });
+    assert.deepEqual(listings.map(item => item.url), ["https://agency.com/p/1"]);
+    assert.deepEqual(visited.sort(), ["/", "/Venta", "/p/1", "/p/3", "/p/4"]);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
 });
 
 test("a shared property URL preserves separate sale and rental prices from search context", async () => {

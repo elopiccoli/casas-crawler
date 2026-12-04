@@ -1,17 +1,20 @@
 import { listingHeading, listingType } from "./listing-format.js";
-import { neighborhoodFor, operationFor } from "./property-fields.js";
+import { listingImageUrl, neighborhoodFor, operationFor } from "./property-fields.js";
 import { roomOptions, matchesRooms } from "./room-filter.js";
-import { neighborhoodOptions, matchesNeighborhoods, matchesParking, matchesPropertyType, totalAreaFor, matchesMinimumTotalArea } from "./listing-filters.js";
+import { matchesCatalogScope, neighborhoodOptions, matchesNeighborhoods, matchesParking, matchesPropertyType, totalAreaFor, matchesMinimumTotalArea } from "./listing-filters.js";
 
+const pageSize = 36;
 const state = {
   listings: [],
-  filtered: []
+  filtered: [],
+  visibleCount: 0
 };
 
 const elements = {
   status: document.querySelector("#status"),
   resultCount: document.querySelector("#resultCount"),
   results: document.querySelector("#results"),
+  showMore: document.querySelector("#showMore"),
   empty: document.querySelector("#empty"),
   search: document.querySelector("#search"),
   maxPrice: document.querySelector("#maxPrice"),
@@ -21,7 +24,6 @@ const elements = {
   neighborhoodOptions: document.querySelector("#neighborhoodOptions"),
   clearNeighborhoods: document.querySelector("#clearNeighborhoods"),
   parking: document.querySelector("#parking"),
-  operation: document.querySelector("#operation"),
   propertyType: document.querySelector("#propertyType"),
   agency: document.querySelector("#agency"),
   roomsDropdown: document.querySelector("#roomsDropdown"),
@@ -37,10 +39,19 @@ async function init() {
     const response = await fetch("./publicaciones.json", { cache: "no-store" });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
+    if (!Array.isArray(data.listings)) throw new Error("Catálogo sin una lista de publicaciones");
 
-    state.listings = Array.isArray(data.listings) ? data.listings : [];
+    const neighborhoods = Array.isArray(data.neighborhoods) ? data.neighborhoods : [];
+    const listings = data.listings;
+    const price = data.price || {};
+    const propertyTypes = ["Casa", "Chalet"];
+    state.listings = listings.filter(item => matchesCatalogScope(item, { operation: "Venta", neighborhoods, price, propertyTypes }));
+    if (price.max != null) {
+      elements.maxPrice.max = price.max;
+      elements.maxPrice.placeholder = [price.currency, formatNumber(price.max)].filter(Boolean).join(" ");
+    }
     hydrateDerivedFields(state.listings);
-    populateNeighborhoods(state.listings);
+    populateNeighborhoods(state.listings, neighborhoods);
     populateAgencies(state.listings);
     populateRooms(state.listings);
     bindFilters();
@@ -49,12 +60,13 @@ async function init() {
     const generated = data.generatedAt ? formatDate(data.generatedAt) : "sin actualización todavía";
     elements.status.textContent = `Actualizado: ${generated}`;
   } catch (error) {
-    elements.status.textContent = "No se pudo cargar publicaciones.json";
-    elements.empty.hidden = false;
+    console.error("No se pudo cargar el catálogo", error);
+    elements.status.textContent = "No se pudieron cargar las publicaciones. Recargá la página para reintentar.";
   }
 }
 
 function bindFilters() {
+  elements.showMore.addEventListener("click", () => appendResults());
   elements.roomsOptions.addEventListener("change", () => {
     updateRoomsSummary();
     render();
@@ -92,7 +104,6 @@ function bindFilters() {
     elements.maxPrice,
     elements.minTotalArea,
     elements.parking,
-    elements.operation,
     elements.propertyType,
     elements.agency
   ]) {
@@ -130,8 +141,11 @@ function hydrateDerivedFields(listings) {
   }
 }
 
-function populateNeighborhoods(listings) {
-  for (const name of [...neighborhoodOptions(listings), "unknown"]) {
+function populateNeighborhoods(listings, configured) {
+  const options = configured.length
+    ? neighborhoodOptions(configured.map(barrio => ({ barrio: neighborhoodFor({ barrio }) })))
+    : [...neighborhoodOptions(listings), "unknown"];
+  for (const name of options) {
     const label = document.createElement("label");
     const input = document.createElement("input");
     input.type = "checkbox";
@@ -168,7 +182,6 @@ function render() {
   const maxPrice = Number(elements.maxPrice.value || 0);
   const neighborhoods = selectedNeighborhoods();
   const parking = elements.parking.value;
-  const operation = elements.operation.value;
   const propertyType = elements.propertyType.value;
   const agency = elements.agency.value;
   const rooms = selectedRooms();
@@ -179,7 +192,6 @@ function render() {
     if (agency && item.inmobiliaria !== agency) return false;
     if (!matchesNeighborhoods(item, neighborhoods)) return false;
     if (!matchesParking(item, parking)) return false;
-    if (operation && item.operacion !== operation && !(item.operacion === "Venta / Alquiler" && ["Venta", "Alquiler"].includes(operation))) return false;
     if (propertyType && !matchesPropertyType(item, propertyType)) return false;
     if (!matchesRooms(item, rooms)) return false;
     if (!matchesMinimumTotalArea(item, elements.minTotalArea.value)) return false;
@@ -189,7 +201,16 @@ function render() {
 
   elements.resultCount.textContent = state.filtered.length;
   elements.empty.hidden = state.filtered.length !== 0;
-  elements.results.replaceChildren(...state.filtered.map(createListingElement));
+  state.visibleCount = 0;
+  elements.results.replaceChildren();
+  appendResults();
+}
+
+function appendResults() {
+  const batch = state.filtered.slice(state.visibleCount, state.visibleCount + pageSize);
+  elements.results.append(...batch.map(createListingElement));
+  state.visibleCount += batch.length;
+  elements.showMore.hidden = state.visibleCount >= state.filtered.length;
 }
 
 function createListingElement(item) {
@@ -199,6 +220,19 @@ function createListingElement(item) {
   const details = document.createElement("div");
   const title = document.createElement("h2");
   title.textContent = listingHeading(item);
+
+  const coverUrl = listingImageUrl(item.fotoPortada, item.link);
+  if (coverUrl) {
+    const cover = document.createElement("img");
+    cover.className = "listing-cover";
+    cover.alt = `Foto de ${title.textContent}`;
+    cover.loading = "lazy";
+    cover.decoding = "async";
+    cover.referrerPolicy = "no-referrer";
+    cover.addEventListener("error", () => cover.remove(), { once: true });
+    cover.src = coverUrl;
+    article.append(cover);
+  }
 
   const meta = document.createElement("div");
   meta.className = "meta";

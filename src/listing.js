@@ -1,6 +1,6 @@
 import { normalizeText, parseArea, parsePrice, parseRooms } from "./utils.js";
 import { parkingFor } from "./parking.js";
-import { neighborhoodFor, operationFor, propertyTypeFor, urlPath } from "../web/property-fields.js";
+import { listingImageUrl, listingPropertyType, neighborhoodFor, operationFor, propertyTypeFor, urlPath } from "../web/property-fields.js";
 
 export function finalizeListing(sourceName, url, fields) {
   const price = fields.priceAmbiguous || fields.priceWithheld ? { amount: null, currency: "" } : parsePrice(fields.priceRaw);
@@ -9,6 +9,7 @@ export function finalizeListing(sourceName, url, fields) {
   const title = normalizeText(fields.title).length <= 200 ? normalizeText(fields.title) : "";
   const listing = {
     sourceName, url, address, title,
+    imageUrl: listingImageUrl(fields.imageUrl, url) || (fields.error ? undefined : null),
     summary: normalizeText(fields.summary),
     rooms: parseRooms(fields.roomsRaw) ?? parseRooms(title, true),
     parking: parkingFor(fields),
@@ -17,7 +18,7 @@ export function finalizeListing(sourceName, url, fields) {
     areaKind: /\btotal(?:es)?\b/i.test(fields.areaRaw) ? "total" : /\b(cubiert[oa]s?|construid[oa]s?)\b/i.test(fields.areaRaw) ? "cubierta" : /\bsemicubierta\b/i.test(fields.areaRaw) ? "semicubierta" : /\bdescubierta\b/i.test(fields.areaRaw) ? "descubierta" : /terreno/i.test(fields.areaRaw) ? "terreno" : "",
     priceAmount: price.amount > 0 ? price.amount : null,
     currency: price.currency,
-    propertyType: propertyTypeFor(fields.propertyType) || propertyTypeFor(urlPath(url)) || propertyTypeFor(title),
+    propertyType: listingPropertyType({ ...fields, url, title }),
     operation: operationFor({ ...fields, title, url }),
     neighborhood: neighborhoodFor({ ...fields, address, title, url }),
     city: normalizeText(fields.city),

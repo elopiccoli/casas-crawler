@@ -7,6 +7,7 @@ import { writeListingsWorkbook } from "./excel.js";
 import { writeListingsJson } from "./json.js";
 import { mergeListings, mergeSnapshots } from "./incremental.js";
 import { sleep } from "./utils.js";
+import { matchesCatalogScope } from "../web/listing-filters.js";
 
 const args = parseArgs(process.argv.slice(2));
 
@@ -43,13 +44,19 @@ async function runOnce(configPath, outputPath) {
       return response.json();
     })
     : saved;
-  const previous = jsonPath ? mergeSnapshots(saved, published) : [];
+  const previous = jsonPath
+    ? mergeSnapshots(saved, published)
+    : [];
 
   const fresh = await crawlSources(config, {
+    // Retain price changes until the merge so an old, cheaper price cannot survive.
+    deferPriceFilter: Boolean(jsonPath),
     logger: (message) => console.log(message)
   });
-  const listings = jsonPath ? mergeListings(previous, fresh) : fresh;
-  if (jsonPath) console.log(`Nuevas/actualizadas: ${fresh.length}. Conservadas del historial: ${listings.length - fresh.length}.`);
+  const listings = jsonPath
+    ? mergeListings(previous, fresh).filter(listing => matchesCatalogScope(listing, config.filters))
+    : fresh;
+  if (jsonPath) console.log(`Fichas consultadas: ${fresh.length}. Total dentro de los filtros: ${listings.length}.`);
 
   await writeListingsWorkbook(listings, outputPath, {
     ...(config.excel || {})

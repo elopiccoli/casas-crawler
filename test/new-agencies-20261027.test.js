@@ -26,8 +26,8 @@ test("Rodríguez-Amigo uses its Wasi detail fields instead of property types fro
 
 test("Moccia reads the property's city and category, keeping another locality out of MDP results", () => {
   const source = config.sources.find(s => s.name === "Moccia Inmobiliaria");
-  const html = `<h1 class="entry-title">Departamento dos ambientes</h1><span class="entry-category"><a>Departamento</a></span>
-    <ul class="trail-items"><li><a href="/categorias/ventas">Ventas</a></li></ul>
+  const html = `<h1 class="entry-title">Casa dos ambientes en Los Troncos</h1><span class="entry-category"><a>Casa</a></span>
+    <ul class="trail-items"><li><a href="/categorias/ventas">Ventas</a></li></ul><span class="cp_price">USD 125.000</span>
     <table><tr id="cp_city"><td class="listing-custom-field-value">Mar del Plata</td></tr>
     <tr id="cp_ambientes"><td class="listing-custom-field-value">2</td></tr></table>`;
   const url = "https://mocciainmobiliaria.com.ar/propiedades/departamento-dos-ambientes";

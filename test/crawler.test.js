@@ -87,7 +87,8 @@ test("matchesFilters supports property type, city and neighborhood filters", () 
 
   assert.equal(matchesFilters({
     propertyType: "Casa",
-    searchText: "Venta Casa en Mar del Plata zona Guemes"
+    city: "Mar del Plata",
+    neighborhood: "Guemes"
   }, filters), true);
 
   assert.equal(matchesFilters({

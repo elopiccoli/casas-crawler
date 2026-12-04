@@ -1,3 +1,5 @@
+import { matchesCatalogScope } from "../web/listing-filters.js";
+
 export function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
@@ -80,7 +82,8 @@ export function uniqueBy(items, keyFn) {
 }
 
 export function matchesFilters(listing, filters = {}) {
-  const priceFilter = filters.price || {};
+  if (!matchesCatalogScope(listing, filters)) return false;
+
   const text = normalizeForSearch(listing.searchText || [
     listing.address,
     listing.propertyType,
@@ -88,56 +91,9 @@ export function matchesFilters(listing, filters = {}) {
     listing.summary,
     listing.url
   ].join(" "));
-  const propertyText = normalizeForSearch(listing.propertyType || [
-    listing.title,
-    getUrlPath(listing.url)
-  ].join(" "));
-
-  if (filters.operation) {
-    const requested = normalizeForSearch(filters.operation);
-    const operation = normalizeForSearch(listing.operation);
-    if (requested !== "todos" && operation !== requested && !(operation === "venta / alquiler" && ["venta", "alquiler"].includes(requested))) return false;
-  }
-
-  if (priceFilter.currency && listing.currency && listing.currency !== normalizeCurrency(priceFilter.currency)) {
-    return false;
-  }
-
-  if (priceFilter.min != null && listing.priceAmount != null && listing.priceAmount < Number(priceFilter.min)) {
-    return false;
-  }
-
-  if (priceFilter.max != null && listing.priceAmount != null && listing.priceAmount > Number(priceFilter.max)) {
-    return false;
-  }
-
-  if (filters.propertyTypes?.length && !matchesAny(propertyText, filters.propertyTypes)) {
-    return false;
-  }
-
   if (filters.city && !normalizeForSearch(listing.city || text).includes(normalizeForSearch(filters.city))) {
     return false;
   }
 
-  if (filters.neighborhoods?.length && !matchesAny(normalizeForSearch(listing.neighborhood || text), filters.neighborhoods)) {
-    return false;
-  }
-
   return true;
-}
-
-function matchesAny(text, values) {
-  return values.some((value) => text.includes(normalizeForSearch(value)));
-}
-
-function normalizeCurrency(currency) {
-  return String(currency).toUpperCase().replace("US$", "USD").replace("U$S", "USD");
-}
-
-function getUrlPath(url) {
-  try {
-    return new URL(url).pathname;
-  } catch {
-    return url || "";
-  }
 }

@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Casas Mar del Plata</title>
-    <link rel="stylesheet" href="styles.css?v=20261024-total-area">
+    <link rel="stylesheet" href="styles.css?v=listado-por-paginas">
   </head>
   <body>
     <header class="topbar">
@@ -56,21 +56,11 @@
           </details>
         </div>
         <label>
-          Operación
-          <select id="operation">
-            <option value="">Todas</option>
-            <option value="Venta">Venta</option>
-            <option value="Alquiler">Alquiler</option>
-          </select>
-        </label>
-        <label>
           Tipo
           <select id="propertyType">
             <option value="">Todos</option>
             <option value="Casa">Casa</option>
-            <option value="Departamento">Departamento</option>
-            <option value="Terreno">Terreno</option>
-            <option value="Lote">Lote</option>
+            <option value="Chalet">Chalet</option>
           </select>
         </label>
         <label>
@@ -102,14 +92,15 @@
       </section>
 
       <section class="summary" aria-live="polite">
-        <strong id="resultCount">0</strong>
-        <span>publicaciones</span>
+        <strong id="resultCount">–</strong>
+        <span>publicaciones en venta</span>
       </section>
 
       <section id="results" class="results" aria-label="Publicaciones"></section>
       <p id="empty" class="empty" hidden>No hay publicaciones para esos filtros.</p>
+      <button id="showMore" class="show-more" type="button" hidden>Mostrar más</button>
     </main>
 
-    <script type="module" src="app.js?v=20261024-total-area"></script>
+    <script type="module" src="app.js?v=casas-y-chalets"></script>
   </body>
 </html>

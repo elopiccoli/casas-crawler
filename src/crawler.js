@@ -3,13 +3,16 @@ import { absolutizeUrl, matchesFilters, normalizeText, sleep, uniqueBy } from ".
 import { extractPropertyFields, catalogFields } from "./property-extraction.js";
 import { finalizeListing } from "./listing.js";
 import { parseOperation, urlPath } from "../web/property-fields.js";
+import { matchesCatalogScope } from "../web/listing-filters.js";
 import { mardelCatalogFields, mardelPropertyUrl } from "./mardel-catalog.js";
 import { crawlAdinco } from "./adinco.js";
 import { jsonValue, publicJsonFields, publicJsonUrl } from "./public-json.js";
 import { crawlPotente } from "./potente.js";
+import { firstImage, imageFromElements, imageFromPropertyHtml } from "./property-images.js";
 
 export async function crawlSources(config, options = {}) {
   const requestConfig = config.request || {};
+  const filters = options.deferPriceFilter ? { ...config.filters, price: undefined } : config.filters || {};
   const logger = options.logger || null;
   const listings = [];
 
@@ -18,7 +21,8 @@ export async function crawlSources(config, options = {}) {
 
     logger?.(`Revisando ${source.name}...`);
     try {
-      const sourceListings = await crawlSource(source, {...requestConfig,...source.request}, config.filters || {}, logger);
+      const sourceListings = (await crawlSource(source, {...requestConfig,...source.request}, filters, logger))
+        .filter(listing => matchesCatalogScope(listing, filters));
       logger?.(`  ${source.name}: ${sourceListings.length} publicaciones`);
       listings.push(...sourceListings);
     } catch (error) {
@@ -78,22 +82,25 @@ async function crawlSource(source, requestConfig, globalFilters, logger) {
   const visitedPages = new Set();
   const detailUrls = new Map();
   const listings = [];
+  const saleOnly = parseOperation(globalFilters.operation) === "Venta";
   for (const url of source.detailUrls || []) {
-    const requestedOperation = parseOperation(urlPath(url));
+    const requestedOperation = catalogOperation(url, source);
+    if (saleOnly && requestedOperation.startsWith("Alquiler")) continue;
     detailUrls.set(`${url}|${requestedOperation}`, { url, requestedOperation });
   }
 
   const startUrls = [...(source.startUrls || [])];
   for (const startUrl of startUrls) {
     const start = new URL(startUrl);
-    const queryOperation = source.operationQueryValues?.[start.searchParams.get(source.operationQueryParam)];
-    const requestedOperation = queryOperation || parseOperation(start.searchParams.get("operacion") || urlPath(startUrl));
+    const requestedOperation = catalogOperation(startUrl, source);
+    if (saleOnly && requestedOperation.startsWith("Alquiler")) continue;
     let pageUrl = startUrl;
     let pageCount = 0;
     const maxPages = source.pagination?.maxPages || 1;
     let nextPageNumber = source.pagination?.firstPage || 2;
 
     while (pageUrl && !visitedPages.has(pageUrl) && pageCount < maxPages) {
+      if (saleOnly && catalogOperation(pageUrl, source).startsWith("Alquiler")) break;
       visitedPages.add(pageUrl);
       pageCount += 1;
 
@@ -106,7 +113,7 @@ async function crawlSource(source, requestConfig, globalFilters, logger) {
       }
       const $ = cheerio.load(html);
       if (source.discoverCatalogs && start.pathname === "/" && pageCount === 1) {
-        const catalogs = discoverCatalogLinks($, pageUrl);
+        const catalogs = discoverCatalogLinks($, pageUrl, saleOnly);
         if (catalogs.length) logger?.(`  ${source.name}: se consultarán ${catalogs.length} listados enlazados desde la portada.`);
         for (const catalogUrl of catalogs) {
           if (!startUrls.includes(catalogUrl)) startUrls.push(catalogUrl);
@@ -115,6 +122,7 @@ async function crawlSource(source, requestConfig, globalFilters, logger) {
 
       let discovered = 0;
       for (const cardListing of extractListingsFromPage($, pageUrl, source)) {
+        if (saleOnly && catalogOperation(cardListing.url, source).startsWith("Alquiler")) continue;
         const key = `${cardListing.url}|${requestedOperation}`;
         if (!detailUrls.has(key)) {
           detailUrls.set(key, { ...cardListing, requestedOperation });
@@ -210,7 +218,23 @@ async function crawlRoblesCatalog(source, requestConfig, globalFilters) {
   return uniqueBy(listings, (listing) => listing.url);
 }
 
-export function discoverCatalogLinks($, pageUrl) {
+function catalogOperation(value, source) {
+  const url = new URL(value);
+  const params = url.searchParams;
+  const configured = source.operationQueryValues?.[params.get(source.operationQueryParam)];
+  if (configured) return configured;
+  const operation = params.get("operacion") || params.get("tipo_operacion") || params.get("op");
+  if (operation?.toLowerCase() === "temporario") return "Alquiler temporario";
+  if (params.get("purpose") === "temporary_rental" || params.get("for_temporary_rent") === "1") return "Alquiler temporario";
+  const businessType = params.get("business_type[0]");
+  if (params.get("purpose") === "rent" || businessType === "for_rent" || params.get("for_rent") === "1") return "Alquiler";
+  if (params.get("purpose") === "sale" || businessType === "for_sale" || params.get("for_sale") === "1") return "Venta";
+  if (/\/(?:24meses|rental)(?:\/|$)/i.test(url.pathname)) return "Alquiler";
+  if (/\/sale\/?$/i.test(url.pathname)) return "Venta";
+  return parseOperation(operation || urlPath(value));
+}
+
+export function discoverCatalogLinks($, pageUrl, saleOnly = false) {
   const domain = new URL(pageUrl).hostname.replace(/^www\./, "");
   const urls = [];
   for (const element of $("a[href]").toArray()) {
@@ -219,6 +243,7 @@ export function discoverCatalogLinks($, pageUrl) {
     const url = new URL(href);
     if (!/^https?:$/.test(url.protocol) || url.hostname.replace(/^www\./, "") !== domain) continue;
     if (!/^\/(?:Venta|Alquiler(?:-temporario)?|Propiedades)\/?$/i.test(url.pathname)) continue;
+    if (saleOnly && parseOperation(urlPath(url.href)).startsWith("Alquiler")) continue;
     url.hash = "";
     urls.push(url.href);
   }
@@ -243,6 +268,7 @@ export function extractListingsFromPage($, pageUrl, source) {
 
     listings.push({
       url,
+      imageUrl: imageFromElements(scope.find("img").not(".prop-data2 img"), baseUrl),
       ...extractPropertyFields(cheerio.load($.html(card)), { detailFields: source.fields || {} })
     });
   }
@@ -274,6 +300,7 @@ export function extractDetailListing(html, source, url = "", requestedOperation 
   $(".item-listing-wrap, .similar-properties, .related-properties, .prop-similar").remove();
 
   const result = extractPropertyFields($, source, url, requestedOperation);
+  result.imageUrl ||= imageFromPropertyHtml($, url) || jsonLdListing.imageUrl;
   if(commentedLocation){
     result.city=commentedLocation[1];result.neighborhood=commentedLocation[2];
     for(const field of ['city','neighborhood'])result.evidence[field]={selector:`property location comment: ${source.locationCommentSelector}`,value:result[field]};
@@ -377,11 +404,13 @@ function extractJsonLdListing($, pageUrl = "") {
       }
 
       const offer = node.offers || node.offer || {};
+      const images = Array.isArray(node.image) ? node.image : [node.image];
       const address = typeof node.address === "string"
         ? node.address
         : [node.address?.streetAddress, node.address?.addressLocality].filter(Boolean).join(", ");
 
       return {
+        imageUrl: firstImage(images.flatMap(value => typeof value === "string" ? [value] : [value?.contentUrl, value?.url]), pageUrl),
         roomsRaw: node.numberOfRooms?.value ?? node.numberOfRooms ?? "",
         address: normalizeText(address),
         city: normalizeText(node.address?.addressLocality),
@@ -420,7 +449,7 @@ function safeJsonParse(text) {
 function emptyToFallback(primary, fallback) {
   const result = {};
 
-  for (const key of ["address", "areaRaw", "totalAreaRaw", "roomsRaw", "parkingRaw", "priceRaw", "propertyType", "title", "summary", "rawText", "operation", "neighborhood", "city", "priceAmbiguous", "priceWithheld", "error"]) {
+  for (const key of ["address", "areaRaw", "totalAreaRaw", "roomsRaw", "parkingRaw", "priceRaw", "propertyType", "title", "summary", "rawText", "operation", "neighborhood", "city", "imageUrl", "priceAmbiguous", "priceWithheld", "error"]) {
     result[key] = primary?.[key] || fallback?.[key] || "";
   }
   result.evidence = { ...fallback?.evidence, ...primary?.evidence };

@@ -1,6 +1,7 @@
 import { normalizeText, parseRooms } from "./utils.js";
 import { parkingStatus } from "./parking.js";
 import { parseOperation, urlPath } from "../web/property-fields.js";
+import { firstImage } from "./property-images.js";
 
 const money = /(?:u\$s|u\$d|usd|us\$|\$|ars)\s*\d/i;
 const area = /\d[\d.,]*\s*(?:m²|m2|metros)|(?:m²|m2)\s*(?:cubiert[oa]s?|totales?|descubiert[oa]s?|terreno)\s*:?\s*\d/i;
@@ -88,8 +89,14 @@ export function extractPropertyFields($, source, url = "", requestedOperation = 
   }
   requestedOperation ||= parseOperation(urlPath(url || $("link[rel='canonical']").attr("href")));
   if (!parseOperation(result.operation) && requestedOperation) {
-    result.operation = requestedOperation;
-    result.evidence.operation = { selector: "operation-specific catalog", value: requestedOperation };
+    const titleOperation = parseOperation(result.title);
+    result.operation = requestedOperation === "Venta" && titleOperation.startsWith("Alquiler")
+      ? titleOperation
+      : requestedOperation;
+    result.evidence.operation = {
+      selector: result.operation === requestedOperation ? "operation-specific catalog" : "property title",
+      value: result.operation
+    };
   }
   if (["Venta", "Alquiler", "Alquiler temporario"].includes(requestedOperation)) {
     for (const block of $(".prop-detail-prices > p, .operations-box .operation-div").toArray()) {
@@ -173,8 +180,15 @@ export function extractPropertyFields($, source, url = "", requestedOperation = 
 export function catalogFields(item) {
   const operation = item.operations?.find((o) => parseOperation(o.type) === "Venta") || item.operations?.[0] || {};
   const location = (item.location?.full_location || "").split("|").map((s) => s.trim());
+  const gallery = item.gallery || item.photos;
+  const photos = Array.isArray(gallery)
+    ? gallery.filter(photo => photo && !photo.is_blueprint && (!photo.type || photo.type === "image"))
+    : [];
+  const cover = photos.find(photo => photo.is_front_cover);
+  const imageUrl = firstImage([cover, ...photos].flatMap(photo => [photo?.image_url, photo?.image]));
   const result = {
     address: item.address || "", title: item.publication_title || "", summary: item.description || "",
+    imageUrl,
     neighborhood: item.location?.type === "Localidad" ? "" : item.location?.name || "",
     city: item.location?.type === "Localidad" ? item.location.name : location.at(-2) || "",
     operation: operation.type || "", propertyType: item.property_type?.name || "",

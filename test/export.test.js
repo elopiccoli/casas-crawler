@@ -7,13 +7,20 @@ import ExcelJS from "exceljs";
 import { finalizeListing } from "../src/listing.js";
 import { writeListingsJson } from "../src/json.js";
 import { writeListingsWorkbook } from "../src/excel.js";
+import { extractDetailListing } from "../src/crawler.js";
+import { importListings, mergeListings } from "../src/incremental.js";
 
 test("JSON and Excel export the same normalized fields without re-reading page prose", async () => {
   const directory = await mkdtemp(join(tmpdir(), "casas-export-test-"));
   const json = join(directory, "listings.json");
   const excel = join(directory, "listings.xlsx");
   try {
-    const listing = finalizeListing("Example", "https://agency.com/casa-venta-los-troncos", {
+    const url = "https://agency.com/casa-venta-los-troncos";
+    const extracted = extractDetailListing(`<meta property="og:image" content="javascript:alert(1)">
+      <meta property="og:image" content="/fotos/casa.jpg">
+      <div class="related-properties"><img class="slider-thumb" src="/fotos/otra-propiedad.jpg"></div>`, {}, url);
+    const listing = finalizeListing("Example", url, {
+      ...extracted,
       address: "Rawson 842", operation: "Venta", neighborhood: "Los Troncos", propertyType: "Casa",
       priceRaw: "US$129,000", areaRaw: "Cubierta: 115.7 m²", totalAreaRaw: "Total: 150.5 m²", roomsRaw: "Ambientes: 4", parkingRaw: "Cochera: 1", summary: "Cerca de Guemes, ideal alquiler", rawText: "Venta Alquiler Playa Grande"
     });
@@ -27,6 +34,13 @@ test("JSON and Excel export the same normalized fields without re-reading page p
     assert.equal(item.metrosTotales, 150.5);
     assert.equal(item.ambientes, 4);
     assert.equal(item.cochera, "Sí");
+    assert.equal(item.fotoPortada, "https://agency.com/fotos/casa.jpg");
+    const [restored] = importListings({ listings: [item] });
+    assert.equal(restored.imageUrl, item.fotoPortada);
+    const { fotoPortada, ...legacyItem } = item;
+    const [legacy] = importListings({ listings: [legacyItem] });
+    assert.equal(mergeListings([restored], [legacy])[0].imageUrl, fotoPortada);
+    assert.equal(mergeListings([restored], [{ ...legacy, imageUrl: null }])[0].imageUrl, null);
     const book = new ExcelJS.Workbook();
     await book.xlsx.readFile(excel);
     const sheet = book.worksheets[0];
