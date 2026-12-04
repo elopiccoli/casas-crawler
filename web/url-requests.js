@@ -1,28 +1,42 @@
 const database = "https://casas-crawler-default-rtdb.firebaseio.com";
-const storageKey = "casas-crawler:last-request";
+const storageKey = "casas-crawler:requests";
+const legacyKey = "casas-crawler:last-request";
 const dialog = document.querySelector("#requestDialog");
 const form = document.querySelector("#urlRequestForm");
 const input = document.querySelector("#requestUrl");
 const type = document.querySelector("#requestType");
 const send = document.querySelector("#submitRequest");
 const status = document.querySelector("#requestStatus");
+const title = document.querySelector("#requestTitle");
+const historyTitle = document.querySelector("#requestHistoryTitle");
+const historyList = document.querySelector("#requestHistory");
+const emptyHistory = document.querySelector("#requestHistoryEmpty");
 const states = {
-  pendiente: "Enlace recibido. Se va a revisar en el próximo ciclo automático.",
-  incorporado: "Se incorporaron los avisos que cumplen tus filtros. Podés recargar el listado.",
-  revision: "Enlace recibido. Esta inmobiliaria o tipo de ficha necesita revisión.",
-  sin_coincidencias: "El enlace no devolvió avisos con los filtros actuales.",
-  error: "No se pudo leer el sitio de la inmobiliaria. Podés volver a enviar el enlace."
+  pendiente: "Pendiente de procesamiento",
+  incorporado: "Incorporado al listado",
+  revision: "Necesita revisión",
+  sin_coincidencias: "Sin avisos que cumplan los filtros",
+  error: "No se pudo leer el sitio"
 };
 
-let lastId;
-try { lastId = localStorage.getItem(storageKey); } catch {}
+const validId = value => /^[a-f0-9]{32}$/.test(value || "");
+const requests = readHistory();
 let timer;
+let refreshing = false;
 
-document.querySelector("#openRequest").addEventListener("click", () => {
+function openDialog(showForm) {
+  title.textContent = showForm ? "Agregar una inmobiliaria o un aviso" : "Mis enlaces";
+  form.hidden = !showForm;
+  historyTitle.hidden = !showForm;
+  renderHistory();
   dialog.showModal();
-  void refreshStatus();
-  timer = setInterval(refreshStatus, 20000);
-});
+  if (showForm) input.focus();
+  void refreshHistory();
+  timer = setInterval(refreshHistory, 20000);
+}
+
+document.querySelector("#openRequest").addEventListener("click", () => openDialog(true));
+document.querySelector("#openHistory").addEventListener("click", () => openDialog(false));
 document.querySelector("#closeRequest").addEventListener("click", () => dialog.close());
 dialog.addEventListener("close", () => clearInterval(timer));
 document.querySelector("#reloadCatalog").addEventListener("click", () => location.reload());
@@ -54,10 +68,12 @@ form.addEventListener("submit", async event => {
       signal: AbortSignal.timeout(15000)
     });
     if (!response.ok) throw Error();
-    lastId = id;
-    try { localStorage.setItem(storageKey, id); } catch {}
+    requests.unshift({ id, url: url.href, estado: "pendiente" });
+    requests.splice(20);
+    storeHistory();
+    renderHistory();
     input.value = "";
-    status.textContent = states.pendiente;
+    status.textContent = "Enlace recibido. Podés seguir su estado en Mis enlaces.";
   } catch {
     status.textContent = "No se pudo enviar el enlace. Volvé a intentar.";
   } finally {
@@ -69,13 +85,57 @@ function requestUrl(id) {
   return `${database}/solicitudes/${id}.json`;
 }
 
-async function refreshStatus() {
-  if (!/^[a-f0-9]{32}$/.test(lastId || "") || send.disabled) return;
-  const id = lastId;
+function readHistory() {
+  let stored = [];
+  let legacy;
   try {
-    const response = await fetch(requestUrl(id), { cache: "no-store", signal: AbortSignal.timeout(10000) });
-    if (!response.ok) return;
-    const request = await response.json();
-    if (id === lastId && !send.disabled && states[request?.estado]) status.textContent = states[request.estado];
+    legacy = localStorage.getItem(legacyKey);
+    const parsed = JSON.parse(localStorage.getItem(storageKey));
+    if (Array.isArray(parsed)) stored = parsed.filter(entry => validId(entry?.id)).slice(0, 20);
   } catch {}
+  if (validId(legacy) && !stored.some(entry => entry.id === legacy)) stored.push({ id: legacy });
+  return stored.slice(0, 20);
+}
+
+function storeHistory() {
+  try { localStorage.setItem(storageKey, JSON.stringify(requests)); } catch {}
+}
+
+function renderHistory() {
+  emptyHistory.hidden = requests.length > 0;
+  historyList.replaceChildren(...requests.map(request => {
+    const row = document.createElement("li");
+    const label = document.createElement("strong");
+    label.textContent = Object.hasOwn(states, request.estado) ? states[request.estado]
+      : request.noDisponible ? "Estado no disponible. Volvé a abrir Mis enlaces para reintentar."
+        : "Consultando estado…";
+    const url = document.createElement("span");
+    url.textContent = request.url || "Enlace enviado anteriormente";
+    row.append(label, url);
+    return row;
+  }));
+}
+
+async function refreshHistory() {
+  if (refreshing || !requests.length) return;
+  refreshing = true;
+  try {
+    await Promise.all(requests.map(async request => {
+      try {
+        const response = await fetch(requestUrl(request.id), { cache: "no-store", signal: AbortSignal.timeout(10000) });
+        const data = response.ok ? await response.json() : null;
+        if (data && Object.hasOwn(states, data.estado)) {
+          request.estado = data.estado;
+          request.url = data.url || request.url;
+          request.noDisponible = false;
+        } else request.noDisponible = true;
+      } catch {
+        request.noDisponible = true;
+      }
+    }));
+    storeHistory();
+    renderHistory();
+  } finally {
+    refreshing = false;
+  }
 }

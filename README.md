@@ -45,7 +45,7 @@ El filtro **Superficie mínima (m²)** usa el mayor valor entre la superficie cu
 
 ### Agregar URLs sin recorrer las anteriores
 
-En la web, **Agregar URL** abre un formulario donde podés pegar el enlace de una inmobiliaria o un aviso sin iniciar sesión. Los pedidos se procesan cada hora. El formulario muestra el estado del último pedido desde el mismo navegador. Las inmobiliarias o rutas nuevas se marcan para revisión. **Recargar listado** vuelve a leer los avisos publicados.
+En la web, **Agregar URL** abre un formulario donde podés pegar el enlace de una inmobiliaria o un aviso sin iniciar sesión. Los pedidos se procesan cada hora. **Mis enlaces** muestra el historial reciente y el estado de los envíos guardados en el mismo navegador. Las inmobiliarias o rutas nuevas se marcan para revisión. **Recargar listado** vuelve a leer los avisos publicados.
 
 El flujo manual con **Run workflow** sigue disponible en GitHub para incorporar nuevas fuentes. Acepta una o varias URLs separadas por espacios o comas, de **Inmobiliarias** o **Publicaciones**.
 

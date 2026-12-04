@@ -90,11 +90,18 @@ p {
 }
 
 .request-dialog::backdrop { background: #18202a80; }
-.request-dialog form { display: grid; gap: 14px; }
+.request-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.request-dialog form:not([hidden]) { display: grid; gap: 14px; margin-top: 16px; }
+.request-dialog form > button { justify-self: start; }
 .request-dialog h2 { margin: 0; font-size: 20px; }
 .request-status { color: var(--muted); font-size: 14px; }
 .request-status:empty { display: none; }
 .request-dialog button:disabled { opacity: .6; cursor: wait; }
+.request-history { margin-top: 16px; }
+.request-history h3 { margin: 0 0 8px; font-size: 15px; }
+.request-history ul { display: grid; gap: 8px; padding: 0; margin: 0; list-style: none; }
+.request-history li { display: grid; gap: 4px; padding: 10px; background: var(--bg); border-radius: 6px; }
+.request-history li span { overflow-wrap: anywhere; color: var(--muted); font-size: 14px; }
 
 main {
   width: min(1120px, 100%);
