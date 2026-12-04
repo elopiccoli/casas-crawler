@@ -44,7 +44,8 @@ export function matchesMinimumArea(item, minimum) {
   const limit = Number(minimum);
   if (!Number.isFinite(limit) || limit <= 0) return true;
   const kind = normalizeField(item.superficieTipo);
-  const measured = ["cubierta", "total"].includes(kind) ? positiveArea(item.metros) : null;
+  const landArea = kind === "terreno" && ["Terreno", "Lote"].includes(listingPropertyType(item));
+  const measured = landArea || ["cubierta", "total"].includes(kind) ? positiveArea(item.metros) : null;
   return Math.max(measured ?? 0, totalAreaFor(item) ?? 0) >= limit;
 }
 

@@ -14,6 +14,8 @@ filters:
   propertyTypes:
     - Casa
     - Chalet
+    - Terreno
+    - Lote
   city: Mar del Plata
   neighborhoods:
     - Divino Rostro

@@ -44,7 +44,7 @@ async function init() {
     const neighborhoods = Array.isArray(data.neighborhoods) ? data.neighborhoods : [];
     const listings = data.listings;
     const price = data.price || {};
-    const propertyTypes = ["Casa", "Chalet"];
+    const propertyTypes = ["Casa", "Chalet", "Terreno", "Lote"];
     state.listings = listings.filter(item => matchesCatalogScope(item, { operation: "Venta", neighborhoods, price, propertyTypes }));
     if (price.max != null) {
       elements.maxPrice.max = price.max;

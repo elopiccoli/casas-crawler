@@ -55,6 +55,9 @@ test("minimum area uses the greatest covered or total area, including an exact m
   assert.equal(matchesMinimumArea({ metros: 200, superficieTipo: "cubierta", metrosTotales: 140 }, 180), true);
   assert.equal(matchesMinimumArea({ metros: 140, superficieTipo: "cubierta", metrosTotales: 200 }, 180), true);
   assert.equal(matchesMinimumArea({ metros: 200, superficieTipo: "total", metrosTotales: 0 }, 200), true);
+  assert.equal(matchesMinimumArea({ tipo: "Terreno", metros: 600, superficieTipo: "terreno" }, 600), true);
+  assert.equal(matchesMinimumArea({ tipo: "Lote", metros: 600, superficieTipo: "terreno" }, 601), false);
+  assert.equal(matchesMinimumArea({ tipo: "Casa", metros: 600, superficieTipo: "terreno" }, 500), false);
   for (const item of [{}, { metrosTotales: null }, { metrosTotales: 0 }, { metrosTotales: "invalid" }, { metros: 200, superficieTipo: "terreno" }, { metros: 200 }]) {
     assert.equal(matchesMinimumArea(item, 1), false);
     assert.equal(matchesMinimumArea(item, ""), true);

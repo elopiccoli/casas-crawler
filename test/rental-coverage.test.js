@@ -9,10 +9,12 @@ import { matchesFilters } from "../src/utils.js";
 test("active configuration lists sales up to its published USD limit", async () => {
   const config = yaml.load(await readFile(new URL("../config.yml", import.meta.url), "utf8"));
   assert.equal(config.filters.price.currency, "USD");
-  assert.deepEqual(config.filters.propertyTypes, ["Casa", "Chalet"]);
+  assert.deepEqual(config.filters.propertyTypes, ["Casa", "Chalet", "Terreno", "Lote"]);
   const listing = { propertyType: "Casa", city: "Mar del Plata", neighborhood: "Guemes", priceAmount: 700000, currency: "USD" };
   assert(matchesFilters({ ...listing, operation: "Venta" }, config.filters));
   assert(matchesFilters({ ...listing, operation: "Venta", propertyType: "Chalet" }, config.filters));
+  assert(matchesFilters({ ...listing, operation: "Venta", propertyType: "Terreno" }, config.filters));
+  assert(matchesFilters({ ...listing, operation: "Venta", propertyType: "Lote" }, config.filters));
   assert.equal(matchesFilters({ ...listing, operation: "Venta", propertyType: "Departamento" }, config.filters), false);
   assert.equal(matchesFilters({ ...listing, operation: "Venta", priceAmount: 700001 }, config.filters), false);
   assert.equal(matchesFilters({ ...listing, operation: "Venta", currency: "$" }, config.filters), false);

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:38:11.939Z",
+  "generatedAt": "2026-12-04T13:43:34.123Z",
   "neighborhoods": [
     "Divino Rostro",
     "Loma de Stella Maris",
@@ -16,26 +16,28 @@
   },
   "propertyTypes": [
     "Casa",
-    "Chalet"
+    "Chalet",
+    "Terreno",
+    "Lote"
   ],
-  "count": 209,
+  "count": 252,
   "quality": {
-    "needingReview": 84,
+    "needingReview": 127,
     "byAgency": [
       {
         "name": "Robles Casas & Campos",
-        "listings": 39,
-        "needingReview": 0
+        "listings": 55,
+        "needingReview": 16
       },
       {
         "name": "Russillo Asesores Inmobiliarios",
-        "listings": 7,
-        "needingReview": 7
+        "listings": 9,
+        "needingReview": 9
       },
       {
         "name": "Suarez Propiedades",
-        "listings": 8,
-        "needingReview": 8
+        "listings": 11,
+        "needingReview": 11
       },
       {
         "name": "Ezequiel Jose Estudio Inmobiliario",
@@ -69,8 +71,8 @@
       },
       {
         "name": "Dante Propiedades",
-        "listings": 0,
-        "needingReview": 0
+        "listings": 1,
+        "needingReview": 1
       },
       {
         "name": "Sanz y Ordoqui Propiedades",
@@ -139,13 +141,13 @@
       },
       {
         "name": "Palma Propiedades",
-        "listings": 7,
-        "needingReview": 0
+        "listings": 9,
+        "needingReview": 2
       },
       {
         "name": "Del Rosso & Asociados",
-        "listings": 3,
-        "needingReview": 1
+        "listings": 5,
+        "needingReview": 3
       },
       {
         "name": "Del Valle Estudio Inmobiliario",
@@ -199,8 +201,8 @@
       },
       {
         "name": "Espatolero y Lorenzo",
-        "listings": 3,
-        "needingReview": 3
+        "listings": 4,
+        "needingReview": 4
       },
       {
         "name": "Gustavo Teruel",
@@ -239,8 +241,8 @@
       },
       {
         "name": "Selecto Propiedades",
-        "listings": 8,
-        "needingReview": 8
+        "listings": 9,
+        "needingReview": 9
       },
       {
         "name": "Introcaso Propiedades",
@@ -264,8 +266,8 @@
       },
       {
         "name": "Abdala Propiedades",
-        "listings": 3,
-        "needingReview": 0
+        "listings": 4,
+        "needingReview": 1
       },
       {
         "name": "Torres Inmobiliaria",
@@ -334,8 +336,8 @@
       },
       {
         "name": "Zamboni Propiedades",
-        "listings": 5,
-        "needingReview": 5
+        "listings": 6,
+        "needingReview": 6
       },
       {
         "name": "De Santis Propiedades",
@@ -404,8 +406,8 @@
       },
       {
         "name": "Galán Broker Inmobiliario",
-        "listings": 3,
-        "needingReview": 3
+        "listings": 4,
+        "needingReview": 4
       },
       {
         "name": "Allende Propiedades",
@@ -554,8 +556,8 @@
       },
       {
         "name": "Mardel Inmueble",
-        "listings": 13,
-        "needingReview": 1
+        "listings": 16,
+        "needingReview": 4
       },
       {
         "name": "Lascano Propiedades",
@@ -589,8 +591,8 @@
       },
       {
         "name": "Flores Harismendi",
-        "listings": 1,
-        "needingReview": 0
+        "listings": 2,
+        "needingReview": 1
       },
       {
         "name": "Patricia Moreno",
@@ -619,8 +621,8 @@
       },
       {
         "name": "Saforcada Propiedades",
-        "listings": 21,
-        "needingReview": 19
+        "listings": 22,
+        "needingReview": 20
       },
       {
         "name": "Eduardo Villarreal Propiedades",
@@ -719,13 +721,13 @@
       },
       {
         "name": "Pernice Propiedades",
-        "listings": 15,
-        "needingReview": 0
+        "listings": 20,
+        "needingReview": 5
       },
       {
         "name": "Insabella Propiedades",
-        "listings": 1,
-        "needingReview": 1
+        "listings": 3,
+        "needingReview": 3
       }
     ]
   },
@@ -3435,6 +3437,132 @@
       }
     },
     {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Rodriguez Peña al 1100",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/12839305_56280146666111069943610514507129273018356244738783518384855101425605582654233_og.jpg",
+      "metros": 230,
+      "metrosTotales": 293,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 483000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/12839305-Casa-en-Venta-en-Los-Troncos-Rodriguez-Pe%C3%B1a--al-1100",
+      "fechaExtraccion": "2026-12-04T13:35:56.370Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Casa en Venta de 5 ambientes en Los Troncos",
+      "resumen": "Esta encantadora casa de estilo tradicional con detalles contemporáneos, ubicada en la prestigiosa zona de Los Troncos en Mar del Plata, ofrece un equilibrio perfecto entre estética moderna y calidez hogareña. Desarrollada en dos plantas, la propiedad recibe a sus visitantes con un amplio living comedor, destacado por un hogar revestido en piedra que aporta un toque acogedor. Desde este espacio, una puerta conduce a un pasillo que conecta dos dormitorios con placares y un baño completo, proporcionando comodidad y privacidad.La planta alta alberga dos dormitorios adicionales; uno orientado al frente y otro al contrafrente con acceso a una terraza privada. En esta planta se encuentra también un baño con antebaño. Además, una escalera interna conecta la planta alta con la amplia cocina, equipada con parrilla a gas y salida al patio, lo que otorga una doble circulaciónLa casa cuenta con un garaje con portón eléctrico, espacio de lavadero, trotadora, galería y guardilla, brindando funcionalidad y almacenamiento adicional. Apta para crédito, esta propiedad es ideal para quienes buscan establecerse en una ubicación privilegiada, disfrutando de una excelente calidad de vida.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Casa en Venta de 5 ambientes en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 483.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO12839305 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Esta encantadora casa de estilo tradicional con detalles contemporáneos, ubicada en la prestigiosa zona de Los Troncos en Mar del Plata, ofrece un equilibrio perfecto entre estética moderna y calidez hogareña. Desarrollada en dos plantas, la propiedad recibe a sus visitantes con un amplio living comedor, destacado por un hogar revestido en piedra que aporta un toque acogedor. Desde este espacio, una puerta conduce a un pasillo que conecta dos dormitorios con placares y un baño completo, proporcionando comodidad y privacidad.La planta alta alberga dos dormitorios adicionales; uno orientado al frente y otro al contrafrente con acceso a una terraza privada. En esta planta se encuentra también un baño con antebaño. Además, una escalera interna conecta la planta alta con la amplia cocina, equipada con parrilla a gas y salida al patio, lo que otorga una doble circulaciónLa casa cuenta con un garaje con portón eléctrico, espacio de lavadero, trotadora, galería y guardilla, brindando funcionalidad y almacenamiento adicional. Apta para crédito, esta propiedad es ideal para quienes buscan establecerse en una ubicación privilegiada, disfrutando de una excelente calidad de vida."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "2"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Rodriguez Peña al 1100"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "5"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "230 m²"
+        },
+        "totalAreaRaw": {
+          "selector": "Total: + value",
+          "value": "Total: 293 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Insabella Propiedades",
+      "direccion": "Alsina 3851 entre Formosa y Matheu",
+      "barrio": "Divino Rostro",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/8540624_101573167826767116933709052204419607777922615669612895235372248269632660411012_og.jpg",
+      "metros": null,
+      "metrosTotales": 200,
+      "ambientes": 5,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 420000,
+      "moneda": "USD",
+      "link": "https://www.insabellapropiedades.com/p/8540624-Casa-en-Venta-en-Divino-Rostro-Alsina-3851--entre-Formosa-y-Matheu",
+      "fechaExtraccion": "2026-12-04T13:35:56.792Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Casa en Venta en Divino Rostro - Alsina 3851 entre Formosa y Matheu",
+      "resumen": "",
+      "revision": [
+        "metros: missing or uncertain"
+      ],
+      "evidencia": {
+        "totalAreaRaw": {
+          "selector": "#lista_superficies li:contains('Total Construido:')",
+          "value": "Total Construido: 200 m²"
+        },
+        "roomsRaw": {
+          "selector": "#lista_informacion_basica li:contains('Ambientes')",
+          "value": "Ambientes : 5"
+        },
+        "address": {
+          "selector": ".title-address",
+          "value": "Alsina 3851 entre Formosa y Matheu"
+        },
+        "title": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Casa en Venta en Divino Rostro - Alsina 3851 entre Formosa y Matheu"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD420.000"
+        },
+        "neighborhood": {
+          "selector": ".ficha_detalle_item:has(b:contains('Ubicación'))",
+          "value": "Divino Rostro"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".ficha_detalle_item:has(b:contains('Tipo de Propiedad'))",
+          "value": "Tipo de PropiedadCasa"
+        },
+        "city": {
+          "selector": ".slider-thumb::attr(alt)",
+          "value": "Foto Casa en Venta en Divino Rostro, Mar Del Plata Alsina 3851 entre Formosa y Matheu"
+        }
+      }
+    },
+    {
       "inmobiliaria": "Ucci Propiedades",
       "direccion": "Formosa 1600, Mar del Plata",
       "barrio": "Divino Rostro",
@@ -3571,422 +3699,6 @@
       }
     },
     {
-      "inmobiliaria": "Ucci Propiedades",
-      "direccion": "San Lorenzo 1100, Mar del Plata",
-      "barrio": "Güemes",
-      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F21e7b0c0-ad2f-4334-92a2-3fb31f713112%2F1793018614712-l23hca6dwt.jpg&w=1200&q=75",
-      "metros": 175,
-      "metrosTotales": 342,
-      "ambientes": 3,
-      "cochera": "Sí",
-      "superficieTipo": "cubierta",
-      "precio": 295000,
-      "moneda": "USD",
-      "link": "https://www.uccipropiedades.com/propiedades/21e7b0c0-ad2f-4334-92a2-3fb31f713112",
-      "fechaExtraccion": "2026-12-04T13:36:18.982Z",
-      "operacion": "Venta",
-      "tipo": "Chalet",
-      "titulo": "VENTA Chalet 3 ambientes | San Lorenzo 1100, Zona Güemes",
-      "resumen": "Chalet en venta en Mar del Plata. US$ 295.000. CHALET EN VENTA | ZONA GÜEMES Ubicado sobre calle San Lorenzo, a metros de su intersección con Viamonte, encontramos es",
-      "revision": [],
-      "evidencia": {
-        "title": {
-          "selector": "h1",
-          "value": "VENTA Chalet 3 ambientes | San Lorenzo 1100, Zona Güemes"
-        },
-        "summary": {
-          "selector": "meta[property='og:description']::attr(content)",
-          "value": "Chalet en venta en Mar del Plata. US$ 295.000. CHALET EN VENTA | ZONA GÜEMES Ubicado sobre calle San Lorenzo, a metros de su intersección con Viamonte, encontramos es"
-        },
-        "totalAreaRaw": {
-          "selector": "p.text-xs.text-gray-500: superficie total + text",
-          "value": "Total: 342 m²"
-        },
-        "areaRaw": {
-          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
-          "value": "Cubierta: 175 m²"
-        },
-        "parkingRaw": {
-          "selector": "p.text-xs.text-gray-500: cocheras + text",
-          "value": "2"
-        },
-        "roomsRaw": {
-          "selector": "p.text-xs.text-gray-500: ambientes + text",
-          "value": "3"
-        },
-        "address": {
-          "selector": "JSON-LD",
-          "value": "San Lorenzo 1100, Mar del Plata"
-        },
-        "city": {
-          "selector": "JSON-LD",
-          "value": "Mar del Plata"
-        },
-        "priceRaw": {
-          "selector": "JSON-LD",
-          "value": "USD 295000"
-        },
-        "propertyType": {
-          "selector": "JSON-LD",
-          "value": "Chalet"
-        },
-        "operation": {
-          "selector": "JSON-LD",
-          "value": "Venta"
-        },
-        "neighborhood": {
-          "selector": "property URL/title/address",
-          "value": "Güemes"
-        }
-      }
-    },
-    {
-      "inmobiliaria": "Ucci Propiedades",
-      "direccion": "Almafuerte 1000, Mar del Plata",
-      "barrio": "Los Troncos",
-      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2Fd30c43dc-d62b-4676-979e-2d61e653ba4f%2F1788376975007-xy6eiec1ruo.jpg&w=1200&q=75",
-      "metros": 200,
-      "metrosTotales": 576,
-      "ambientes": 4,
-      "cochera": "Sí",
-      "superficieTipo": "cubierta",
-      "precio": 440000,
-      "moneda": "USD",
-      "link": "https://www.uccipropiedades.com/propiedades/d30c43dc-d62b-4676-979e-2d61e653ba4f",
-      "fechaExtraccion": "2026-12-04T13:36:24.314Z",
-      "operacion": "Venta",
-      "tipo": "Chalet",
-      "titulo": "VENTA Chalet 4 ambientes | Almafuerte 1000, Los Troncos.",
-      "resumen": "Chalet en venta en Los Troncos, Mar del Plata. US$ 440.000. Chalet de 4 ambientes en Venta – Los Troncos Ubicado en el corazón de Los Troncos, sobre calle Almafuerte, entre Viamon",
-      "revision": [],
-      "evidencia": {
-        "title": {
-          "selector": "h1",
-          "value": "VENTA Chalet 4 ambientes | Almafuerte 1000, Los Troncos."
-        },
-        "summary": {
-          "selector": "meta[property='og:description']::attr(content)",
-          "value": "Chalet en venta en Los Troncos, Mar del Plata. US$ 440.000. Chalet de 4 ambientes en Venta – Los Troncos Ubicado en el corazón de Los Troncos, sobre calle Almafuerte, entre Viamon"
-        },
-        "totalAreaRaw": {
-          "selector": "p.text-xs.text-gray-500: superficie total + text",
-          "value": "Total: 576 m²"
-        },
-        "areaRaw": {
-          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
-          "value": "Cubierta: 200 m²"
-        },
-        "parkingRaw": {
-          "selector": "p.text-xs.text-gray-500: cocheras + text",
-          "value": "1"
-        },
-        "roomsRaw": {
-          "selector": "p.text-xs.text-gray-500: ambientes + text",
-          "value": "4"
-        },
-        "address": {
-          "selector": "JSON-LD",
-          "value": "Almafuerte 1000, Mar del Plata"
-        },
-        "city": {
-          "selector": "JSON-LD",
-          "value": "Mar del Plata"
-        },
-        "priceRaw": {
-          "selector": "JSON-LD",
-          "value": "USD 440000"
-        },
-        "propertyType": {
-          "selector": "JSON-LD",
-          "value": "Chalet en Los Troncos"
-        },
-        "operation": {
-          "selector": "JSON-LD",
-          "value": "Venta"
-        },
-        "neighborhood": {
-          "selector": "property URL/title/address",
-          "value": "Los Troncos"
-        }
-      }
-    },
-    {
-      "inmobiliaria": "Ucci Propiedades",
-      "direccion": "Leandro N. Alem 3200, Mar del Plata",
-      "barrio": "Playa Grande",
-      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F769e8612-0a5b-4f2b-a5a6-37c90c0dffb1%2F1788187503622-7foavnfxg7j.jpg&w=1200&q=75",
-      "metros": 194,
-      "metrosTotales": 147,
-      "ambientes": 5,
-      "cochera": "Sí",
-      "superficieTipo": "cubierta",
-      "precio": 330000,
-      "moneda": "USD",
-      "link": "https://www.uccipropiedades.com/propiedades/769e8612-0a5b-4f2b-a5a6-37c90c0dffb1",
-      "fechaExtraccion": "2026-12-04T13:36:33.657Z",
-      "operacion": "Venta",
-      "tipo": "Chalet",
-      "titulo": "VENTA Chalet 5 ambientes | Alem & Gral Roca, Playa Grande",
-      "resumen": "Chalet en venta en Playa Grande, Mar del Plata. US$ 330.000. Chalet en venta sobre importante esquina – Playa Grande Ubicado en una importante esquina del barrio Playa Grande, este",
-      "revision": [],
-      "evidencia": {
-        "title": {
-          "selector": "h1",
-          "value": "VENTA Chalet 5 ambientes | Alem & Gral Roca, Playa Grande"
-        },
-        "summary": {
-          "selector": "meta[property='og:description']::attr(content)",
-          "value": "Chalet en venta en Playa Grande, Mar del Plata. US$ 330.000. Chalet en venta sobre importante esquina – Playa Grande Ubicado en una importante esquina del barrio Playa Grande, este"
-        },
-        "totalAreaRaw": {
-          "selector": "p.text-xs.text-gray-500: superficie total + text",
-          "value": "Total: 147 m²"
-        },
-        "areaRaw": {
-          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
-          "value": "Cubierta: 194 m²"
-        },
-        "parkingRaw": {
-          "selector": "p.text-xs.text-gray-500: cocheras + text",
-          "value": "1"
-        },
-        "roomsRaw": {
-          "selector": "p.text-xs.text-gray-500: ambientes + text",
-          "value": "5"
-        },
-        "address": {
-          "selector": "JSON-LD",
-          "value": "Leandro N. Alem 3200, Mar del Plata"
-        },
-        "city": {
-          "selector": "JSON-LD",
-          "value": "Mar del Plata"
-        },
-        "priceRaw": {
-          "selector": "JSON-LD",
-          "value": "USD 330000"
-        },
-        "propertyType": {
-          "selector": "JSON-LD",
-          "value": "Chalet en Playa Grande"
-        },
-        "operation": {
-          "selector": "JSON-LD",
-          "value": "Venta"
-        },
-        "neighborhood": {
-          "selector": "property URL/title/address",
-          "value": "Playa Grande"
-        }
-      }
-    },
-    {
-      "inmobiliaria": "Ucci Propiedades",
-      "direccion": "Saavedra 1400, Mar del Plata",
-      "barrio": "Los Troncos",
-      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F4b15730f-fab7-48bc-9f5e-8edbc8fd2730%2F1788187176445-i746lir8zy.jpg&w=1200&q=75",
-      "metros": 430,
-      "metrosTotales": 736,
-      "ambientes": 5,
-      "cochera": "Sí",
-      "superficieTipo": "cubierta",
-      "precio": 470000,
-      "moneda": "USD",
-      "link": "https://www.uccipropiedades.com/propiedades/4b15730f-fab7-48bc-9f5e-8edbc8fd2730",
-      "fechaExtraccion": "2026-12-04T13:36:34.994Z",
-      "operacion": "Venta",
-      "tipo": "Chalet",
-      "titulo": "VENTA Chalet 5 ambientes con dependencia | Saavedra 1400, Los Troncos.",
-      "resumen": "Chalet en venta en Los Troncos, Mar del Plata. US$ 470.000. CHALET EN VENTA | LOS TRONCOS Importante chalet de cinco ambientes desarrollado en dos plantas, emplazado sobre un ampl",
-      "revision": [],
-      "evidencia": {
-        "title": {
-          "selector": "h1",
-          "value": "VENTA Chalet 5 ambientes con dependencia | Saavedra 1400, Los Troncos."
-        },
-        "summary": {
-          "selector": "meta[property='og:description']::attr(content)",
-          "value": "Chalet en venta en Los Troncos, Mar del Plata. US$ 470.000. CHALET EN VENTA | LOS TRONCOS Importante chalet de cinco ambientes desarrollado en dos plantas, emplazado sobre un ampl"
-        },
-        "totalAreaRaw": {
-          "selector": "p.text-xs.text-gray-500: superficie total + text",
-          "value": "Total: 736 m²"
-        },
-        "areaRaw": {
-          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
-          "value": "Cubierta: 430 m²"
-        },
-        "parkingRaw": {
-          "selector": "p.text-xs.text-gray-500: cocheras + text",
-          "value": "2"
-        },
-        "roomsRaw": {
-          "selector": "p.text-xs.text-gray-500: ambientes + text",
-          "value": "5"
-        },
-        "address": {
-          "selector": "JSON-LD",
-          "value": "Saavedra 1400, Mar del Plata"
-        },
-        "city": {
-          "selector": "JSON-LD",
-          "value": "Mar del Plata"
-        },
-        "priceRaw": {
-          "selector": "JSON-LD",
-          "value": "USD 470000"
-        },
-        "propertyType": {
-          "selector": "JSON-LD",
-          "value": "Chalet en Los Troncos"
-        },
-        "operation": {
-          "selector": "JSON-LD",
-          "value": "Venta"
-        },
-        "neighborhood": {
-          "selector": "property URL/title/address",
-          "value": "Los Troncos"
-        }
-      }
-    },
-    {
-      "inmobiliaria": "Ucci Propiedades",
-      "direccion": "Carlos Pellegrini 3100, Mar del Plata",
-      "barrio": "Playa Grande",
-      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2Fb77f5676-158b-405b-a3b6-b004abfa2dbb%2F1793125700986-w90zdjxi0yq.jpg&w=1200&q=75",
-      "metros": 150,
-      "metrosTotales": 150,
-      "ambientes": 4,
-      "cochera": "Sí",
-      "superficieTipo": "",
-      "precio": 300000,
-      "moneda": "USD",
-      "link": "https://www.uccipropiedades.com/propiedades/b77f5676-158b-405b-a3b6-b004abfa2dbb",
-      "fechaExtraccion": "2026-12-04T13:36:39.008Z",
-      "operacion": "Venta",
-      "tipo": "Chalet",
-      "titulo": "Chalet 4 ambientes | De categoría en venta en el corazón de Playa Grande",
-      "resumen": "Chalet en venta en Mar del Plata. US$ 300.000. Chalet de categoría en venta en el corazón de Playa Grande Ubicado en una excelente esquina de Carlos Pellegrini y San",
-      "revision": [],
-      "evidencia": {
-        "title": {
-          "selector": "h1",
-          "value": "Chalet 4 ambientes | De categoría en venta en el corazón de Playa Grande"
-        },
-        "summary": {
-          "selector": "meta[property='og:description']::attr(content)",
-          "value": "Chalet en venta en Mar del Plata. US$ 300.000. Chalet de categoría en venta en el corazón de Playa Grande Ubicado en una excelente esquina de Carlos Pellegrini y San"
-        },
-        "totalAreaRaw": {
-          "selector": "p.text-xs.text-gray-500: superficie total + text",
-          "value": "Total: 150 m²"
-        },
-        "parkingRaw": {
-          "selector": "p.text-xs.text-gray-500: cocheras + text",
-          "value": "2"
-        },
-        "roomsRaw": {
-          "selector": "p.text-xs.text-gray-500: ambientes + text",
-          "value": "4"
-        },
-        "address": {
-          "selector": "JSON-LD",
-          "value": "Carlos Pellegrini 3100, Mar del Plata"
-        },
-        "city": {
-          "selector": "JSON-LD",
-          "value": "Mar del Plata"
-        },
-        "areaRaw": {
-          "selector": "JSON-LD",
-          "value": "150 m2"
-        },
-        "priceRaw": {
-          "selector": "JSON-LD",
-          "value": "USD 300000"
-        },
-        "propertyType": {
-          "selector": "JSON-LD",
-          "value": "Chalet"
-        },
-        "operation": {
-          "selector": "JSON-LD",
-          "value": "Venta"
-        },
-        "neighborhood": {
-          "selector": "property URL/title/address",
-          "value": "Playa Grande"
-        }
-      }
-    },
-    {
-      "inmobiliaria": "Pernice Propiedades",
-      "direccion": "Rodriguez Peña al 1100",
-      "barrio": "Los Troncos",
-      "fotoPortada": "https://static.tokkobroker.com/sm_pics/12839305_56280146666111069943610514507129273018356244738783518384855101425605582654233_og.jpg",
-      "metros": 230,
-      "metrosTotales": 293,
-      "ambientes": 5,
-      "cochera": "Sí",
-      "superficieTipo": "cubierta",
-      "precio": 483000,
-      "moneda": "USD",
-      "link": "https://www.pernicepropiedades.com/p/12839305-Casa-en-Venta-en-Los-Troncos-Rodriguez-Pe%C3%B1a--al-1100",
-      "fechaExtraccion": "2026-12-04T13:35:56.370Z",
-      "operacion": "Venta",
-      "tipo": "Casa",
-      "titulo": "Casa en Venta de 5 ambientes en Los Troncos",
-      "resumen": "Esta encantadora casa de estilo tradicional con detalles contemporáneos, ubicada en la prestigiosa zona de Los Troncos en Mar del Plata, ofrece un equilibrio perfecto entre estética moderna y calidez hogareña. Desarrollada en dos plantas, la propiedad recibe a sus visitantes con un amplio living comedor, destacado por un hogar revestido en piedra que aporta un toque acogedor. Desde este espacio, una puerta conduce a un pasillo que conecta dos dormitorios con placares y un baño completo, proporcionando comodidad y privacidad.La planta alta alberga dos dormitorios adicionales; uno orientado al frente y otro al contrafrente con acceso a una terraza privada. En esta planta se encuentra también un baño con antebaño. Además, una escalera interna conecta la planta alta con la amplia cocina, equipada con parrilla a gas y salida al patio, lo que otorga una doble circulaciónLa casa cuenta con un garaje con portón eléctrico, espacio de lavadero, trotadora, galería y guardilla, brindando funcionalidad y almacenamiento adicional. Apta para crédito, esta propiedad es ideal para quienes buscan establecerse en una ubicación privilegiada, disfrutando de una excelente calidad de vida.",
-      "revision": [],
-      "evidencia": {
-        "title": {
-          "selector": ".single_property_title h2",
-          "value": "Casa en Venta de 5 ambientes en Los Troncos"
-        },
-        "priceRaw": {
-          "selector": "price within matching operation block",
-          "value": "USD 483.000"
-        },
-        "operation": {
-          "selector": "operation block matching property URL",
-          "value": "Venta"
-        },
-        "propertyType": {
-          "selector": ".prop-ref-code",
-          "value": "PHO12839305 | Casa"
-        },
-        "summary": {
-          "selector": ".full-description",
-          "value": "Esta encantadora casa de estilo tradicional con detalles contemporáneos, ubicada en la prestigiosa zona de Los Troncos en Mar del Plata, ofrece un equilibrio perfecto entre estética moderna y calidez hogareña. Desarrollada en dos plantas, la propiedad recibe a sus visitantes con un amplio living comedor, destacado por un hogar revestido en piedra que aporta un toque acogedor. Desde este espacio, una puerta conduce a un pasillo que conecta dos dormitorios con placares y un baño completo, proporcionando comodidad y privacidad.La planta alta alberga dos dormitorios adicionales; uno orientado al frente y otro al contrafrente con acceso a una terraza privada. En esta planta se encuentra también un baño con antebaño. Además, una escalera interna conecta la planta alta con la amplia cocina, equipada con parrilla a gas y salida al patio, lo que otorga una doble circulaciónLa casa cuenta con un garaje con portón eléctrico, espacio de lavadero, trotadora, galería y guardilla, brindando funcionalidad y almacenamiento adicional. Apta para crédito, esta propiedad es ideal para quienes buscan establecerse en una ubicación privilegiada, disfrutando de una excelente calidad de vida."
-        },
-        "parkingRaw": {
-          "selector": "parking label + value",
-          "value": "2"
-        },
-        "neighborhood": {
-          "selector": ".single_property_title p",
-          "value": "Los Troncos"
-        },
-        "address": {
-          "selector": ".single_property_title p",
-          "value": "Rodriguez Peña al 1100"
-        },
-        "roomsRaw": {
-          "selector": "Ambientes: + value",
-          "value": "5"
-        },
-        "areaRaw": {
-          "selector": "Cubierta: + value",
-          "value": "230 m²"
-        },
-        "totalAreaRaw": {
-          "selector": "Total: + value",
-          "value": "Total: 293 m²"
-        }
-      }
-    },
-    {
       "inmobiliaria": "Pernice Propiedades",
       "direccion": "Alvear al 3600",
       "barrio": "Los Troncos",
@@ -4107,6 +3819,76 @@
         "areaRaw": {
           "selector": "Cubierta: + value",
           "value": "209 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "San Lorenzo 1100, Mar del Plata",
+      "barrio": "Güemes",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F21e7b0c0-ad2f-4334-92a2-3fb31f713112%2F1793018614712-l23hca6dwt.jpg&w=1200&q=75",
+      "metros": 175,
+      "metrosTotales": 342,
+      "ambientes": 3,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 295000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/21e7b0c0-ad2f-4334-92a2-3fb31f713112",
+      "fechaExtraccion": "2026-12-04T13:36:18.982Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "VENTA Chalet 3 ambientes | San Lorenzo 1100, Zona Güemes",
+      "resumen": "Chalet en venta en Mar del Plata. US$ 295.000. CHALET EN VENTA | ZONA GÜEMES Ubicado sobre calle San Lorenzo, a metros de su intersección con Viamonte, encontramos es",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "VENTA Chalet 3 ambientes | San Lorenzo 1100, Zona Güemes"
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Mar del Plata. US$ 295.000. CHALET EN VENTA | ZONA GÜEMES Ubicado sobre calle San Lorenzo, a metros de su intersección con Viamonte, encontramos es"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 342 m²"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 175 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "2"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "3"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "San Lorenzo 1100, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 295000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Güemes"
         }
       }
     },
@@ -4235,6 +4017,76 @@
         "areaRaw": {
           "selector": "Cubierta: + value",
           "value": "150 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Almafuerte 1000, Mar del Plata",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2Fd30c43dc-d62b-4676-979e-2d61e653ba4f%2F1788376975007-xy6eiec1ruo.jpg&w=1200&q=75",
+      "metros": 200,
+      "metrosTotales": 576,
+      "ambientes": 4,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 440000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/d30c43dc-d62b-4676-979e-2d61e653ba4f",
+      "fechaExtraccion": "2026-12-04T13:36:24.314Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "VENTA Chalet 4 ambientes | Almafuerte 1000, Los Troncos.",
+      "resumen": "Chalet en venta en Los Troncos, Mar del Plata. US$ 440.000. Chalet de 4 ambientes en Venta – Los Troncos Ubicado en el corazón de Los Troncos, sobre calle Almafuerte, entre Viamon",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "VENTA Chalet 4 ambientes | Almafuerte 1000, Los Troncos."
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Los Troncos, Mar del Plata. US$ 440.000. Chalet de 4 ambientes en Venta – Los Troncos Ubicado en el corazón de Los Troncos, sobre calle Almafuerte, entre Viamon"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 576 m²"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 200 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "1"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "4"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Almafuerte 1000, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 440000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet en Los Troncos"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Los Troncos"
         }
       }
     },
@@ -4433,6 +4285,146 @@
       }
     },
     {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Leandro N. Alem 3200, Mar del Plata",
+      "barrio": "Playa Grande",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F769e8612-0a5b-4f2b-a5a6-37c90c0dffb1%2F1788187503622-7foavnfxg7j.jpg&w=1200&q=75",
+      "metros": 194,
+      "metrosTotales": 147,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 330000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/769e8612-0a5b-4f2b-a5a6-37c90c0dffb1",
+      "fechaExtraccion": "2026-12-04T13:36:33.657Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "VENTA Chalet 5 ambientes | Alem & Gral Roca, Playa Grande",
+      "resumen": "Chalet en venta en Playa Grande, Mar del Plata. US$ 330.000. Chalet en venta sobre importante esquina – Playa Grande Ubicado en una importante esquina del barrio Playa Grande, este",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "VENTA Chalet 5 ambientes | Alem & Gral Roca, Playa Grande"
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Playa Grande, Mar del Plata. US$ 330.000. Chalet en venta sobre importante esquina – Playa Grande Ubicado en una importante esquina del barrio Playa Grande, este"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 147 m²"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 194 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "1"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "5"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Leandro N. Alem 3200, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 330000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet en Playa Grande"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Playa Grande"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Saavedra 1400, Mar del Plata",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F4b15730f-fab7-48bc-9f5e-8edbc8fd2730%2F1788187176445-i746lir8zy.jpg&w=1200&q=75",
+      "metros": 430,
+      "metrosTotales": 736,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 470000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/4b15730f-fab7-48bc-9f5e-8edbc8fd2730",
+      "fechaExtraccion": "2026-12-04T13:36:34.994Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "VENTA Chalet 5 ambientes con dependencia | Saavedra 1400, Los Troncos.",
+      "resumen": "Chalet en venta en Los Troncos, Mar del Plata. US$ 470.000. CHALET EN VENTA | LOS TRONCOS Importante chalet de cinco ambientes desarrollado en dos plantas, emplazado sobre un ampl",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "VENTA Chalet 5 ambientes con dependencia | Saavedra 1400, Los Troncos."
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Los Troncos, Mar del Plata. US$ 470.000. CHALET EN VENTA | LOS TRONCOS Importante chalet de cinco ambientes desarrollado en dos plantas, emplazado sobre un ampl"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 736 m²"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 430 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "2"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "5"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Saavedra 1400, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 470000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet en Los Troncos"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Los Troncos"
+        }
+      }
+    },
+    {
       "inmobiliaria": "Pernice Propiedades",
       "direccion": "General Rivas al 3100",
       "barrio": "Los Troncos",
@@ -4491,6 +4483,76 @@
         "areaRaw": {
           "selector": "Cubierta: + value",
           "value": "142 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Carlos Pellegrini 3100, Mar del Plata",
+      "barrio": "Playa Grande",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2Fb77f5676-158b-405b-a3b6-b004abfa2dbb%2F1793125700986-w90zdjxi0yq.jpg&w=1200&q=75",
+      "metros": 150,
+      "metrosTotales": 150,
+      "ambientes": 4,
+      "cochera": "Sí",
+      "superficieTipo": "",
+      "precio": 300000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/b77f5676-158b-405b-a3b6-b004abfa2dbb",
+      "fechaExtraccion": "2026-12-04T13:36:39.008Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "Chalet 4 ambientes | De categoría en venta en el corazón de Playa Grande",
+      "resumen": "Chalet en venta en Mar del Plata. US$ 300.000. Chalet de categoría en venta en el corazón de Playa Grande Ubicado en una excelente esquina de Carlos Pellegrini y San",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "Chalet 4 ambientes | De categoría en venta en el corazón de Playa Grande"
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Mar del Plata. US$ 300.000. Chalet de categoría en venta en el corazón de Playa Grande Ubicado en una excelente esquina de Carlos Pellegrini y San"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 150 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "2"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "4"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Carlos Pellegrini 3100, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "areaRaw": {
+          "selector": "JSON-LD",
+          "value": "150 m2"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 300000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Playa Grande"
         }
       }
     },
@@ -4875,50 +4937,1399 @@
       }
     },
     {
-      "inmobiliaria": "Insabella Propiedades",
-      "direccion": "Alsina 3851 entre Formosa y Matheu",
-      "barrio": "Divino Rostro",
-      "fotoPortada": "https://static.tokkobroker.com/sm_pics/8540624_101573167826767116933709052204419607777922615669612895235372248269632660411012_og.jpg",
-      "metros": null,
-      "metrosTotales": 200,
-      "ambientes": 5,
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Pellegrini 3300",
+      "barrio": "Playa Grande",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/7780025_29315336357609109611071798044534394588460526494026501831806770889644770025495.jpg",
+      "metros": 750,
+      "metrosTotales": null,
+      "ambientes": null,
       "cochera": "No informado",
-      "superficieTipo": "",
-      "precio": 420000,
+      "superficieTipo": "terreno",
+      "precio": 680000,
       "moneda": "USD",
-      "link": "https://www.insabellapropiedades.com/p/8540624-Casa-en-Venta-en-Divino-Rostro-Alsina-3851--entre-Formosa-y-Matheu",
-      "fechaExtraccion": "2026-12-04T13:35:56.792Z",
+      "link": "https://roblescasascampos.com/propiedades/lotes-en-block-o-por-separado-en-el-excelente-barrio-playa-grande",
+      "fechaExtraccion": "2026-12-04T13:42:30.686Z",
       "operacion": "Venta",
-      "tipo": "Casa",
-      "titulo": "Casa en Venta en Divino Rostro - Alsina 3851 entre Formosa y Matheu",
-      "resumen": "",
+      "tipo": "Terreno",
+      "titulo": "Lotes en block o por separado en el excelente barrio Playa Grande",
+      "resumen": "En el excelente entorno del barrio Playa Grande se encuentran estos dos lotes en block de 750 m2 totales, con 17,32 mts de frente y 43,30 mts de fondo. Posibilidad de adquirir por separado.",
       "revision": [
-        "metros: missing or uncertain"
+        "ambientes: missing or uncertain"
       ],
       "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Pellegrini 3300"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Lotes en block o por separado en el excelente barrio Playa Grande"
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Playa Grande"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 750.00 m2"
+        },
         "totalAreaRaw": {
-          "selector": "#lista_superficies li:contains('Total Construido:')",
-          "value": "Total Construido: 200 m²"
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 680000.00"
         },
         "roomsRaw": {
-          "selector": "#lista_informacion_basica li:contains('Ambientes')",
-          "value": "Ambientes : 5"
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Viamonte antesquina Primera Junta",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/7391538_17863144659187029378327792778869732748062694575495906740597754642599120149884.jpg",
+      "metros": 604.6,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 550000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/lote-en-excelente-ubicacion-de-los-troncos",
+      "fechaExtraccion": "2026-12-04T13:42:30.688Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Lote en excelente ubicación de Los Troncos",
+      "resumen": "En el inmejorable entorno del exclusivo barrio Los Troncos se encuentra este lote de 604,60 m2, con 20 mts de frente y 30,23 mts de fondo.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Viamonte antesquina Primera Junta"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Lote en excelente ubicación de Los Troncos"
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Los Troncos"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 604.60 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 550000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Las Heras al 3400",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/3705199_59071197716743188003976675061344516178428981507058873249937413660165847766261.jpg",
+      "metros": 828,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 465000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/importante-lote-en-el-exclusivo-barrio-los-troncos",
+      "fechaExtraccion": "2026-12-04T13:42:30.692Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Importante lote en el exclusivo barrio Los Troncos.",
+      "resumen": "En el excelente y exclusivo entorno del barrio Los Troncos, se encuentra este importante lote de 828 m2, con frente de 20 mts y fondo de 41,43 mts.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Las Heras al 3400"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Importante lote en el  exclusivo barrio Los Troncos."
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Los Troncos"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 828.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 465000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Mendoza 2000",
+      "barrio": "Stella Maris",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/7786381_24785613828099354022408416178259170874939075990937835252277509527756376992293.jpg",
+      "metros": 179,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 430000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/lote-apto-desarrollo-a-metros-del-mar-en-el-barrio-stella-maris",
+      "fechaExtraccion": "2026-12-04T13:42:30.693Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Lote apto desarrollo a metros del mar, en el barrio Stella Maris",
+      "resumen": "En el excelente entorno del barrio Stella Maris, a metros del mar, se encuentra este lote de 179 m2, con 10,39 mts de frente y 17,21 mts de fondo. Actualmente cuenta con chalet de 238 m2, desarrollada en dos plantas, cuenta al ingresar con estar comedor, cocina, toilette y patio. Luego en planta alta, posee escritorio con salida a terraza, tres cómodos dormitorios y dos baños completos. Se encuentra emplazada sobre distrito R3, con factibilidad de construcción.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Mendoza  2000"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Lote apto desarrollo a metros del mar, en el barrio Stella Maris"
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Stella Maris"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 179.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 430000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Lamadrid 3500",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/7776760_70409353217115617825827799807112825359169383516088850765126345916115022085034.jpg",
+      "metros": 562,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 390000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/terreno-en-el-excelente-barrio-los-troncos",
+      "fechaExtraccion": "2026-12-04T13:42:30.696Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en el excelente barrio Los Troncos",
+      "resumen": "En el excelente barrio Los Troncos se encuentra este lote de 562 m2, con 12,99 mts de frente y 43,30 mts de fondo.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Lamadrid 3500"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Terreno en el excelente barrio Los Troncos"
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Los Troncos"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 562.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 390000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Sarmiento 2900",
+      "barrio": "Güemes",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/7514163_75163127023073001058911325110808651052822277662600023276294535246899934706547.jpg",
+      "metros": 333,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 350000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/lote-apto-desarrollo-en-zona-guemes",
+      "fechaExtraccion": "2026-12-04T13:42:30.699Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Lote apto desarrollo en zona Güemes",
+      "resumen": "En excelente ubicación de zona Guemes, se encuentra ese lote de 333 m2, con 10 mts de frente y 33,30 de fondo. Emplazado sobre distrito R4, con factibilidad de construcción.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Sarmiento 2900"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Lote apto desarrollo en zona Güemes"
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Guemes"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 333.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 350000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Pellegrini 3300",
+      "barrio": "Playa Grande",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/7780075_57749034329377586700630840861878879259638324036187990169639521794027908621164.jpg",
+      "metros": 375,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 340000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/lote-en-inmejorable-ubicacion-del-barrio-playa-grande",
+      "fechaExtraccion": "2026-12-04T13:42:30.699Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Lote en inmejorable ubicacion del barrio Playa Grande",
+      "resumen": "En el excelente entorno del barrio Playa Grande se encuentran este lote de 375 m2 totales, con 8,66 mts de frente y 43,30 mts de fondo. Posibilidad de adquirir en block con lote lindero.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Pellegrini 3300"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Lote en inmejorable ubicacion del barrio Playa Grande"
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Playa Grande"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 375.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 340000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Lamadrid al 2300",
+      "barrio": "Güemes",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/113751544511785477898819922920326615532959235609446447480227065060461339518606.jpg",
+      "metros": 286,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 320000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/lote-para-desarrollo-en-zona-plaza-colon",
+      "fechaExtraccion": "2026-12-04T13:42:30.701Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Lote para desarrollo en zona Plaza Colón.",
+      "resumen": "Cercano a Plaza Colón y a la Rambla de la ciudad, se encuentra este lote para desarrollo de 286 m2, con 12,50 mts de frente por 22,87 mts de fondo. Emplazado sobre distrito R1, zona destinada a la localización de uso residencial de densidad media con viviendas individuales y colectivas. El lote cuenta con factibilidad para construir 1.215 m2 en planta baja más ocho pisos superiores para uso residencial ó 1.458 m2 en planta baja más ocho pisos superiores para otros usos.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Lamadrid al 2300"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Lote para desarrollo en zona Plaza Colón."
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Guemes"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 286.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 320000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Falucho al 1600",
+      "barrio": "Güemes",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/6529107_29698052534829118562426060520194885128859268175405062704460825658389126304323.jpg",
+      "metros": 207,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 310000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/terreno-en-excelente-entorno-de-zona-guemes",
+      "fechaExtraccion": "2026-12-04T13:42:30.702Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en excelente entorno de zona Güemes",
+      "resumen": "En excelente ubicación, a metro de Av. Colon y del Centro Cultural y Comercial Paseo Aldrey, se encuentra este terreno de 207 m2, con 10,39 mts. de frente y 20 mts. de fondo. Emplazado sobre distrito R1.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Falucho al 1600"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Terreno en excelente entorno de zona Güemes"
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Guemes"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 207.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 310000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Alsina al 4000",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/106161734839058042906052853659588929576678369826273881153334281500886232828295.jpg",
+      "metros": 415.6,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 300000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/excelente-lote-en-exclusiva-manzana-del-barrio-los-troncos-2",
+      "fechaExtraccion": "2026-12-04T13:42:30.702Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Excelente lote en exclusiva manzana del barrio Los Troncos.",
+      "resumen": "En inmejorable ubicación del barrio Los Troncos y con la exclusividad de una manzana única, se encuentre este excelente lote de 415,6 m2, con 20,78 mts de frente sobre calle Alsina y 20 mts de fondo.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Alsina al 4000"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Excelente lote en exclusiva manzana del barrio Los Troncos."
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Los Troncos"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 415.60 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 300000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Primera Junta esquina Guemes",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/25770845711932603094672390457956098295199350736983317134265310885469870624626.jpg",
+      "metros": 501,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 295000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/lote-en-esquina-del-excelente-barrio-los-troncos",
+      "fechaExtraccion": "2026-12-04T13:42:30.703Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Lote en esquina del excelente barrio Los Troncos.",
+      "resumen": "En excelente y exclusivo entorno del barrio Los Troncos, se ubica este lote en esquina de 501 m2, con 44,24 mts lineales de frente.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Primera Junta esquina Guemes"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Lote en esquina del excelente barrio Los Troncos. "
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Los Troncos"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 501.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 295000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Alem 2800",
+      "barrio": "Playa Grande",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/7767163_75871747931965857772803827759622695268639316208624397785939158156972703068529.jpg",
+      "metros": 234,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 290000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/terreno-en-el-excelente-entorno-de-playa-grande",
+      "fechaExtraccion": "2026-12-04T13:42:30.703Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en el excelente entorno de Playa Grande",
+      "resumen": "En el excelente entorno del barrio Playa Grande, sobre calle Alem y a metros del mar, se encuentra este lote de 234 m2, con 10,39 mts de frente y 22,52 mts de fondo. Actualmente cuenta con chalet a reciclar de 175 m2 construidos, desarrollados en dos plantas.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Alem 2800"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Terreno en el excelente entorno de Playa Grande"
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Playa Grande"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 234.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 290000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Lamadrid 3800",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/8074450_71528788303932623023601567652454248055822958732580525883779302738847475954002.jpg",
+      "metros": 424,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 290000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/terreno-en-el-exclusivo-entorno-de-los-troncos",
+      "fechaExtraccion": "2026-12-04T13:42:30.703Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en el exclusivo entorno de Los Troncos",
+      "resumen": "En el excelente entorno del barrio Los Troncos, se encuentra este terreno de 424 m2, con 15 mts de frente y 28,30 mts de fondo.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Lamadrid 3800"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Terreno en el exclusivo entorno de Los Troncos"
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Los Troncos"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 424.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 290000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Castelli 1100",
+      "barrio": "Güemes",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/7749513_46647843815396852292741109535786580448590978054921711629783404269401289973901.jpg",
+      "metros": 342,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 220000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/terreno-a-metros-de-calle-guemes",
+      "fechaExtraccion": "2026-12-04T13:42:30.710Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno a metros de calle Guemes",
+      "resumen": "A metros de la calle Guemes, se encuentra este lote de 342 m2, con 10.39 mts. de frente por Castelli y 32.91 mts. de fondo. Se encuentra emplazado sobre distrito R7.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Castelli  1100"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Terreno a metros de calle Guemes"
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Guemes"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 342.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 220000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Olavarria al 4000",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/61963931762384943759778405205547354194433149550937866596824559203254081989404.jpg",
+      "metros": 234,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 185000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/excelente-lote-en-exclusiva-manzana-del-barrio-los-troncos",
+      "fechaExtraccion": "2026-12-04T13:42:30.714Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Excelente lote en exclusiva manzana del barrio Los Troncos.",
+      "resumen": "En inmejorable ubicación del barrio Los Troncos y con la exclusividad de una manzana única, se encuentre este excelente lote de 234 m2, con 10,39 mts de frente sobre calle Almafuerte y 22,52 mts de fondo.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Olavarria al 4000"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Excelente lote en exclusiva manzana del barrio Los Troncos."
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Los Troncos"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 234.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 185000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Robles Casas & Campos",
+      "direccion": "Laprida 1400",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/pictures/2771474930518609887512359775242595802704814864904195578239632652714972670022.jpg",
+      "metros": 234,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 170000,
+      "moneda": "USD",
+      "link": "https://roblescasascampos.com/propiedades/excelente-lote-en-exclusiva-manzana-del-barrio-los-troncos-3",
+      "fechaExtraccion": "2026-12-04T13:42:30.716Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Excelente lote en exclusiva manzana del barrio Los Troncos.",
+      "resumen": "En inmejorable ubicación del barrio Los Troncos y con la exclusividad de una manzana única, se encuentre este excelente lote de 234 m2, con 10,39 mts de frente sobre calle Alsina y 22,52 mts de fondo.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": "Robles property JSON: address",
+          "value": "Laprida 1400"
+        },
+        "title": {
+          "selector": "Robles property JSON: title",
+          "value": "Excelente lote en exclusiva manzana del barrio Los Troncos."
+        },
+        "neighborhood": {
+          "selector": "Robles property JSON: neighborhood",
+          "value": "Los Troncos"
+        },
+        "city": {
+          "selector": "Robles property JSON: city",
+          "value": "Mar Del Plata"
+        },
+        "operation": {
+          "selector": "Robles property JSON: operation",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "Robles property JSON: propertyType",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "Robles property JSON: areaRaw",
+          "value": "Terreno: 234.00 m2"
+        },
+        "totalAreaRaw": {
+          "selector": "Robles property JSON: totalAreaRaw",
+          "value": ""
+        },
+        "priceRaw": {
+          "selector": "Robles property JSON: priceRaw",
+          "value": "USD 170000.00"
+        },
+        "roomsRaw": {
+          "selector": "Robles property JSON: roomsRaw",
+          "value": 0
+        },
+        "parkingRaw": {
+          "selector": "Robles property JSON: parkingRaw",
+          "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Lamadrid al 3500",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/14409902_83925289331989192447507861345936545776143339701831474539880951139491536046531_og.jpg",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 390000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/14409902-Terreno-en-Venta-en-Los-Troncos-Lamadrid-al-3500",
+      "fechaExtraccion": "2026-12-04T13:42:37.306Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Los Troncos",
+      "resumen": "Terreno en venta en la prestigiosa zona de Los Troncos, Mar del Plata. Ubicado en Lamadrid al 3500, este lote cuenta con una superficie total de 562 m2, con medidas de 12.99 x 43.30 metros. Ideal para desarrollar un proyecto residencial en una de las áreas más buscadas de la Costa Atlántica. Precio: U$S 390.000. Una oportunidad única para inversores o para quienes buscan construir su hogar en un entorno privilegiado.",
+      "revision": [
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Terreno en Venta en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 390.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PLA14409902 | Terreno"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Terreno en venta en la prestigiosa zona de Los Troncos, Mar del Plata. Ubicado en Lamadrid al 3500, este lote cuenta con una superficie total de 562 m2, con medidas de 12.99 x 43.30 metros. Ideal para desarrollar un proyecto residencial en una de las áreas más buscadas de la Costa Atlántica. Precio: U$S 390.000. Una oportunidad única para inversores o para quienes buscan construir su hogar en un entorno privilegiado."
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
         },
         "address": {
+          "selector": ".single_property_title p",
+          "value": "Lamadrid al 3500"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Alsina al 3500",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/118082684_og.jpg",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 265000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/7806815-Terreno-en-Venta-en-Los-Troncos-Alsina--al-3500",
+      "fechaExtraccion": "2026-12-04T13:42:53.193Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Venta Terreno de 375 m2 en Los Troncos",
+      "resumen": "Oportunidad única de inversión en el prestigioso barrio Los Troncos. Presentamos un lote de 375 m2, estratégicamente ubicado . Este terreno se entrega completamente demolido y prolijamente acondicionado, listo para construir con planos aprobados, lo que lo convierte en una opción ideal para desarrollar su proyecto residencial o comercial.Los Troncos es conocido por su entorno residencial de alta categoría, con calles arboladas y una atmósfera tranquila, brindando una excelente calidad de vida. La propiedad cuenta con un frente de 10.83 metros y una profundidad de 34.64 metros, ofreciendo un espacio versátil para el diseño arquitectónico que desee implementar.En cuanto a servicios, el lote dispone de todas las conexiones esenciales, incluyendo agua corriente, cloaca, gas natural, electricidad, internet, pavimento, teléfono, cable y alumbrado público, asegurando comodidad y conectividad.No pierda la oportunidad de adquirir este lote en una ubicación privilegiada, ideal para aquellos que buscan invertir en una de las mejores zonas de Mar del Plata.",
+      "revision": [
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Terreno de 375 m2 en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 265.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PLA7806815 | Terreno"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Oportunidad única de inversión en el prestigioso barrio Los Troncos. Presentamos un lote de 375 m2, estratégicamente ubicado . Este terreno se entrega completamente demolido y prolijamente acondicionado, listo para construir con planos aprobados, lo que lo convierte en una opción ideal para desarrollar su proyecto residencial o comercial.Los Troncos es conocido por su entorno residencial de alta categoría, con calles arboladas y una atmósfera tranquila, brindando una excelente calidad de vida. La propiedad cuenta con un frente de 10.83 metros y una profundidad de 34.64 metros, ofreciendo un espacio versátil para el diseño arquitectónico que desee implementar.En cuanto a servicios, el lote dispone de todas las conexiones esenciales, incluyendo agua corriente, cloaca, gas natural, electricidad, internet, pavimento, teléfono, cable y alumbrado público, asegurando comodidad y conectividad.No pierda la oportunidad de adquirir este lote en una ubicación privilegiada, ideal para aquellos que buscan invertir en una de las mejores zonas de Mar del Plata."
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Alsina al 3500"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Alsina al 3500",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/118083870_og.jpg",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 265000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/7806855-Terreno-en-Venta-en-Los-Troncos-Alsina--al-3500",
+      "fechaExtraccion": "2026-12-04T13:42:54.926Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Venta Terreno de 375 m2 en Los Troncos",
+      "resumen": "Lote de 375 m2, estratégicamente ubicado . Este terreno se entrega completamente demolido y prolijamente acondicionado, listo para construir con planos aprobados, lo que lo convierte en una opción ideal para desarrollar su proyecto residencial o comercial.Los Troncos es conocido por su entorno residencial de alta categoría, con calles arboladas y una atmósfera tranquila, brindando una excelente calidad de vida. La propiedad cuenta con un frente de 10.83 metros y una profundidad de 34.64 metros, ofreciendo un espacio versátil para el diseño arquitectónico que desee implementar. Oportunidad única de inversión en este prestigioso barrioEn cuanto a servicios, el lote dispone de todas las conexiones esenciales, incluyendo agua corriente, cloaca, gas natural, electricidad, internet, pavimento, teléfono, cable y alumbrado público, asegurando comodidad y conectividad.Una ubicación privilegiada, ideal para aquellos que buscan invertir en una de las mejores zonas de Mar del Plata.",
+      "revision": [
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Terreno de 375 m2 en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 265.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PLA7806855 | Terreno"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Lote de 375 m2, estratégicamente ubicado . Este terreno se entrega completamente demolido y prolijamente acondicionado, listo para construir con planos aprobados, lo que lo convierte en una opción ideal para desarrollar su proyecto residencial o comercial.Los Troncos es conocido por su entorno residencial de alta categoría, con calles arboladas y una atmósfera tranquila, brindando una excelente calidad de vida. La propiedad cuenta con un frente de 10.83 metros y una profundidad de 34.64 metros, ofreciendo un espacio versátil para el diseño arquitectónico que desee implementar. Oportunidad única de inversión en este prestigioso barrioEn cuanto a servicios, el lote dispone de todas las conexiones esenciales, incluyendo agua corriente, cloaca, gas natural, electricidad, internet, pavimento, teléfono, cable y alumbrado público, asegurando comodidad y conectividad.Una ubicación privilegiada, ideal para aquellos que buscan invertir en una de las mejores zonas de Mar del Plata."
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Alsina al 3500"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Alsina al 3500",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/118084025_og.jpg",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 225000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/7806875-Terreno-en-Venta-en-Los-Troncos-Alsina--al-3500",
+      "fechaExtraccion": "2026-12-04T13:42:56.691Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Venta Terreno de 300 m2 en Los Troncos",
+      "resumen": "RETASADO ANTES USD 240000AHORA USD 225000 libre de gastosLote de 300 m2, estratégicamente ubicado en esquina. Este terreno se entrega completamente demolido y prolijamente acondicionado, listo para construir con planos aprobados, lo que lo convierte en una opción ideal para desarrollar su proyecto residencial o comercial.Los Troncos es conocido por su entorno residencial de alta categoría, con calles arboladas y una atmósfera tranquila, brindando una excelente calidad de vida. La propiedad cuenta con un frente de 13.86 metros y una profundidad de 21.68 metros, ofreciendo un espacio versátil para el diseño arquitectónico que desee implementar. Oportunidad única de inversión en este prestigioso barrioEn cuanto a servicios, el barrio dispone de todas las conexiones esenciales, incluyendo agua corriente, cloaca, gas natural, electricidad, internet, pavimento, teléfono, cable y alumbrado público, asegurando comodidad y conectividad.Una ubicación privilegiada, ideal para aquellos que buscan invertir en una de las mejores zonas de Mar del Plata.",
+      "revision": [
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Terreno de 300 m2 en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 225.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PLA7806875 | Terreno"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "RETASADO ANTES USD 240000AHORA USD 225000 libre de gastosLote de 300 m2, estratégicamente ubicado en esquina. Este terreno se entrega completamente demolido y prolijamente acondicionado, listo para construir con planos aprobados, lo que lo convierte en una opción ideal para desarrollar su proyecto residencial o comercial.Los Troncos es conocido por su entorno residencial de alta categoría, con calles arboladas y una atmósfera tranquila, brindando una excelente calidad de vida. La propiedad cuenta con un frente de 13.86 metros y una profundidad de 21.68 metros, ofreciendo un espacio versátil para el diseño arquitectónico que desee implementar. Oportunidad única de inversión en este prestigioso barrioEn cuanto a servicios, el barrio dispone de todas las conexiones esenciales, incluyendo agua corriente, cloaca, gas natural, electricidad, internet, pavimento, teléfono, cable y alumbrado público, asegurando comodidad y conectividad.Una ubicación privilegiada, ideal para aquellos que buscan invertir en una de las mejores zonas de Mar del Plata."
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Alsina al 3500"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Primera Junta al 1300",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/8484370_97813663320445703622013572249901084015767964630960074370595481156512263190838_og.jpg",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 380000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/8484370-Terreno-en-Venta-en-Los-Troncos-Primera-Junta-al-1300",
+      "fechaExtraccion": "2026-12-04T13:43:19.360Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Venta Terreno en Los Troncos con financiamiento",
+      "resumen": "Ubicado en el prestigioso barrio de Los Troncos en Mar del Plata, este terreno ofrece una oportunidad única para desarrollar el hogar de sus sueños o una inversión segura. Situado en Primera Junta al 1300, el terreno cuenta con una generosa superficie total de 505 m2, con un frente de 18 metros y un fondo de 28.05 metros, lo que brinda un espacio amplio y versátil para múltiples posibilidades de construcción.Los Troncos es conocido por su entorno tranquilo y seguro, a solo minutos de la Costa Atlántica y el vibrante centro de Mar del Plata. Además, cuenta con un jardín y una pileta, elementos que añaden valor y atractivo al terreno, permitiendo disfrutar de momentos de relax y esparcimiento.>> Posibilidad de financiación USD 180.000 en efectivo y 20 cuotas de USD 10.000 No deje pasar la ocasión de adquirir un terreno en una de las zonas más codiciadas de Mar del Plata, donde la calidad de vida y la inversión se conjugan en un solo lugar.",
+      "revision": [
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Terreno en Los Troncos con financiamiento"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 380.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PLA8484370 | Terreno"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Ubicado en el prestigioso barrio de Los Troncos en Mar del Plata, este terreno ofrece una oportunidad única para desarrollar el hogar de sus sueños o una inversión segura. Situado en Primera Junta al 1300, el terreno cuenta con una generosa superficie total de 505 m2, con un frente de 18 metros y un fondo de 28.05 metros, lo que brinda un espacio amplio y versátil para múltiples posibilidades de construcción.Los Troncos es conocido por su entorno tranquilo y seguro, a solo minutos de la Costa Atlántica y el vibrante centro de Mar del Plata. Además, cuenta con un jardín y una pileta, elementos que añaden valor y atractivo al terreno, permitiendo disfrutar de momentos de relax y esparcimiento.>> Posibilidad de financiación USD 180.000 en efectivo y 20 cuotas de USD 10.000 No deje pasar la ocasión de adquirir un terreno en una de las zonas más codiciadas de Mar del Plata, donde la calidad de vida y la inversión se conjugan en un solo lugar."
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Primera Junta al 1300"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Insabella Propiedades",
+      "direccion": "Sarmiento 2426 entre Gascón y Falucho",
+      "barrio": "Güemes",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/86823341_og.jpg",
+      "metros": 388,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 420000,
+      "moneda": "USD",
+      "link": "https://www.insabellapropiedades.com/p/2830103-Terreno-en-Venta-en-Guemes-Sarmiento-2426-entre-Gasc%C3%B3n-y-Falucho",
+      "fechaExtraccion": "2026-12-04T13:42:55.424Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Guemes - Sarmiento 2426 entre Gascón y Falucho",
+      "resumen": "",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
           "selector": ".title-address",
-          "value": "Alsina 3851 entre Formosa y Matheu"
+          "value": "Sarmiento 2426 entre Gascón y Falucho"
         },
         "title": {
           "selector": "meta[property='og:title']::attr(content)",
-          "value": "Casa en Venta en Divino Rostro - Alsina 3851 entre Formosa y Matheu"
+          "value": "Terreno en Venta en Guemes - Sarmiento 2426 entre Gascón y Falucho"
         },
         "priceRaw": {
           "selector": "price within matching operation block",
           "value": "USD420.000"
         },
+        "areaRaw": {
+          "selector": "#lista_superficies li:contains('Terreno:')",
+          "value": "Terreno: 388 m²"
+        },
         "neighborhood": {
           "selector": ".ficha_detalle_item:has(b:contains('Ubicación'))",
-          "value": "Divino Rostro"
+          "value": "Guemes"
         },
         "operation": {
           "selector": "operation block matching property URL",
@@ -4926,11 +6337,67 @@
         },
         "propertyType": {
           "selector": ".ficha_detalle_item:has(b:contains('Tipo de Propiedad'))",
-          "value": "Tipo de PropiedadCasa"
+          "value": "Tipo de PropiedadTerreno"
         },
         "city": {
           "selector": ".slider-thumb::attr(alt)",
-          "value": "Foto Casa en Venta en Divino Rostro, Mar Del Plata Alsina 3851 entre Formosa y Matheu"
+          "value": "Foto Terreno en Venta en Guemes, Mar Del Plata Sarmiento 2426 entre Gascón y Falucho"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Insabella Propiedades",
+      "direccion": "Lamadrid 2627 entre Alberti y Rawson",
+      "barrio": "Güemes",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/95122963_og.jpg",
+      "metros": 225,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "cubierta",
+      "precio": 350000,
+      "moneda": "USD",
+      "link": "https://www.insabellapropiedades.com/p/6738595-Terreno-en-Venta-en-Guemes--Lamadrid-2627-entre-Alberti-y-Rawson",
+      "fechaExtraccion": "2026-12-04T13:43:06.006Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Guemes - Lamadrid 2627 entre Alberti y Rawson",
+      "resumen": "",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": ".title-address",
+          "value": "Lamadrid 2627 entre Alberti y Rawson"
+        },
+        "title": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Terreno en Venta en Guemes - Lamadrid 2627 entre Alberti y Rawson"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD350.000"
+        },
+        "areaRaw": {
+          "selector": "#lista_superficies li:contains('Cubierta:')",
+          "value": "Cubierta: 225 m²"
+        },
+        "neighborhood": {
+          "selector": ".ficha_detalle_item:has(b:contains('Ubicación'))",
+          "value": "Guemes"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".ficha_detalle_item:has(b:contains('Tipo de Propiedad'))",
+          "value": "Tipo de PropiedadTerreno"
+        },
+        "city": {
+          "selector": ".slider-thumb::attr(alt)",
+          "value": "Foto Terreno en Venta en Guemes, Mar Del Plata Lamadrid 2627 entre Alberti y Rawson"
         }
       }
     },
@@ -13875,6 +15342,1119 @@
         "parkingRaw": {
           "selector": "Robles property JSON: parkingRaw",
           "value": "1"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Palma Propiedades",
+      "direccion": "General Rivas 4050",
+      "barrio": "Los Troncos",
+      "metros": 420,
+      "metrosTotales": 420,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "total",
+      "precio": 275000,
+      "moneda": "USD",
+      "link": "https://www.palmapropiedades.com.ar/terreno-venta-los-troncos_460340_propiedad-inmobiliaria.html",
+      "fechaExtraccion": "2026-10-23T11:57:07.929Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Los Troncos",
+      "resumen": "Lote único frente al Parque Primavesi, zona Los Troncos. Medidas: 10,39 x 43,30m. Superficie total: 450m2 No dudes en consultarnos! Para obtener más información del terreno, o para coordinar una visita, no dude en contactarnos. *Informamos que el valor del inmueble puede ser modificado sin previo aviso. Las expensas mencionadas son las presentadas al momento de tomar la propiedad a la venta. Deberá consultar si fueron actualizadas. Las medidas y superficies definitivas estarán detalladas en el título de propiedad del inmueble. Tanto la información gráfica como la escrita son aproximadas y no constituyen parte de ninguna documentación contractual. Las fotografías son propiedad de Palma Propiedades y no pueden ser utilizadas sin autorización expresa (Ley 11.723).",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": ".caracteristicasDeFicha li:contains(Dirección) span",
+          "value": "General Rivas 4050"
+        },
+        "title": {
+          "selector": "h1.tituloDeFicha",
+          "value": "Terreno en Venta en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Valor) span",
+          "value": "U$S 275.000"
+        },
+        "areaRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Superficie Total) span",
+          "value": "420 m²"
+        },
+        "neighborhood": {
+          "selector": ".caracteristicasDeFicha li:contains('Zona:') span",
+          "value": "Los Troncos"
+        },
+        "operation": {
+          "selector": ".caracteristicasDeFicha li:contains('Tipo de Operación') span",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "property URL/title",
+          "value": "Terreno"
+        },
+        "city": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Terreno en Venta en Los Troncos, Mar del Plata - U$S 275.000 | Palma Propiedades"
+        },
+        "summary": {
+          "selector": ".descripcionDeFicha",
+          "value": "Lote único frente al Parque Primavesi, zona Los Troncos. Medidas: 10,39 x 43,30m. Superficie total: 450m2 No dudes en consultarnos! Para obtener más información del terreno, o para coordinar una visita, no dude en contactarnos. *Informamos que el valor del inmueble puede ser modificado sin previo aviso. Las expensas mencionadas son las presentadas al momento de tomar la propiedad a la venta. Deberá consultar si fueron actualizadas. Las medidas y superficies definitivas estarán detalladas en el título de propiedad del inmueble. Tanto la información gráfica como la escrita son aproximadas y no constituyen parte de ninguna documentación contractual. Las fotografías son propiedad de Palma Propiedades y no pueden ser utilizadas sin autorización expresa (Ley 11.723)."
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Palma Propiedades",
+      "direccion": "Falucho 1810",
+      "barrio": "Güemes",
+      "metros": 330,
+      "metrosTotales": 330,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "total",
+      "precio": 500000,
+      "moneda": "USD",
+      "link": "https://www.palmapropiedades.com.ar/terreno-venta-guemes_457850_propiedad-inmobiliaria.html",
+      "fechaExtraccion": "2026-10-23T11:57:12.521Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Güemes",
+      "resumen": "Ubicado a cinco cuadras del paseo comercial Güemes y a dos cuadras de Av. Colón. Dos lotes en block ubicados en Falucho y Lamadrid, medidas 19,05m x 17,32m, totalizando 330 m2. Lote en esquina Falucho y Lamadrid de 9,85m x 17,32m; y lote sobre Lamadrid 2400 antesquina Falucho 9,20m x 17,32m. Zonificación: R1. PB+ 8 entre medianeras y de semiperimetro libre, y PB+10 perímetro libre. *Informamos que el valor del inmueble puede ser modificado sin previo aviso. Las expensas mencionadas son las presentadas al momento de tomar la propiedad a la venta. Deberá consultar si fueron actualizadas. Las medidas y superficies definitivas estarán detalladas en el título de propiedad del inmueble. Tanto la información gráfica como la escrita son aproximadas y no constituyen parte de ninguna documentación contractual. Las fotografías son propiedad de Palma Propiedades y no pueden ser utilizadas sin autorización expresa (Ley 11.723).*",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": ".caracteristicasDeFicha li:contains(Dirección) span",
+          "value": "Falucho 1810"
+        },
+        "title": {
+          "selector": "h1.tituloDeFicha",
+          "value": "Terreno en Venta en Güemes"
+        },
+        "priceRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Valor) span",
+          "value": "U$S 500.000"
+        },
+        "areaRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Superficie Total) span",
+          "value": "330 m²"
+        },
+        "neighborhood": {
+          "selector": ".caracteristicasDeFicha li:contains('Zona:') span",
+          "value": "Güemes"
+        },
+        "operation": {
+          "selector": ".caracteristicasDeFicha li:contains('Tipo de Operación') span",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "property URL/title",
+          "value": "Terreno"
+        },
+        "city": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Terreno en Venta en Güemes, Mar del Plata - U$S 500.000 | Palma Propiedades"
+        },
+        "summary": {
+          "selector": ".descripcionDeFicha",
+          "value": "Ubicado a cinco cuadras del paseo comercial Güemes y a dos cuadras de Av. Colón. Dos lotes en block ubicados en Falucho y Lamadrid, medidas 19,05m x 17,32m, totalizando 330 m2. Lote en esquina Falucho y Lamadrid de 9,85m x 17,32m; y lote sobre Lamadrid 2400 antesquina Falucho 9,20m x 17,32m. Zonificación: R1. PB+ 8 entre medianeras y de semiperimetro libre, y PB+10 perímetro libre. *Informamos que el valor del inmueble puede ser modificado sin previo aviso. Las expensas mencionadas son las presentadas al momento de tomar la propiedad a la venta. Deberá consultar si fueron actualizadas. Las medidas y superficies definitivas estarán detalladas en el título de propiedad del inmueble. Tanto la información gráfica como la escrita son aproximadas y no constituyen parte de ninguna documentación contractual. Las fotografías son propiedad de Palma Propiedades y no pueden ser utilizadas sin autorización expresa (Ley 11.723).*"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Dante Propiedades",
+      "direccion": "mendoza 2669",
+      "barrio": "Stella Maris",
+      "metros": 234,
+      "metrosTotales": 234,
+      "ambientes": null,
+      "cochera": "Sí",
+      "superficieTipo": "total",
+      "precio": 260000,
+      "moneda": "USD",
+      "link": "https://www.dantepropiedades.com/terreno-venta-stella-maris_440736_propiedad-inmobiliaria.html",
+      "fechaExtraccion": "2026-10-23T13:31:12.717Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Stella Maris",
+      "resumen": "Lote de frente 10.39 x 22.52. Ideal para construir 2 duplex o casa. La propiedad cuenta con un garage a demoler. Se toman permutas y se Puede financiar un 30 % a 12 meses",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": "h1.tituloDeFicha",
+          "value": "Terreno en Venta en Stella Maris"
+        },
+        "address": {
+          "selector": ".caracteristicasDeFicha li:contains(Dirección) span",
+          "value": "mendoza 2669"
+        },
+        "priceRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Valor) span",
+          "value": "U$S 260.000"
+        },
+        "areaRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Superficie Total)",
+          "value": "Superficie Total: 234 m²"
+        },
+        "neighborhood": {
+          "selector": ".caracteristicasDeFicha li:contains('Zona:') span",
+          "value": "Stella Maris"
+        },
+        "operation": {
+          "selector": ".caracteristicasDeFicha li:contains('Tipo de Operación') span",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "h1.tituloDeFicha",
+          "value": "Terreno en Venta en Stella Maris"
+        },
+        "city": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Terreno en Venta en Stella Maris, Mar del Plata - U$S 260.000 | Dante Propiedades"
+        },
+        "summary": {
+          "selector": ".descripcionDeFicha",
+          "value": "Lote de frente 10.39 x 22.52. Ideal para construir 2 duplex o casa. La propiedad cuenta con un garage a demoler. Se toman permutas y se Puede financiar un 30 % a 12 meses"
+        },
+        "parkingRaw": {
+          "selector": "property description: explicit parking",
+          "value": "Lote de frente 10.39 x 22.52. Ideal para construir 2 duplex o casa. La propiedad cuenta con un garage a demoler. Se toman permutas y se Puede financiar un 30 % a 12 meses"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Abdala Propiedades",
+      "direccion": "Rawson 720",
+      "barrio": "Loma de Stella Maris",
+      "metros": 221,
+      "metrosTotales": 221,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "total",
+      "precio": 180000,
+      "moneda": "USD",
+      "link": "https://abdalapropiedades.com/terreno-venta-lomas-de-stella-maris_473505_propiedad-inmobiliaria.html",
+      "fechaExtraccion": "2026-10-23T13:32:58.971Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Lomas de Stella Maris",
+      "resumen": "LOTE EN VENTA – LOMAS DE STELLA MARIS Excelente lote ubicado en Lomas de Stella Maris, en una tranquila y consolidada zona residencial. 📐 Medidas: 8,50 m de frente x 26 m de fondo. 📏 Superficie aproximada: 221 m². Ideal para construir una vivienda familiar o desarrollar un proyecto en una de las zonas residenciales más buscadas de Mar del Plata. Excelente entorno, tranquilidad y buena ubicación. Consultanos para más información y coordinar una visita.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": "h1.tituloDeFicha",
+          "value": "Terreno en Venta en Lomas de Stella Maris"
+        },
+        "address": {
+          "selector": ".caracteristicasDeFicha li:contains(Dirección) span",
+          "value": "Rawson 720"
+        },
+        "priceRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Valor) span",
+          "value": "U$S 180.000"
+        },
+        "areaRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Superficie Total)",
+          "value": "Superficie Total: 221 m²"
+        },
+        "neighborhood": {
+          "selector": ".caracteristicasDeFicha li:contains('Zona:') span",
+          "value": "Lomas de Stella Maris"
+        },
+        "operation": {
+          "selector": ".caracteristicasDeFicha li:contains('Tipo de Operación') span",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "property URL/title",
+          "value": "Terreno"
+        },
+        "city": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Terreno en Venta en Lomas de Stella Maris, Mar del Plata - U$S 180.000 | Abdala Propiedades"
+        },
+        "summary": {
+          "selector": ".descripcionDeFicha",
+          "value": "LOTE EN VENTA – LOMAS DE STELLA MARIS Excelente lote ubicado en Lomas de Stella Maris, en una tranquila y consolidada zona residencial. 📐 Medidas: 8,50 m de frente x 26 m de fondo. 📏 Superficie aproximada: 221 m². Ideal para construir una vivienda familiar o desarrollar un proyecto en una de las zonas residenciales más buscadas de Mar del Plata. Excelente entorno, tranquilidad y buena ubicación. Consultanos para más información y coordinar una visita."
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Del Rosso & Asociados",
+      "direccion": "Buenos Aires 2818",
+      "barrio": "Güemes",
+      "metros": 150,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "cubierta",
+      "precio": 186000,
+      "moneda": "USD",
+      "link": "https://www.delrossopropiedades.com.ar/terreno-venta-guemes_471130_propiedad-inmobiliaria.html",
+      "fechaExtraccion": "2026-10-23T13:33:06.285Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Güemes",
+      "resumen": "BUENOS AIRES ENTRE GARAY Y CASTELLI. LOTE CON CONSTRUCCION EN VENTA MAR DEL PLATA. EXCELENTE PROPIEDAD PARA DESARROLLO INMOBILIARIO. LOTE DE 8,66 X 17,32. VALOR DE VENTA LIBRE DE GASTOS DE ESCRITURA (A CARGO DEL COMPRADOR). TOMA DEPARTAMENTO HASTA U$s 60.000 TODAS LAS FOTOS, IMÁGENES Y VIDEOS SON ILUSTRATIVOS Y NO CONTRACTUALES. LAS MEDIDAS SON APROX. Y ORIENTATIVAS, LAS MEDIDAS EXACTAS SURGIRÁN DE LA ESCRITURA TRASLATIVA DE DOMINIO.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": "h1.tituloDeFicha",
+          "value": "Terreno en Venta en Güemes"
+        },
+        "address": {
+          "selector": ".caracteristicasDeFicha li:contains(Dirección) span",
+          "value": "Buenos Aires 2818"
+        },
+        "priceRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Valor) span",
+          "value": "U$S 186.000"
+        },
+        "areaRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Superficie Cubierta)",
+          "value": "Superficie Cubierta: 150 m²"
+        },
+        "neighborhood": {
+          "selector": ".caracteristicasDeFicha li:contains('Zona:') span",
+          "value": "Güemes"
+        },
+        "operation": {
+          "selector": ".caracteristicasDeFicha li:contains('Tipo de Operación') span",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "property URL/title",
+          "value": "Terreno"
+        },
+        "city": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Terreno en Venta en Güemes, Mar del Plata - U$S 186.000 | Del Rosso & Asociados"
+        },
+        "summary": {
+          "selector": ".descripcionDeFicha",
+          "value": "BUENOS AIRES ENTRE GARAY Y CASTELLI. LOTE CON CONSTRUCCION EN VENTA MAR DEL PLATA. EXCELENTE PROPIEDAD PARA DESARROLLO INMOBILIARIO. LOTE DE 8,66 X 17,32. VALOR DE VENTA LIBRE DE GASTOS DE ESCRITURA (A CARGO DEL COMPRADOR). TOMA DEPARTAMENTO HASTA U$s 60.000 TODAS LAS FOTOS, IMÁGENES Y VIDEOS SON ILUSTRATIVOS Y NO CONTRACTUALES. LAS MEDIDAS SON APROX. Y ORIENTATIVAS, LAS MEDIDAS EXACTAS SURGIRÁN DE LA ESCRITURA TRASLATIVA DE DOMINIO."
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Del Rosso & Asociados",
+      "direccion": "SAN LORENZO 900",
+      "barrio": "Los Troncos",
+      "metros": 337,
+      "metrosTotales": 337,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "total",
+      "precio": 345000,
+      "moneda": "USD",
+      "link": "https://www.delrossopropiedades.com.ar/terreno-venta-los-troncos_451076_propiedad-inmobiliaria.html",
+      "fechaExtraccion": "2026-10-23T13:33:22.831Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Los Troncos",
+      "resumen": "BARRIO LOS TRONCOS LOTE CON CONSTRUCCIÓN EN VENTA MAR DEL PLATA. LOTE UBICADO EN PLENO CORAZÓN DE LOS TRONCOS. CON UN TOTAL DE 337 METROS CUADRADOS, 13 METROS DE FRENTE POR 29 METROS DE FONDO. FINANCIACIÓN EXCLUSIVA Y ÚNICA DIRECTA CON EL PROPIETARIO, TOMA PERMUTA MENOR VALOR, SE ACEPTA EN PAGO VEHÍCULO/CAMIONETA/. TODAS LAS FOTOS, IMÁGENES Y VIDEOS SON ILUSTRATIVOS Y NO CONTRACTUALES. LAS MEDIDAS SON APROX. Y ORIENTATIVAS, LAS MEDIDAS EXACTAS SURGIRÁN DE LA ESCRITURA TRASLATIVA DE DOMINIO.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": "h1.tituloDeFicha",
+          "value": "Terreno en Venta en Los Troncos"
+        },
+        "address": {
+          "selector": ".caracteristicasDeFicha li:contains(Dirección) span",
+          "value": "SAN LORENZO 900"
+        },
+        "priceRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Valor) span",
+          "value": "U$S 345.000"
+        },
+        "areaRaw": {
+          "selector": ".caracteristicasDeFicha li:contains(Superficie Total)",
+          "value": "Superficie Total: 337 m²"
+        },
+        "neighborhood": {
+          "selector": ".caracteristicasDeFicha li:contains('Zona:') span",
+          "value": "Los Troncos"
+        },
+        "operation": {
+          "selector": ".caracteristicasDeFicha li:contains('Tipo de Operación') span",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "property URL/title",
+          "value": "Terreno"
+        },
+        "city": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Terreno en Venta en Los Troncos, Mar del Plata - U$S 345.000 | Del Rosso & Asociados"
+        },
+        "summary": {
+          "selector": ".descripcionDeFicha",
+          "value": "BARRIO LOS TRONCOS LOTE CON CONSTRUCCIÓN EN VENTA MAR DEL PLATA. LOTE UBICADO EN PLENO CORAZÓN DE LOS TRONCOS. CON UN TOTAL DE 337 METROS CUADRADOS, 13 METROS DE FRENTE POR 29 METROS DE FONDO. FINANCIACIÓN EXCLUSIVA Y ÚNICA DIRECTA CON EL PROPIETARIO, TOMA PERMUTA MENOR VALOR, SE ACEPTA EN PAGO VEHÍCULO/CAMIONETA/. TODAS LAS FOTOS, IMÁGENES Y VIDEOS SON ILUSTRATIVOS Y NO CONTRACTUALES. LAS MEDIDAS SON APROX. Y ORIENTATIVAS, LAS MEDIDAS EXACTAS SURGIRÁN DE LA ESCRITURA TRASLATIVA DE DOMINIO."
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Suarez Propiedades",
+      "direccion": "",
+      "barrio": "Los Troncos",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 225000,
+      "moneda": "USD",
+      "link": "https://www.suarezmardelplata.com/p/8091834-Terreno-en-Venta-en-Los-Troncos",
+      "fechaExtraccion": "2026-11-10T17:29:58.666Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Los Troncos",
+      "resumen": "VENTA – LOTE EN ESQUINA EN BARRIO LOS TRONCOSUbicado en la intersección de Olavarría y Matheu, en el tradicional y exclusivo barrio Los Troncos, se ofrece este lote en esquina con excelente potencial para desarrollo o vivienda unifamiliar.La propiedad cuenta con una superficie aproximada de 250 m², con medidas de 11,25 x 22,5 metros, en un entorno residencial consolidado, rodeado de propiedades de categoría y a pocos minutos de la costa y del centro comercial Güemes.La ubicación se destaca por su tranquilidad, excelente conectividad y gran valorización dentro del mercado inmobiliario de Mar del Plata.Características:Lote en esquina.Superficie aproximada: 250 m².Medidas: 11,25 x 22 x 5 m.Excelente entorno residencial.Ideal para desarrollo de duplex o vivienda de categoría.Valor: USD 225.000",
+      "revision": [
+        "direccion: missing or uncertain",
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Terreno en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 225.000"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "SLA8091834 | Terreno"
+        },
+        "city": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos | Mar Del Plata | Costa Atlantica"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "VENTA – LOTE EN ESQUINA EN BARRIO LOS TRONCOSUbicado en la intersección de Olavarría y Matheu, en el tradicional y exclusivo barrio Los Troncos, se ofrece este lote en esquina con excelente potencial para desarrollo o vivienda unifamiliar.La propiedad cuenta con una superficie aproximada de 250 m², con medidas de 11,25 x 22,5 metros, en un entorno residencial consolidado, rodeado de propiedades de categoría y a pocos minutos de la costa y del centro comercial Güemes.La ubicación se destaca por su tranquilidad, excelente conectividad y gran valorización dentro del mercado inmobiliario de Mar del Plata.Características:Lote en esquina.Superficie aproximada: 250 m².Medidas: 11,25 x 22 x 5 m.Excelente entorno residencial.Ideal para desarrollo de duplex o vivienda de categoría.Valor: USD 225.000"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Saforcada Propiedades",
+      "direccion": "Olavarria 3200",
+      "barrio": "Güemes",
+      "metros": 70,
+      "metrosTotales": 400,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "cubierta",
+      "precio": 580000,
+      "moneda": "USD",
+      "link": "https://www.saforcada.com/saforcada-636",
+      "fechaExtraccion": "2026-11-25T21:46:15.500Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "LOTE EN VENTA - Z/GUEMES/OLAVARRIA COMERCIAL - P/DESARROLLO.",
+      "resumen": "Excelente oportunidad de compra sobre calle Olavarria comercial. Magnifico lote de 400m2 (10x40 aprox.) ideal para desarrollo comercial/residencial. En la mejor ubicacion. Consultenos.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": "public property data: title",
+          "value": "LOTE EN VENTA - Z/GUEMES/OLAVARRIA COMERCIAL - P/DESARROLLO."
+        },
+        "propertyType": {
+          "selector": "public property data: type",
+          "value": "Terreno"
+        },
+        "operation": {
+          "selector": "public property data: operation",
+          "value": "Venta"
+        },
+        "address": {
+          "selector": "public property data: address",
+          "value": "Olavarria 3200"
+        },
+        "city": {
+          "selector": "public property data: zp_2.name",
+          "value": "Mar del Plata"
+        },
+        "neighborhood": {
+          "selector": "public property data: zp_3.name / address.neighborhood",
+          "value": "Güemes"
+        },
+        "areaRaw": {
+          "selector": "public property data: coveredArea / totalArea",
+          "value": "70 m2 cubierta"
+        },
+        "totalAreaRaw": {
+          "selector": "public property data: totalArea",
+          "value": "400 m2 total"
+        },
+        "priceRaw": {
+          "selector": "public property data: currencyId + price",
+          "value": "USD 580000"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Russillo Asesores Inmobiliarios",
+      "direccion": "",
+      "barrio": "Güemes",
+      "metros": 150,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 200000,
+      "moneda": "USD",
+      "link": "https://www.russilloinmobiliaria.com/p/14553741-Terreno-en-Venta-en-Guemes-VENTA-|-LOTE-PARA-DESARROLLO-|-ZONA-G%C3%BCEMES",
+      "fechaExtraccion": "2026-12-03T12:12:19.259Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "VENTA | LOTE PARA DESARROLLO | ZONA GüEMES",
+      "resumen": "OFRECEMOS A LA VENTA, LOTE PARA DESARROLLO CON POSIBILIDAD DE PB Y 6 PISOS.DISTRITO RESIDENCIAL R4 INDICADORES BÁSICOS:- F.O.S. máximo sobre cota de parcela: 0.6- F.O.T. máximo uso residencial: 1.2- F.O.T. máximo otros usos: 0.8- Densidad poblacional neta máxima: 450 hab/Ha.(0.045 hab/m2).- - Incremento del F.O.T. y Densidad: de acuerdo a estímulos previstos, máximo 70%.EL PRECIO ES LIBRE DE GASTOS PARA EL VENDEDOR. CONSULTANOS Encontrar el lugar ideal empieza con una pregunta. ¡CONSULTANOS, estamos para guiarte!",
+      "revision": [
+        "direccion: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "VENTA | LOTE PARA DESARROLLO | ZONA GüEMES"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 200.000"
+        },
+        "areaRaw": {
+          "selector": ".prop_details li",
+          "value": "Terreno: 150.0 m²"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "RCO14553741 | Terreno"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "OFRECEMOS A LA VENTA, LOTE PARA DESARROLLO CON POSIBILIDAD DE PB Y 6 PISOS.DISTRITO RESIDENCIAL R4 INDICADORES BÁSICOS:- F.O.S. máximo sobre cota de parcela: 0.6- F.O.T. máximo uso residencial: 1.2- F.O.T. máximo otros usos: 0.8- Densidad poblacional neta máxima: 450 hab/Ha.(0.045 hab/m2).- - Incremento del F.O.T. y Densidad: de acuerdo a estímulos previstos, máximo 70%.EL PRECIO ES LIBRE DE GASTOS PARA EL VENDEDOR. CONSULTANOS Encontrar el lugar ideal empieza con una pregunta. ¡CONSULTANOS, estamos para guiarte!"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Guemes"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Russillo Asesores Inmobiliarios",
+      "direccion": "",
+      "barrio": "Stella Maris",
+      "metros": 415,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 240000,
+      "moneda": "USD",
+      "link": "https://www.russilloinmobiliaria.com/p/8031456-Terreno-en-Venta-en-Stella-Maris-RETASADO-|-VENTA-|-LOTE-EN-BARRIO-STELLA-MARIS-|-415mts2",
+      "fechaExtraccion": "2026-12-03T12:12:38.099Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "VENTA | LOTE EN BARRIO STELLA MARIS | 415 mts2",
+      "resumen": "OFRECEMOS A LA VENTA EN UNA DE LAS MEJORES ZONAS DE MAR DEL PLATA, LOTE EN BARRIO STELLA MARIS. A SOLO 3 CUADRAS DE PLAYA VARESE. CERCANO A GUEMES.CUENTA CON 10 METROS DE FRENTE POR 43.30 MTS DE FONDO, HACIENDO UN TOTAL DE 433 MTS2.IDEAL PARA VIVIENDA PERMANENTE.ZONIFICACION R7.ORIENTACION NORTE - NORESTE.CONSULTANOS. Encontrar el lugar ideal empieza con una pregunta. ¡CONSULTANOS, estamos para guiarte!",
+      "revision": [
+        "direccion: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "VENTA | LOTE EN BARRIO STELLA MARIS | 415 mts2"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 240.000"
+        },
+        "areaRaw": {
+          "selector": ".prop_details li",
+          "value": "Terreno: 415.0 m²"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "RLA8031456 | Terreno"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "OFRECEMOS A LA VENTA EN UNA DE LAS MEJORES ZONAS DE MAR DEL PLATA, LOTE EN BARRIO STELLA MARIS. A SOLO 3 CUADRAS DE PLAYA VARESE. CERCANO A GUEMES.CUENTA CON 10 METROS DE FRENTE POR 43.30 MTS DE FONDO, HACIENDO UN TOTAL DE 433 MTS2.IDEAL PARA VIVIENDA PERMANENTE.ZONIFICACION R7.ORIENTACION NORTE - NORESTE.CONSULTANOS. Encontrar el lugar ideal empieza con una pregunta. ¡CONSULTANOS, estamos para guiarte!"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Stella Maris"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Suarez Propiedades",
+      "direccion": "",
+      "barrio": "Los Troncos",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 305000,
+      "moneda": "USD",
+      "link": "https://www.suarezmardelplata.com/p/7285879-Terreno-en-Venta-en-Los-Troncos",
+      "fechaExtraccion": "2026-12-03T12:15:52.597Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terrenos en Venta en Los Troncos",
+      "resumen": "Lote en esquina en venta – Barrio Los Troncos, Güemes y Primera Junta.Ubicado en el corazón de Los Troncos, uno de los barrios más tradicionales y exclusivos de Mar del Plata, se ofrece este excelente lote en esquina, ideal para quienes buscan desarrollar una vivienda de categoría o realizar una inversión en una zona de alta demanda.El terreno cuenta con un frente de 18 metros sobre Güemes y un fondo de 28 metros, lo que brinda una superficie y disposición óptima para múltiples proyectos.Características principales:Ubicación residencial premium, a pasos del centro comercial Güemes.Esquina luminosa, con excelente orientación y accesibilidad.Entorno consolidado, con construcciones de categoría y servicios disponiblesIdeal para vivienda unifamiliar, estudios profesionales o desarrollo de baja escala.Una oportunidad única en una de las zonas más buscadas de la ciudad.Consultanos para más información o para coordinar una visita.Ubicación, proyección y valor en una sola propiedad.",
+      "revision": [
+        "direccion: missing or uncertain",
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Terrenos en Venta en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 305.000"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "448295::ZP-M-55974496 | Terreno"
+        },
+        "city": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos | Mar Del Plata | Costa Atlantica"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Lote en esquina en venta – Barrio Los Troncos, Güemes y Primera Junta.Ubicado en el corazón de Los Troncos, uno de los barrios más tradicionales y exclusivos de Mar del Plata, se ofrece este excelente lote en esquina, ideal para quienes buscan desarrollar una vivienda de categoría o realizar una inversión en una zona de alta demanda.El terreno cuenta con un frente de 18 metros sobre Güemes y un fondo de 28 metros, lo que brinda una superficie y disposición óptima para múltiples proyectos.Características principales:Ubicación residencial premium, a pasos del centro comercial Güemes.Esquina luminosa, con excelente orientación y accesibilidad.Entorno consolidado, con construcciones de categoría y servicios disponiblesIdeal para vivienda unifamiliar, estudios profesionales o desarrollo de baja escala.Una oportunidad única en una de las zonas más buscadas de la ciudad.Consultanos para más información o para coordinar una visita.Ubicación, proyección y valor en una sola propiedad."
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Suarez Propiedades",
+      "direccion": "",
+      "barrio": "Los Troncos",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 230000,
+      "moneda": "USD",
+      "link": "https://www.suarezmardelplata.com/p/11169356-Terreno-en-Venta-en-Los-Troncos",
+      "fechaExtraccion": "2026-12-03T12:16:05.204Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Los Troncos",
+      "resumen": "VENTA – EXCELENTE LOTE SOBRE CALLE GÜEMESUbicado sobre calle Güemes, entre Formosa y Almafuerte, se ofrece este excelente lote en una de las zonas residenciales más tradicionales y buscadas de Mar del Plata.El terreno cuenta con una superficie total de 394 m², con medidas aproximadas de 12,99 metros de frente por 30,31 metros de fondo, ofreciendo una excelente proporción para el desarrollo de un proyecto residencial.Su ubicación se encuentra dentro de un entorno consolidado, caracterizado por viviendas de categoría, chalets tradicionales y nuevos desarrollos, con una excelente combinación entre tranquilidad residencial y cercanía a los principales sectores comerciales y gastronómicos de la ciudad.La proximidad al corredor de calle Güemes permite un rápido acceso a una amplia variedad de locales comerciales, gastronomía, servicios y propuestas de entretenimiento, mientras que su conexión con las principales arterias de Mar del Plata facilita el acceso hacia Playa Grande, el centro y otros sectores de la ciudad.Características del lote:- Superficie total: 394 m².- Medidas: 12,99 x 30,31 metros aproximadamente.- Excelente frente.- Ubicación sobre calle Güemes.- Entre Formosa y Almafuerte.- Entorno residencial consolidado.- Excelente potencial para desarrollo.Una excelente oportunidad para quienes buscan un lote de muy buenas dimensiones en una ubicación estratégica, tanto para desarrollar una vivienda de categoría como para evaluar un proyecto inmobiliario.CONSULTE SU VALOR.Consultanos para más información y documentación del lote.",
+      "revision": [
+        "direccion: missing or uncertain",
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Terreno en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 230.000"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "SLA11169356 | Terreno"
+        },
+        "city": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos | Mar Del Plata | Costa Atlantica"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "VENTA – EXCELENTE LOTE SOBRE CALLE GÜEMESUbicado sobre calle Güemes, entre Formosa y Almafuerte, se ofrece este excelente lote en una de las zonas residenciales más tradicionales y buscadas de Mar del Plata.El terreno cuenta con una superficie total de 394 m², con medidas aproximadas de 12,99 metros de frente por 30,31 metros de fondo, ofreciendo una excelente proporción para el desarrollo de un proyecto residencial.Su ubicación se encuentra dentro de un entorno consolidado, caracterizado por viviendas de categoría, chalets tradicionales y nuevos desarrollos, con una excelente combinación entre tranquilidad residencial y cercanía a los principales sectores comerciales y gastronómicos de la ciudad.La proximidad al corredor de calle Güemes permite un rápido acceso a una amplia variedad de locales comerciales, gastronomía, servicios y propuestas de entretenimiento, mientras que su conexión con las principales arterias de Mar del Plata facilita el acceso hacia Playa Grande, el centro y otros sectores de la ciudad.Características del lote:- Superficie total: 394 m².- Medidas: 12,99 x 30,31 metros aproximadamente.- Excelente frente.- Ubicación sobre calle Güemes.- Entre Formosa y Almafuerte.- Entorno residencial consolidado.- Excelente potencial para desarrollo.Una excelente oportunidad para quienes buscan un lote de muy buenas dimensiones en una ubicación estratégica, tanto para desarrollar una vivienda de categoría como para evaluar un proyecto inmobiliario.CONSULTE SU VALOR.Consultanos para más información y documentación del lote."
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Espatolero y Lorenzo",
+      "direccion": "Excelente Lote en Zona Guemes",
+      "barrio": "Güemes",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 420000,
+      "moneda": "USD",
+      "link": "https://espatolerolorenzo.tuinmobiliaria.com.ar/p/6346109-Terreno-en-Venta-en-Guemes-Excelente-Lote-en-Zona-Guemes-",
+      "fechaExtraccion": "2026-12-03T12:48:27.669Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Guemes - Excelente Lote en Zona Guemes",
+      "resumen": "",
+      "revision": [
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": ".title-address",
+          "value": "Excelente Lote en Zona Guemes"
+        },
+        "propertyType": {
+          "selector": ".ficha_detalle_item:has(b:contains(\"Tipo de Propiedad\"))",
+          "value": "Tipo de PropiedadTerreno"
+        },
+        "city": {
+          "selector": ".slider-thumb::attr(alt)",
+          "value": "Foto Terreno en Venta en Guemes, Mar Del Plata Excelente Lote en Zona Guemes"
+        },
+        "title": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Terreno en Venta en Guemes - Excelente Lote en Zona Guemes"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD420.000"
+        },
+        "neighborhood": {
+          "selector": ".ficha_detalle_item:has(b:contains('Ubicación'))",
+          "value": "Guemes"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Selecto Propiedades",
+      "direccion": "",
+      "barrio": "Güemes",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 420000,
+      "moneda": "USD",
+      "link": "https://selectopropiedades.com/p/2318/en-venta-lote-ideal-para-construccion-de-propiedad-horizontal-zona-guemes",
+      "fechaExtraccion": "2026-12-03T12:56:30.968Z",
+      "operacion": "Venta",
+      "tipo": "Lote",
+      "titulo": "En venta. Lote ideal para construcción de propiedad horizontal. Zona Güemes.",
+      "resumen": "",
+      "revision": [
+        "direccion: missing or uncertain",
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "En venta. Lote ideal para construcción de propiedad horizontal. Zona Güemes."
+        },
+        "priceRaw": {
+          "selector": "p.h1",
+          "value": "u$s 420.000.-"
+        },
+        "propertyType": {
+          "selector": "h1",
+          "value": "En venta. Lote ideal para construcción de propiedad horizontal. Zona Güemes."
+        },
+        "city": {
+          "selector": "title",
+          "value": "En venta. Lote ideal para construcción de propiedad horizontal. Zona Güemes. | Selecto propiedades - Mar del Plata"
+        },
+        "operation": {
+          "selector": "operation-specific catalog",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Guemes"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Zamboni Propiedades",
+      "direccion": "Formosa al 1500",
+      "barrio": "Divino Rostro",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 565000,
+      "moneda": "USD",
+      "link": "https://www.zambonipropiedades.com.ar/p/8175567-Terreno-en-Venta-en-Divino-Rostro-Formosa--al-1500",
+      "fechaExtraccion": "2026-12-03T13:16:47.769Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Divino Rostro - Formosa al 1500",
+      "resumen": "",
+      "revision": [
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": ".title-address",
+          "value": "Formosa al 1500"
+        },
+        "propertyType": {
+          "selector": ".ficha_detalle_item:has(b:contains(\"Tipo de Propiedad\"))",
+          "value": "Tipo de PropiedadTerreno"
+        },
+        "city": {
+          "selector": ".slider-thumb::attr(alt)",
+          "value": "Foto Terreno en Venta en Divino Rostro, Mar Del Plata Formosa al 1500"
+        },
+        "title": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Terreno en Venta en Divino Rostro - Formosa al 1500"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD565.000"
+        },
+        "neighborhood": {
+          "selector": ".ficha_detalle_item:has(b:contains('Ubicación'))",
+          "value": "Divino Rostro"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Galán Broker Inmobiliario",
+      "direccion": "San Lorenzo al 900",
+      "barrio": "Los Troncos",
+      "metros": null,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 345000,
+      "moneda": "USD",
+      "link": "https://www.galanbroker.com/p/7015064-Terreno-en-Venta-en-Los-Troncos-San-Lorenzo-al-900",
+      "fechaExtraccion": "2026-12-03T13:19:16.805Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno en Venta en Los Troncos - San Lorenzo al 900",
+      "resumen": "",
+      "revision": [
+        "metros: missing or uncertain",
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "address": {
+          "selector": ".title-address",
+          "value": "San Lorenzo al 900"
+        },
+        "title": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Terreno en Venta en Los Troncos - San Lorenzo al 900"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD345.000"
+        },
+        "neighborhood": {
+          "selector": ".ficha_detalle_item:has(b:contains('Ubicación'))",
+          "value": "Los Troncos"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".ficha_detalle_item:has(b:contains(\"Tipo de Propiedad\"))",
+          "value": "Tipo de PropiedadTerreno"
+        },
+        "city": {
+          "selector": ".slider-thumb::attr(alt)",
+          "value": "Foto Terreno en Venta en Los Troncos, Mar Del Plata San Lorenzo al 900"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Mardel Inmueble",
+      "direccion": "Rawson 700",
+      "barrio": "Loma de Stella Maris",
+      "metros": 433,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 240000,
+      "moneda": "USD",
+      "link": "https://mardelinmueble.com/inmueble/venta/terreno/venta-de-lote-en-loma-de-stella-maris/10003",
+      "fechaExtraccion": "2026-12-03T13:38:41.252Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "VENTA DE LOTE EN LOMA DE STELLA MARIS",
+      "resumen": "VENTA LOTE ZONA STELLA MARIS EL MISMO CUENTA CON UNA SUPERFICIE DE 433 M2 ZONIFICACIÒN R7",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": "public catalog: titulo",
+          "value": "VENTA DE LOTE EN LOMA DE STELLA MARIS "
+        },
+        "address": {
+          "selector": "public catalog: calle + numero",
+          "value": "Rawson 700"
+        },
+        "city": {
+          "selector": "public catalog: ciudad",
+          "value": "Mar del Plata"
+        },
+        "neighborhood": {
+          "selector": "public catalog: barrio_nombre",
+          "value": "LOMAS DE STELLA MARIS"
+        },
+        "operation": {
+          "selector": "public catalog: tipo_operacion",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "public catalog: tipo_inmueble",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "public catalog: terreno_sup_cubierta / sup_terreno",
+          "value": "433.00 m2 terreno"
+        },
+        "priceRaw": {
+          "selector": "public catalog: moneda + precio",
+          "value": "USD 240000.00"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Mardel Inmueble",
+      "direccion": "Mendoza 2600",
+      "barrio": "Loma de Stella Maris",
+      "metros": 265,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "Sí",
+      "superficieTipo": "terreno",
+      "precio": 220000,
+      "moneda": "USD",
+      "link": "https://mardelinmueble.com/inmueble/venta/terreno/fh-venta-de-lote-en-el-barrio-de-stella-maris/6812",
+      "fechaExtraccion": "2026-12-03T13:39:07.316Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "FH Venta de Lote en el barrio de Stella Maris",
+      "resumen": "Este exclusivo lote se encuentra en lo mejor del reconocido barrio Stella Maris, con un frente de 10.39 metros y una profundidad de 22.52 metros. IDEAL PARA CONSTRUIR DÚPLEX. El lote cuenta con un garaje que se debe demoler, lo que da la posibilidad de aprovechar al máximo el espacio. Es una excelente oportunidad de inversión en una zona de alto valor.CaracterísticasLote de 10.39 x 22.52Ideal para 2 dúplex o casaGaraje a demoler• U$S 220.000.- Escribania designada",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": "public catalog: titulo",
+          "value": "FH Venta de Lote en el barrio de Stella Maris"
+        },
+        "address": {
+          "selector": "public catalog: calle + numero",
+          "value": "Mendoza 2600"
+        },
+        "city": {
+          "selector": "public catalog: ciudad",
+          "value": "Mar del Plata"
+        },
+        "neighborhood": {
+          "selector": "public catalog: barrio_nombre",
+          "value": "LOMAS DE STELLA MARIS"
+        },
+        "operation": {
+          "selector": "public catalog: tipo_operacion",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "public catalog: tipo_inmueble",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "public catalog: terreno_sup_cubierta / sup_terreno",
+          "value": "265.00 m2 terreno"
+        },
+        "priceRaw": {
+          "selector": "public catalog: moneda + precio",
+          "value": "USD 220000.00"
+        },
+        "parkingRaw": {
+          "selector": "property description: explicit parking",
+          "value": "Este exclusivo lote se encuentra en lo mejor del reconocido barrio Stella Maris, con un frente de 10.39 metros y una profundidad de 22.52 metros. IDEAL PARA CONSTRUIR DÚPLEX. El lote cuenta con un garaje que se debe demoler, lo que da la posibilidad de aprovechar al máximo el espacio. Es una excelente oportunidad de inversión en una zona de alto valor.CaracterísticasLote de 10.39 x 22.52Ideal para 2 dúplex o casaGaraje a demoler• U$S 220.000.- Escribania designada"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Mardel Inmueble",
+      "direccion": "Pesquero quo vadis 3700",
+      "barrio": "Stella Maris",
+      "metros": 375,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "terreno",
+      "precio": 22000,
+      "moneda": "USD",
+      "link": "https://mardelinmueble.com/inmueble/venta/terreno/terreno-a-50mts-de-avenida-jorge-newbery/2639",
+      "fechaExtraccion": "2026-12-03T13:39:26.088Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "Terreno a 50mts de Avenida Jorge Newbery",
+      "resumen": "15 mts de frente x 25 mts de fondoAvance de obra. Cimiento en elevación de 1 metro de alto.Gas natural en la vereda.",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": "public catalog: titulo",
+          "value": "Terreno a 50mts de Avenida Jorge Newbery"
+        },
+        "address": {
+          "selector": "public catalog: calle + numero",
+          "value": "Pesquero quo vadis 3700"
+        },
+        "city": {
+          "selector": "public catalog: ciudad",
+          "value": "Mar del Plata"
+        },
+        "neighborhood": {
+          "selector": "public catalog: barrio_nombre",
+          "value": "EL JARDIN DE STELLA MARIS"
+        },
+        "operation": {
+          "selector": "public catalog: tipo_operacion",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "public catalog: tipo_inmueble",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "public catalog: terreno_sup_cubierta / sup_terreno",
+          "value": "375.00 m2 terreno"
+        },
+        "priceRaw": {
+          "selector": "public catalog: moneda + precio",
+          "value": "USD 22000.00"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Flores Harismendi",
+      "direccion": "Mendoza 2600",
+      "barrio": "Loma de Stella Maris",
+      "metros": 265,
+      "metrosTotales": null,
+      "ambientes": null,
+      "cochera": "Sí",
+      "superficieTipo": "terreno",
+      "precio": 220000,
+      "moneda": "USD",
+      "link": "https://floresharismendi.com/inmueble/6812",
+      "fechaExtraccion": "2026-12-03T13:57:43.158Z",
+      "operacion": "Venta",
+      "tipo": "Terreno",
+      "titulo": "FH Venta de Lote en el barrio de Stella Maris",
+      "resumen": "Este exclusivo lote se encuentra en lo mejor del reconocido barrio Stella Maris, con un frente de 10.39 metros y una profundidad de 22.52 metros. IDEAL PARA CONSTRUIR DÚPLEX. El lote cuenta con un garaje que se debe demoler, lo que da la posibilidad de aprovechar al máximo el espacio. Es una excelente oportunidad de inversión en una zona de alto valor.CaracterísticasLote de 10.39 x 22.52Ideal para 2 dúplex o casaGaraje a demoler• U$S 220.000.- Escribania designada",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "title": {
+          "selector": "public catalog: titulo",
+          "value": "FH Venta de Lote en el barrio de Stella Maris"
+        },
+        "address": {
+          "selector": "public catalog: calle + numero",
+          "value": "Mendoza 2600"
+        },
+        "city": {
+          "selector": "public catalog: ciudad",
+          "value": "Mar del Plata"
+        },
+        "neighborhood": {
+          "selector": "public catalog: barrio_nombre",
+          "value": "LOMAS DE STELLA MARIS"
+        },
+        "operation": {
+          "selector": "public catalog: tipo_operacion",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": "public catalog: tipo_inmueble",
+          "value": "Terreno"
+        },
+        "areaRaw": {
+          "selector": "public catalog: terreno_sup_cubierta / sup_terreno",
+          "value": "265.00 m2 terreno"
+        },
+        "priceRaw": {
+          "selector": "public catalog: moneda + precio",
+          "value": "USD 220000.00"
+        },
+        "parkingRaw": {
+          "selector": "property description: explicit parking",
+          "value": "Este exclusivo lote se encuentra en lo mejor del reconocido barrio Stella Maris, con un frente de 10.39 metros y una profundidad de 22.52 metros. IDEAL PARA CONSTRUIR DÚPLEX. El lote cuenta con un garaje que se debe demoler, lo que da la posibilidad de aprovechar al máximo el espacio. Es una excelente oportunidad de inversión en una zona de alto valor.CaracterísticasLote de 10.39 x 22.52Ideal para 2 dúplex o casaGaraje a demoler• U$S 220.000.- Escribania designada"
         }
       }
     }

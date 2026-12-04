@@ -654,6 +654,7 @@ sources:
     website: https://www.pernicepropiedades.com/
     startUrls:
       - https://www.pernicepropiedades.com/Casas-en-Venta
+      - https://www.pernicepropiedades.com/Terrenos-en-Venta
     pagination:
       maxPages: 20
       pageParam: p
@@ -667,6 +668,7 @@ sources:
     website: https://www.insabellapropiedades.com/
     startUrls:
       - https://www.insabellapropiedades.com/Casas-en-Venta
+      - https://www.insabellapropiedades.com/Terrenos-en-Venta
     pagination:
       maxPages: 8
       pageParam: p
@@ -676,7 +678,7 @@ sources:
     listingSelector: a[href^='/p/']
     publicationUrlRegex: /p/\d+
     detailFields:
-      area: ".ficha_detalle_item:has(b:contains('Superficie cubierta')), #lista_superficies li:contains('Cubierta:')"
+      area: ".ficha_detalle_item:has(b:contains('Superficie cubierta')), #lista_superficies li:contains('Cubierta:'), #lista_superficies li:contains('Terreno:')"
       totalArea: "#lista_superficies li:contains('Total Construido:')"
       propertyType: .ficha_detalle_item:has(b:contains('Tipo de Propiedad'))
       rooms: "#lista_informacion_basica li:contains('Ambientes')"

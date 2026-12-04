@@ -41,7 +41,7 @@ El Excel se genera en `outputs/publicaciones.xlsx`.
 
 ## Dashboard web
 
-El filtro **Superficie mínima (m²)** usa el mayor valor entre la superficie cubierta y la total. Si la ficha informa solo una de esas superficies, usa la disponible. El valor mínimo es inclusivo. Vacío o en cero muestra todos los avisos.
+El filtro **Superficie mínima (m²)** usa el mayor valor entre la superficie cubierta y la total. Si la ficha informa solo una de esas superficies, usa la disponible. En terrenos y lotes también cuenta la superficie del terreno. El valor mínimo es inclusivo. Vacío o en cero muestra todos los avisos.
 
 ### Agregar URLs sin recorrer las anteriores
 
@@ -67,7 +67,7 @@ npm run crawl:add -- https://www.inmobiliaria.com
 
 Para fichas individuales, usa `$env:CRAWLER_URL_KIND = "Publicaciones"` antes del comando. Las URLs tambien se pueden pasar en la variable `CRAWLER_URLS`.
 
-Los filtros de barrios y ambientes permiten marcar varias opciones en un dropdown. El filtro de cochera separa incluida, opcional, sin cochera y sin dato. El catálogo incluye casas y chalets en venta.
+Los filtros de barrios y ambientes permiten marcar varias opciones en un dropdown. El filtro de cochera separa incluida, opcional, sin cochera y sin dato. El catálogo incluye casas, chalets, terrenos y lotes en venta.
 
 Las tarjetas muestran una foto de portada tomada del aviso original cuando está disponible. Una actualización completa incorpora las fotos de los avisos que ya estaban guardados.
 

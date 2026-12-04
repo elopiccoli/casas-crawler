@@ -214,7 +214,8 @@ async function crawlRoblesCatalog(source, requestConfig, globalFilters, logger) 
       const fields = catalogFields(item);
       const listing = finalizeListing(source.name, url, fields);
       if (!matchesFilters(listing, filters)) continue;
-      if (listing.totalAreaM2 && listing.areaKind === "cubierta") {
+      const hasLandArea = ["Terreno", "Lote"].includes(listing.propertyType) && (listing.areaM2 || listing.totalAreaM2);
+      if (hasLandArea || (listing.totalAreaM2 && listing.areaKind === "cubierta")) {
         listings.push(listing);
         continue;
       }

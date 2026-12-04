@@ -32,7 +32,7 @@
         </label>
         <label>
           Superficie mínima (m²)
-          <input id="minArea" type="number" min="0" step="any" placeholder="Sin mínimo" title="Usa el mayor valor entre superficie cubierta y total">
+          <input id="minArea" type="number" min="0" step="any" placeholder="Sin mínimo" title="Considera la superficie cubierta y total, y la superficie del lote para terrenos">
         </label>
         <div class="rooms-filter">
           <span id="neighborhoodLabel" class="filter-label">Barrios</span>
@@ -50,6 +50,8 @@
             <option value="">Todos</option>
             <option value="Casa">Casa</option>
             <option value="Chalet">Chalet</option>
+            <option value="Terreno">Terreno</option>
+            <option value="Lote">Lote</option>
           </select>
         </label>
         <label>
@@ -116,7 +118,7 @@
         <ul id="requestHistory"></ul>
       </section>
     </dialog>
-    <script type="module" src="app.js?v=superficie-maxima"></script>
+    <script type="module" src="app.js?v=terrenos-y-lotes"></script>
     <script type="module" src="url-requests.js?v=mis-enlaces"></script>
   </body>
 </html>
