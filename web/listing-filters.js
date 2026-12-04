@@ -36,15 +36,21 @@ function normalizeCurrency(value) {
 }
 
 export function totalAreaFor(item) {
-  const value = Number(item.metrosTotales ?? (item.superficieTipo === "total" ? item.metros : null));
-  return Number.isFinite(value) && value > 0 ? value : null;
+  return positiveArea(item.metrosTotales)
+    ?? (normalizeField(item.superficieTipo) === "total" ? positiveArea(item.metros) : null);
 }
 
-export function matchesMinimumTotalArea(item, minimum) {
+export function matchesMinimumArea(item, minimum) {
   const limit = Number(minimum);
   if (!Number.isFinite(limit) || limit <= 0) return true;
-  const total = totalAreaFor(item);
-  return total !== null && total >= limit;
+  const kind = normalizeField(item.superficieTipo);
+  const measured = ["cubierta", "total"].includes(kind) ? positiveArea(item.metros) : null;
+  return Math.max(measured ?? 0, totalAreaFor(item) ?? 0) >= limit;
+}
+
+function positiveArea(value) {
+  const area = Number(value);
+  return Number.isFinite(area) && area > 0 ? area : null;
 }
 
 export function neighborhoodOptions(listings) {

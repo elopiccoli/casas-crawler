@@ -1,7 +1,7 @@
 import { listingHeading, listingType } from "./listing-format.js";
 import { listingImageUrl, neighborhoodFor, operationFor } from "./property-fields.js";
 import { roomOptions, matchesRooms } from "./room-filter.js";
-import { matchesCatalogScope, neighborhoodOptions, matchesNeighborhoods, matchesParking, matchesPropertyType, totalAreaFor, matchesMinimumTotalArea } from "./listing-filters.js";
+import { matchesCatalogScope, neighborhoodOptions, matchesNeighborhoods, matchesParking, matchesPropertyType, totalAreaFor, matchesMinimumArea } from "./listing-filters.js";
 
 const pageSize = 36;
 const state = {
@@ -18,7 +18,7 @@ const elements = {
   empty: document.querySelector("#empty"),
   search: document.querySelector("#search"),
   maxPrice: document.querySelector("#maxPrice"),
-  minTotalArea: document.querySelector("#minTotalArea"),
+  minArea: document.querySelector("#minArea"),
   neighborhoodDropdown: document.querySelector("#neighborhoodDropdown"),
   neighborhoodSummary: document.querySelector("#neighborhoodSummary"),
   neighborhoodOptions: document.querySelector("#neighborhoodOptions"),
@@ -102,7 +102,7 @@ function bindFilters() {
   for (const element of [
     elements.search,
     elements.maxPrice,
-    elements.minTotalArea,
+    elements.minArea,
     elements.parking,
     elements.propertyType,
     elements.agency
@@ -194,7 +194,7 @@ function render() {
     if (!matchesParking(item, parking)) return false;
     if (propertyType && !matchesPropertyType(item, propertyType)) return false;
     if (!matchesRooms(item, rooms)) return false;
-    if (!matchesMinimumTotalArea(item, elements.minTotalArea.value)) return false;
+    if (!matchesMinimumArea(item, elements.minArea.value)) return false;
     if (maxPrice && Number(item.precio || 0) > maxPrice) return false;
     return true;
   });

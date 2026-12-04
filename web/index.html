@@ -42,8 +42,8 @@
           <input id="maxPrice" type="number" min="0" step="1000" placeholder="Moneda publicada">
         </label>
         <label>
-          Metros totales como mínimo (m²)
-          <input id="minTotalArea" type="number" min="0" step="any" placeholder="Sin mínimo">
+          Superficie mínima (m²)
+          <input id="minArea" type="number" min="0" step="any" placeholder="Sin mínimo" title="Usa el mayor valor entre superficie cubierta y total">
         </label>
         <div class="rooms-filter">
           <span id="neighborhoodLabel" class="filter-label">Barrios</span>
@@ -101,6 +101,6 @@
       <button id="showMore" class="show-more" type="button" hidden>Mostrar más</button>
     </main>
 
-    <script type="module" src="app.js?v=casas-y-chalets"></script>
+    <script type="module" src="app.js?v=superficie-maxima"></script>
   </body>
 </html>

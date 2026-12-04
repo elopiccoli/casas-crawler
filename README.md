@@ -41,7 +41,7 @@ El Excel se genera en `outputs/publicaciones.xlsx`.
 
 ## Dashboard web
 
-El filtro **Metros totales como mínimo (m²)** incluye superficies iguales o mayores al valor ingresado. Al aplicarlo, se excluyen las publicaciones sin superficie total informada. Vacío o en cero muestra todas las superficies.
+El filtro **Superficie mínima (m²)** usa el mayor valor entre la superficie cubierta y la total. Si la ficha informa solo una de esas superficies, usa la disponible. El valor mínimo es inclusivo. Vacío o en cero muestra todos los avisos.
 
 ### Agregar URLs sin recorrer las anteriores
 

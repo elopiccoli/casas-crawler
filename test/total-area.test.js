@@ -8,7 +8,7 @@ import { catalogFields } from "../src/property-extraction.js";
 import { publicJsonFields } from "../src/public-json.js";
 import { mardelCatalogFields } from "../src/mardel-catalog.js";
 import { importListings, mergeSnapshots } from "../src/incremental.js";
-import { totalAreaFor, matchesMinimumTotalArea } from "../web/listing-filters.js";
+import { totalAreaFor, matchesMinimumArea } from "../web/listing-filters.js";
 
 const listing = fields => finalizeListing("Example", "https://example.com/p/123", fields);
 
@@ -47,15 +47,20 @@ test("public API adapters preserve total independently of covered or land area",
   assert.equal(listing(catalogFields({ surface: 200 })).totalAreaM2, null);
 });
 
-test("minimum total surface is inclusive and excludes unknown areas only with an active minimum", () => {
-  assert.equal(matchesMinimumTotalArea({ metrosTotales: 100.5 }, 100.5), true);
-  assert.equal(matchesMinimumTotalArea({ metrosTotales: 100.4 }, 100.5), false);
-  for (const item of [{}, { metrosTotales: null }, { metrosTotales: 0 }, { metrosTotales: "invalid" }, { metros: 200, superficieTipo: "cubierta" }]) {
-    assert.equal(matchesMinimumTotalArea(item, 1), false);
-    assert.equal(matchesMinimumTotalArea(item, ""), true);
-    assert.equal(matchesMinimumTotalArea(item, 0), true);
+test("minimum area uses the greatest covered or total area, including an exact match", () => {
+  assert.equal(matchesMinimumArea({ metrosTotales: 100.5 }, 100.5), true);
+  assert.equal(matchesMinimumArea({ metrosTotales: 100.4 }, 100.5), false);
+  assert.equal(matchesMinimumArea({ metros: 200, superficieTipo: "cubierta" }, 200), true);
+  assert.equal(matchesMinimumArea({ metros: 200, superficieTipo: "cubierta", metrosTotales: 140 }, 180), true);
+  assert.equal(matchesMinimumArea({ metros: 140, superficieTipo: "cubierta", metrosTotales: 200 }, 180), true);
+  assert.equal(matchesMinimumArea({ metros: 200, superficieTipo: "total", metrosTotales: 0 }, 200), true);
+  for (const item of [{}, { metrosTotales: null }, { metrosTotales: 0 }, { metrosTotales: "invalid" }, { metros: 200, superficieTipo: "terreno" }, { metros: 200 }]) {
+    assert.equal(matchesMinimumArea(item, 1), false);
+    assert.equal(matchesMinimumArea(item, ""), true);
+    assert.equal(matchesMinimumArea(item, 0), true);
   }
   assert.equal(totalAreaFor({ metros: 100, superficieTipo: "total" }), 100);
+  assert.equal(totalAreaFor({ metros: 100, superficieTipo: "cubierta" }), null);
 });
 
 test("incremental refreshes and legacy snapshot deployments retain the total column", () => {
