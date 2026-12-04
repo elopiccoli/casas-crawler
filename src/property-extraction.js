@@ -23,11 +23,17 @@ const selectors = {
   summary: [".full-description", "#property-description-wrap .block-content-wrap", ".areaDetalle article", ".descripcionDeFicha", "#ficha_descripcion"]
 };
 
-export function extractPropertyFields($, source, url = "", requestedOperation = "") {
+export function embeddedCatalogProperty($) {
   try {
-    const item = JSON.parse($("#app[data-page]").attr("data-page") || "{}").props?.property;
-    if (item?.slug && item.address) return catalogFields(item);
-  } catch { /* HTML parsers continue when an embedded payload is malformed. */ }
+    return JSON.parse($("#app[data-page]").attr("data-page") || "{}").props?.property;
+  } catch {
+    return undefined;
+  }
+}
+
+export function extractPropertyFields($, source, url = "", requestedOperation = "") {
+  const item = embeddedCatalogProperty($);
+  if (item?.slug && item.address) return catalogFields(item);
   const result = { evidence: {} };
   const configured = source.detailFields || {};
   const names = { priceRaw: "price", areaRaw: "area", totalAreaRaw: "totalArea", roomsRaw: "rooms", parkingRaw: "parking" };

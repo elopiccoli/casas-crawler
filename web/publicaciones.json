@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:26:05.868Z",
+  "generatedAt": "2026-12-04T12:59:00.886Z",
   "neighborhoods": [
     "Divino Rostro",
     "Loma de Stella Maris",
@@ -725,15 +725,15 @@
       "direccion": "Gascón 1262",
       "barrio": "Stella Maris",
       "fotoPortada": "https://static.tokkobroker.com/pictures/5705209293473464537342011625326781205441084353574708282839144436212947130062.jpg",
-      "metros": 558,
-      "metrosTotales": null,
+      "metros": 260,
+      "metrosTotales": 558,
       "ambientes": 7,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 680000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/importante-chalet-de-estilo-en-el-excelente-entorno-de-stella-maris",
-      "fechaExtraccion": "2026-12-03T21:20:29.695Z",
+      "fechaExtraccion": "2026-12-04T12:58:04.606Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Importante chalet de estilo, en el excelente entorno de Stella Maris.",
@@ -765,12 +765,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 558.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 260.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "558.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -791,15 +791,15 @@
       "direccion": "Paunero al 3900",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/9988199864438774421659758825556037905961406452938623330417570551009924120153.jpg",
-      "metros": 918,
-      "metrosTotales": null,
+      "metros": 577,
+      "metrosTotales": 577,
       "ambientes": 7,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 680000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/importante-residencia-en-esquina-del-barrio-los-troncos-3",
-      "fechaExtraccion": "2026-12-03T21:20:29.695Z",
+      "fechaExtraccion": "2026-12-04T12:58:06.088Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Importante residencia en esquina del barrio Los Troncos.",
@@ -831,12 +831,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 918.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 577.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "577.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -857,15 +857,15 @@
       "direccion": "Saavedra 1300",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/8093318_101147852427449981245680591302525365505183657448605322179510010474477614819738.jpg",
-      "metros": 537,
-      "metrosTotales": null,
+      "metros": 285,
+      "metrosTotales": 285,
       "ambientes": 5,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 680000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-barrio-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.696Z",
+      "fechaExtraccion": "2026-12-04T12:58:07.575Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente barrio Los Troncos",
@@ -897,12 +897,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 537.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 285.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "285.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -923,15 +923,15 @@
       "direccion": "Alberti 100",
       "barrio": "Playa Grande",
       "fotoPortada": "https://static.tokkobroker.com/pictures/8028466_53841002003315051445442977694928359399862564363677715113174044130288958956339.jpg",
-      "metros": 918,
-      "metrosTotales": null,
+      "metros": 471,
+      "metrosTotales": 471,
       "ambientes": 9,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 650000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/importante-residencia-sobre-dos-lotes-en-playa-grande",
-      "fechaExtraccion": "2026-12-03T21:20:29.696Z",
+      "fechaExtraccion": "2026-12-04T12:58:08.982Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Importante residencia sobre dos lotes, en Playa Grande",
@@ -963,12 +963,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 918.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 471.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "471.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -989,15 +989,15 @@
       "direccion": "Roca 300",
       "barrio": "Playa Grande",
       "fotoPortada": "https://static.tokkobroker.com/pictures/8014282_77654704966673258005591333346102510373116793910367965451855126077183098202527.jpg",
-      "metros": 432,
-      "metrosTotales": null,
+      "metros": 254,
+      "metrosTotales": 254,
       "ambientes": 6,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 600000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/residencia-en-el-excelente-barrio-playa-grande",
-      "fechaExtraccion": "2026-12-03T21:20:29.696Z",
+      "fechaExtraccion": "2026-12-04T12:58:10.464Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Residencia en el excelente barrio Playa Grande",
@@ -1029,12 +1029,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 432.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 254.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "254.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1055,15 +1055,15 @@
       "direccion": "Aristobulo del Valle 3200",
       "barrio": "Playa Grande",
       "fotoPortada": "https://static.tokkobroker.com/pictures/8149555_114800211395102914652546942912799685194265982554055667507319160082425422408241.jpg",
-      "metros": 342,
-      "metrosTotales": null,
+      "metros": 277,
+      "metrosTotales": 277,
       "ambientes": 5,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 590000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/residencia-en-excelente-ubicacion-de-playa-grande",
-      "fechaExtraccion": "2026-12-03T21:20:29.697Z",
+      "fechaExtraccion": "2026-12-04T12:58:11.912Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Residencia en excelente ubicacion de Playa Grande",
@@ -1095,12 +1095,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 342.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 277.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "277.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1121,15 +1121,15 @@
       "direccion": "Quintana esquina Olavarria",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7800083_12547374388813251774598424091154247632718312182633669138591184161853374418002.jpg",
-      "metros": 914,
-      "metrosTotales": null,
+      "metros": 304,
+      "metrosTotales": 304,
       "ambientes": 4,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 570000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-importante-esquina-del-barrio-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.697Z",
+      "fechaExtraccion": "2026-12-04T12:58:13.331Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en importante esquina del barrio Los Troncos",
@@ -1161,12 +1161,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 914.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 304.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "304.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1187,15 +1187,15 @@
       "direccion": "Lavalle 2700",
       "barrio": "Stella Maris",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7418385_62139196612935783332068384759610760710492544361352268133603482874423310375734.jpg",
-      "metros": 684,
-      "metrosTotales": null,
+      "metros": 376,
+      "metrosTotales": 376,
       "ambientes": 6,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 550000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-sobre-dos-lotes-en-el-barrio-stella-maris",
-      "fechaExtraccion": "2026-12-03T21:20:29.697Z",
+      "fechaExtraccion": "2026-12-04T12:58:14.784Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet sobre dos lotes en el barrio Stella Maris",
@@ -1227,12 +1227,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 684.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 376.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "376.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1253,15 +1253,15 @@
       "direccion": "Pellegrini esq Primera Junta",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7552493_33012695118234345593770457452739344599977064668518143755691634011553764249311.jpg",
-      "metros": 295,
-      "metrosTotales": null,
+      "metros": 225,
+      "metrosTotales": 225,
       "ambientes": 5,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 520000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/esquina-de-estilo-ingles-unica-en-el-barrio-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.698Z",
+      "fechaExtraccion": "2026-12-04T12:58:16.198Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Esquina de estilo ingles única en el barrio Los Troncos",
@@ -1293,12 +1293,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 295.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 225.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "225.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1319,15 +1319,15 @@
       "direccion": "Lavalle al 3300",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/53706815989364637844697762281897559899520908082784901567731479256535214859572.jpg",
-      "metros": 216,
-      "metrosTotales": null,
+      "metros": 182,
+      "metrosTotales": 233,
       "ambientes": 4,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 500000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/casa-estilo-moderno-en-los-troncos-tour-virtual",
-      "fechaExtraccion": "2026-12-03T21:20:29.698Z",
+      "fechaExtraccion": "2026-12-04T12:58:17.621Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Casa estilo moderno en Los Troncos. TOUR VIRTUAL",
@@ -1359,12 +1359,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 216.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 182.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "233.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1385,15 +1385,15 @@
       "direccion": "Leandro N. Alem 2832",
       "barrio": "Playa Grande",
       "fotoPortada": "https://static.tokkobroker.com/pictures/84654747682760748426723398591276491917043366331257427546658520599851226987661.jpg",
-      "metros": 394,
-      "metrosTotales": null,
+      "metros": 280,
+      "metrosTotales": 394,
       "ambientes": 5,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 490000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/pintoresco-chalet-de-estilo-sobre-calle-alem-ideal-uso-familiar-o-profesional",
-      "fechaExtraccion": "2026-12-03T21:20:29.698Z",
+      "fechaExtraccion": "2026-12-04T12:58:19.121Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Pintoresco chalet de estilo, sobre calle Alem, ideal uso familiar o Profesional.",
@@ -1425,12 +1425,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 394.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 280.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "394.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1451,15 +1451,15 @@
       "direccion": "Saavedra 1400",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/6834895_78964547523501984079834906772503410998940959445211718051561947797578058951063.jpg",
-      "metros": 234,
-      "metrosTotales": null,
+      "metros": 248,
+      "metrosTotales": 248,
       "ambientes": 5,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 438000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-tradicional-barrio-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.699Z",
+      "fechaExtraccion": "2026-12-04T12:58:20.532Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el tradicional barrio Los Troncos.",
@@ -1491,12 +1491,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 234.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 248.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "248.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1517,15 +1517,15 @@
       "direccion": "Carlos Alvear al 3600",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/31663417193427536501566923008620691856582592416825936352919632427470346166298.jpg",
-      "metros": 503,
-      "metrosTotales": null,
+      "metros": 286,
+      "metrosTotales": 286,
       "ambientes": 6,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "total",
       "precio": 430000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/importante-residencia-en-esquina-del-exclusivo-barrio-los-troncos-tour-virtual",
-      "fechaExtraccion": "2026-12-03T21:20:29.699Z",
+      "fechaExtraccion": "2026-12-04T12:58:21.981Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Importante residencia en esquina del exclusivo barrio Los Troncos. TOUR VIRTUAL.",
@@ -1557,12 +1557,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 503.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Total: 286.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "286.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1583,15 +1583,15 @@
       "direccion": "Pellegrini 3900",
       "barrio": "Playa Grande",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7634927_96434374269918869599205389618041378061691461817992689356485519712284984938223.jpg",
-      "metros": 450,
-      "metrosTotales": null,
+      "metros": 332,
+      "metrosTotales": 332,
       "ambientes": 5,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 430000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-entorno-de-playa-grande",
-      "fechaExtraccion": "2026-12-03T21:20:29.700Z",
+      "fechaExtraccion": "2026-12-04T12:58:23.423Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente entorno de Playa Grande",
@@ -1623,12 +1623,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 450.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 332.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "332.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1649,15 +1649,15 @@
       "direccion": "Alvear 3300",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7823936_31156694587285316586461684534328267638607400579904377557736170769299123756377.jpg",
-      "metros": 450,
-      "metrosTotales": null,
+      "metros": 252,
+      "metrosTotales": 252,
       "ambientes": 6,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 425000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-entorno-del-barrio-los-troncos-reservado",
-      "fechaExtraccion": "2026-12-03T21:20:29.700Z",
+      "fechaExtraccion": "2026-12-04T12:58:24.957Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el entorno del barrio Los Troncos. RESERVADO",
@@ -1689,12 +1689,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 450.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 252.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "252.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1715,15 +1715,15 @@
       "direccion": "Paunero 2300",
       "barrio": "Stella Maris",
       "fotoPortada": "https://static.tokkobroker.com/pictures/8023993_115373758161365885542101680132917639283207898488367211393536157761595862393025.jpg",
-      "metros": 144,
-      "metrosTotales": null,
+      "metros": 170,
+      "metrosTotales": 170,
       "ambientes": 5,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 425000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-de-estilo-en-el-excelente-entorno-en-stella-maris",
-      "fechaExtraccion": "2026-12-03T21:20:29.700Z",
+      "fechaExtraccion": "2026-12-04T12:58:26.416Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet de estilo en el excelente entorno en Stella Maris",
@@ -1755,12 +1755,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 144.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 170.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "170.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1781,15 +1781,15 @@
       "direccion": "Alem 3000",
       "barrio": "Playa Grande",
       "fotoPortada": "https://static.tokkobroker.com/pictures/12437190_76764852894851150745308950715353198425379499434178652237160356022490033893828.jpg",
-      "metros": 450,
-      "metrosTotales": null,
+      "metros": 242,
+      "metrosTotales": 242,
       "ambientes": 6,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "total",
       "precio": 420000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-entorno-de-playa-grande-3",
-      "fechaExtraccion": "2026-12-03T21:20:29.700Z",
+      "fechaExtraccion": "2026-12-04T12:58:27.854Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente entorno de Playa Grande",
@@ -1821,12 +1821,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 450.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Total: 242.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "242.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1847,15 +1847,15 @@
       "direccion": "Matheu 1500",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7900922_76721021625546834240638297678225826224016845692380155617173670605817214311213.jpg",
-      "metros": 405,
-      "metrosTotales": null,
+      "metros": 330,
+      "metrosTotales": 330,
       "ambientes": 5,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 420000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-tradicional-entorno-del-barrio-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.700Z",
+      "fechaExtraccion": "2026-12-04T12:58:29.261Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el tradicional entorno del barrio Los Troncos",
@@ -1887,12 +1887,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 405.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 330.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "330.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1913,15 +1913,15 @@
       "direccion": "Roca 400",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/9569322_55769702872695435317827855094523407703183134488638362422934419323260268505797.jpg",
-      "metros": 450,
-      "metrosTotales": null,
+      "metros": 240,
+      "metrosTotales": 240,
       "ambientes": 4,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "total",
       "precio": 420000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/importante-chalet-en-el-excelente-entorno-de-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.700Z",
+      "fechaExtraccion": "2026-12-04T12:58:30.697Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Importante chalet en el excelente entorno de Los Troncos",
@@ -1953,12 +1953,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 450.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Total: 240.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "240.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -1979,15 +1979,15 @@
       "direccion": "Alvarado 152",
       "barrio": "Playa Grande",
       "fotoPortada": "https://static.tokkobroker.com/pictures/14449870_71514119305177124485196146379444442032458898284930928816001379219975130994935.jpg",
-      "metros": 342,
-      "metrosTotales": null,
+      "metros": 201,
+      "metrosTotales": 201,
       "ambientes": 6,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "total",
       "precio": 400000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/importante-chalet-en-el-excelente-entorno-de-playa-grande",
-      "fechaExtraccion": "2026-12-03T21:20:29.700Z",
+      "fechaExtraccion": "2026-12-04T12:58:32.129Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Importante chalet en el excelente entorno de Playa Grande",
@@ -2019,12 +2019,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 342.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Total: 201.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "201.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2045,15 +2045,15 @@
       "direccion": "Rivas 2691 esquina Rawson",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/14342564_111331332076780178559254327540707419833148460861260121392676489928868855528482.jpg",
-      "metros": 240,
-      "metrosTotales": null,
+      "metros": 189,
+      "metrosTotales": 189,
       "ambientes": 4,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "total",
       "precio": 395000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-de-estilo-en-esquina-del-barrio-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.701Z",
+      "fechaExtraccion": "2026-12-04T12:58:33.544Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet de estilo en esquina del barrio Los Troncos",
@@ -2085,12 +2085,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 240.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Total: 189.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "189.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2111,15 +2111,15 @@
       "direccion": "Olavarria al 2300",
       "barrio": "Güemes",
       "fotoPortada": "https://static.tokkobroker.com/pictures/106518975124106161411105867992009694237209083784690273221293214722866362380370.jpg",
-      "metros": 586,
-      "metrosTotales": null,
+      "metros": 255,
+      "metrosTotales": 255,
       "ambientes": 5,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 390000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-de-patrimonio-historico-en-zona-guemes-residencial-ideal-uso-profesional",
-      "fechaExtraccion": "2026-12-03T21:20:29.701Z",
+      "fechaExtraccion": "2026-12-04T12:58:34.954Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet de patrimonio histórico, en zona Güemes Residencial, ideal uso profesional.",
@@ -2151,12 +2151,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 586.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 255.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "255.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2177,15 +2177,15 @@
       "direccion": "Alsina 3900",
       "barrio": "Güemes",
       "fotoPortada": "https://static.tokkobroker.com/pictures/8411256_69218344155866893626261751202802804294989189388674826094384522882920321182710.jpg",
-      "metros": 422,
-      "metrosTotales": null,
+      "metros": 312,
+      "metrosTotales": 312,
       "ambientes": 5,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 390000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-entorno-de-guemes-residencial-2",
-      "fechaExtraccion": "2026-12-03T21:20:29.701Z",
+      "fechaExtraccion": "2026-12-04T12:58:36.411Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el entorno de Guemes Residencial",
@@ -2217,12 +2217,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 422.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 312.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "312.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2243,15 +2243,15 @@
       "direccion": "Alberti 900",
       "barrio": "Stella Maris",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7237200_54897246655222940304114334501128908957820797813275785282590075775006448974463.jpg",
-      "metros": 450,
-      "metrosTotales": null,
+      "metros": 241,
+      "metrosTotales": 241,
       "ambientes": 5,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 365000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-entorno-del-barrio-stella-maris",
-      "fechaExtraccion": "2026-12-03T21:20:29.702Z",
+      "fechaExtraccion": "2026-12-04T12:58:37.947Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente entorno del barrio Stella Maris.",
@@ -2283,12 +2283,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 450.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 241.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "241.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2309,15 +2309,15 @@
       "direccion": "Pellegrini 3900",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/8583276_14698119297403135316342280579953003228625063740910551069149893419175537144279.jpg",
-      "metros": 469,
-      "metrosTotales": null,
+      "metros": 134,
+      "metrosTotales": 134,
       "ambientes": 4,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 360000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-entorno-del-barrio-los-troncos-3",
-      "fechaExtraccion": "2026-12-03T21:20:29.703Z",
+      "fechaExtraccion": "2026-12-04T12:58:39.423Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente entorno del barrio Los Troncos",
@@ -2349,12 +2349,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 469.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 134.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "134.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2375,15 +2375,15 @@
       "direccion": "Matheu 300",
       "barrio": "Playa Grande",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7967915_23067595628419965647145051477558203343938481857565580168999975647208471533773.jpg",
-      "metros": 225,
-      "metrosTotales": null,
+      "metros": 184,
+      "metrosTotales": 184,
       "ambientes": 4,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 355000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-entorno-del-barrio-playa-grande",
-      "fechaExtraccion": "2026-12-03T21:20:29.703Z",
+      "fechaExtraccion": "2026-12-04T12:58:40.838Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente entorno del barrio Playa Grande",
@@ -2415,12 +2415,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 225.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 184.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "184.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2441,15 +2441,15 @@
       "direccion": "Alem 2800",
       "barrio": "Playa Grande",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7872343_16792891325529262951939417691798035251812242872354940237093655564602132421004.jpg",
-      "metros": 342,
-      "metrosTotales": null,
+      "metros": 178,
+      "metrosTotales": 178,
       "ambientes": 4,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 350000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-excelente-ubicacion-de-playa-grande",
-      "fechaExtraccion": "2026-12-03T21:20:29.703Z",
+      "fechaExtraccion": "2026-12-04T12:58:42.255Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en excelente ubicacion de Playa Grande",
@@ -2481,12 +2481,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 342.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 178.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "178.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2507,15 +2507,15 @@
       "direccion": "Falucho al 1600",
       "barrio": "Güemes",
       "fotoPortada": "https://static.tokkobroker.com/pictures/14408618_19805621668874465779780776311437695323667960378151174645520432290101098101313.jpg",
-      "metros": 207,
-      "metrosTotales": null,
+      "metros": 373,
+      "metrosTotales": 373,
       "ambientes": 19,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 310000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/hotel-en-excelente-entorno-de-zona-guemes",
-      "fechaExtraccion": "2026-12-03T21:20:29.705Z",
+      "fechaExtraccion": "2026-12-04T12:58:43.762Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Hotel en excelente entorno de zona Güemes",
@@ -2547,12 +2547,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 207.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 373.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "373.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2573,15 +2573,15 @@
       "direccion": "Alvear 3700",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7693301_14803659618314671141796584711982697729488516872037733029663979315548745010661.jpg",
-      "metros": 183.31,
-      "metrosTotales": null,
+      "metros": 178.34,
+      "metrosTotales": 198.11,
       "ambientes": 4,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 305000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-entorno-del-barrio-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.705Z",
+      "fechaExtraccion": "2026-12-04T12:58:45.180Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente entorno del barrio Los Troncos",
@@ -2613,12 +2613,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 183.31 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 178.34 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "198.11 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2639,15 +2639,15 @@
       "direccion": "Rivas 3100",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7919325_73980695058608113109321328775849553310880184946170180391306124902256400817191.jpg",
-      "metros": 234,
-      "metrosTotales": null,
+      "metros": 142,
+      "metrosTotales": 142,
       "ambientes": 3,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 298000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-entorno-del-barrio-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.705Z",
+      "fechaExtraccion": "2026-12-04T12:58:46.570Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el entorno del barrio Los Troncos",
@@ -2679,12 +2679,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 234.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 142.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "142.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2705,15 +2705,15 @@
       "direccion": "Alberti 900",
       "barrio": "Stella Maris",
       "fotoPortada": "https://static.tokkobroker.com/pictures/8647735_46531647393877095970185260697710433056164190828804520537560891505096878539071.jpg",
-      "metros": 234,
-      "metrosTotales": null,
+      "metros": 233,
+      "metrosTotales": 233,
       "ambientes": 5,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "total",
       "precio": 297000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-entorno-de-stella-maris",
-      "fechaExtraccion": "2026-12-03T21:20:29.705Z",
+      "fechaExtraccion": "2026-12-04T12:58:47.989Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente entorno de Stella Maris",
@@ -2745,12 +2745,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 234.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Total: 233.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "233.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2771,15 +2771,15 @@
       "direccion": "Rodriguez Peña 1800",
       "barrio": "Güemes",
       "fotoPortada": "https://static.tokkobroker.com/pictures/13351551_83097887288745691908515118675220702913611468948706732646358400012911650711549.jpg",
-      "metros": 314.48,
-      "metrosTotales": null,
+      "metros": 122.15,
+      "metrosTotales": 314.48,
       "ambientes": 3,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 295000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/casa-en-ph-en-el-entorno-de-guemes-residencial",
-      "fechaExtraccion": "2026-12-03T21:20:29.705Z",
+      "fechaExtraccion": "2026-12-04T12:58:49.388Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Casa en PH en el entorno de Guemes Residencial",
@@ -2811,12 +2811,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 314.48 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 122.15 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "314.48 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2837,15 +2837,15 @@
       "direccion": "Bernardo de Irigoyen 2400",
       "barrio": "Stella Maris",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7128347_62956602569209940803687952716584286227712963519803143820007637099535520539088.jpg",
-      "metros": 200,
-      "metrosTotales": null,
+      "metros": 183,
+      "metrosTotales": 183,
       "ambientes": 4,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 295000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/importante-propiedad-patrimonio-historico-en-el-excelente-barrio-stella-maris",
-      "fechaExtraccion": "2026-12-03T21:20:29.706Z",
+      "fechaExtraccion": "2026-12-04T12:58:50.811Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Importante propiedad Patrimonio Histórico, en el excelente barrio Stella Maris.",
@@ -2877,12 +2877,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 200.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 183.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "183.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2903,15 +2903,15 @@
       "direccion": "San Lorenzo 1100",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7865979_18083330103658403057324166727348796666233108484515295764677364301340395071956.jpg",
-      "metros": 342,
-      "metrosTotales": null,
+      "metros": 175,
+      "metrosTotales": 175,
       "ambientes": 3,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 295000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-excelente-ubicacion-del-barrio-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.706Z",
+      "fechaExtraccion": "2026-12-04T12:58:52.224Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en excelente ubicacion del barrio Los Troncos",
@@ -2943,12 +2943,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 342.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 175.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "175.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -2969,15 +2969,15 @@
       "direccion": "Garay 1800",
       "barrio": "Güemes",
       "fotoPortada": "https://static.tokkobroker.com/pictures/6958597_96782569787820778403683391525932463820406307054685429596057516184165953898693.jpg",
-      "metros": 371,
-      "metrosTotales": null,
+      "metros": 210,
+      "metrosTotales": 210,
       "ambientes": 4,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 280000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-entorno-de-guemes-residencial",
-      "fechaExtraccion": "2026-12-03T21:20:29.707Z",
+      "fechaExtraccion": "2026-12-04T12:58:53.626Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente entorno de Guemes residencial",
@@ -3009,12 +3009,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 371.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 210.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "210.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -3035,15 +3035,15 @@
       "direccion": "Pellegrini 3500 esquina Saavedra",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/8512934_18524478394469249830680820721061079712168880870330744290657169802574370661317.jpg",
-      "metros": 275,
-      "metrosTotales": null,
+      "metros": 169,
+      "metrosTotales": 169,
       "ambientes": 4,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 280000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-esquina-del-barrio-los-troncos",
-      "fechaExtraccion": "2026-12-03T21:20:29.707Z",
+      "fechaExtraccion": "2026-12-04T12:58:55.133Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en esquina del barrio Los Troncos",
@@ -3075,12 +3075,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 275.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 169.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "169.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -3101,15 +3101,15 @@
       "direccion": "Mendoza 2500",
       "barrio": "Stella Maris",
       "fotoPortada": "https://static.tokkobroker.com/pictures/9580547_4676017719841881912246709095695869099210700226671603803386819996605892771275.jpg",
-      "metros": 243,
-      "metrosTotales": null,
+      "metros": 147,
+      "metrosTotales": 147,
       "ambientes": 4,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "total",
       "precio": 280000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-entorno-del-barrio-stella-maris-2",
-      "fechaExtraccion": "2026-12-03T21:20:29.707Z",
+      "fechaExtraccion": "2026-12-04T12:58:56.674Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente entorno del barrio Stella Maris",
@@ -3141,12 +3141,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 243.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Total: 147.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "147.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -3167,15 +3167,15 @@
       "direccion": "Castelli 800",
       "barrio": "Los Troncos",
       "fotoPortada": "https://static.tokkobroker.com/pictures/12039970_14076687251436727737713682573826286006854355375250176565503832861238122101518.jpg",
-      "metros": 300,
-      "metrosTotales": null,
+      "metros": 179,
+      "metrosTotales": 179,
       "ambientes": 5,
       "cochera": "No informado",
-      "superficieTipo": "terreno",
+      "superficieTipo": "total",
       "precio": 275000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-excelente-entorno-del-barrio-los-troncos-4",
-      "fechaExtraccion": "2026-12-03T21:20:29.707Z",
+      "fechaExtraccion": "2026-12-04T12:58:58.223Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el excelente entorno del barrio Los Troncos",
@@ -3207,12 +3207,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 300.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Total: 179.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "179.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",
@@ -3233,15 +3233,15 @@
       "direccion": "Sarmiento 2900",
       "barrio": "Güemes",
       "fotoPortada": "https://static.tokkobroker.com/pictures/7860116_33131769506048655130504871170702516128099107642561242283460853931431161729739.jpg",
-      "metros": 255,
-      "metrosTotales": null,
+      "metros": 152,
+      "metrosTotales": 152,
       "ambientes": 4,
       "cochera": "Sí",
-      "superficieTipo": "terreno",
+      "superficieTipo": "cubierta",
       "precio": 250000,
       "moneda": "USD",
       "link": "https://roblescasascampos.com/propiedades/chalet-en-el-entorno-de-guemes-residencial",
-      "fechaExtraccion": "2026-12-03T21:20:29.708Z",
+      "fechaExtraccion": "2026-12-04T12:58:59.657Z",
       "operacion": "Venta",
       "tipo": "Casa",
       "titulo": "Chalet en el entorno de Guemes Residencial",
@@ -3273,12 +3273,12 @@
           "value": "Casa"
         },
         "areaRaw": {
-          "selector": "Robles property JSON: areaRaw",
-          "value": "Terreno: 255.00 m2"
+          "selector": "Ficha Robles: areaRaw",
+          "value": "Cubierta: 152.00 m2"
         },
         "totalAreaRaw": {
-          "selector": "Robles property JSON: totalAreaRaw",
-          "value": ""
+          "selector": "Ficha Robles: totalAreaRaw",
+          "value": "152.00 m2 total"
         },
         "priceRaw": {
           "selector": "Robles property JSON: priceRaw",

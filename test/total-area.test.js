@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { extractDetailListing } from "../src/crawler.js";
+import { createServer } from "node:http";
+import { crawlSources, extractDetailListing } from "../src/crawler.js";
 import { finalizeListing } from "../src/listing.js";
 import { adincoFields } from "../src/adinco.js";
 import { potenteFields } from "../src/potente.js";
@@ -61,6 +62,44 @@ test("minimum area uses the greatest covered or total area, including an exact m
   }
   assert.equal(totalAreaFor({ metros: 100, superficieTipo: "total" }), 100);
   assert.equal(totalAreaFor({ metros: 100, superficieTipo: "cubierta" }), null);
+});
+
+test("Robles uses the eligible property's full detail to fill missing total and covered surfaces", async () => {
+  const property = {
+    id: 47, slug: "casa-en-venta", address: "Paunero 3900", publication_title: "Casa en venta",
+    property_type: { name: "Casa" }, operations: [{ type: "Venta", currency: "USD", price: 680000 }],
+    location: { name: "Los Troncos", full_location: "Argentina | Costa Atlántica | Mar del Plata | Los Troncos" },
+    surface: "918.00"
+  };
+  const seen = [];
+  const server = createServer((req, res) => {
+    seen.push(req.url);
+    if (req.url === "/catalogo") {
+      res.end(JSON.stringify({ data: [property, {
+        ...property, id: 48, slug: "fuera-del-presupuesto",
+        operations: [{ type: "Venta", currency: "USD", price: 750000 }]
+      }] }));
+      return;
+    }
+    const detail = { ...property, total_surface: "577.00", roofed_surface: "540.00" };
+    const data = JSON.stringify({ props: { property: detail } }).replaceAll('"', "&quot;");
+    res.end(`<div id="app" data-page="${data}"></div>`);
+  });
+  await new Promise(resolve => server.listen(0, "127.0.0.1", resolve));
+  try {
+    const base = `http://127.0.0.1:${server.address().port}`;
+    const [row] = await crawlSources({
+      request: { delayMs: 1 },
+      filters: { operation: "Venta", price: { max: 700000, currency: "USD" } },
+      sources: [{ name: "Robles", format: "roblesCatalog", startUrls: [base + "/catalogo"] }]
+    });
+    assert.deepEqual(seen, ["/catalogo", "/propiedades/casa-en-venta"]);
+    assert.equal(row.areaKind, "cubierta");
+    assert.equal(row.areaM2, 540);
+    assert.equal(row.totalAreaM2, 577);
+  } finally {
+    await new Promise(resolve => server.close(resolve));
+  }
 });
 
 test("incremental refreshes and legacy snapshot deployments retain the total column", () => {

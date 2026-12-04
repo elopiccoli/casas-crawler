@@ -1,6 +1,6 @@
 import * as cheerio from "cheerio";
 import { absolutizeUrl, matchesFilters, normalizeText, sleep, uniqueBy } from "./utils.js";
-import { extractPropertyFields, catalogFields } from "./property-extraction.js";
+import { extractPropertyFields, catalogFields, embeddedCatalogProperty } from "./property-extraction.js";
 import { finalizeListing } from "./listing.js";
 import { parseOperation, urlPath } from "../web/property-fields.js";
 import { matchesCatalogScope } from "../web/listing-filters.js";
@@ -76,7 +76,7 @@ async function crawlSource(source, requestConfig, globalFilters, logger) {
   if (source.format === "adincoCatalog") return crawlAdinco(source, requestConfig, globalFilters, logger);
   if (source.format === "mardelCatalog") return crawlMardelCatalog(source, requestConfig, globalFilters, logger);
   if (source.format === "roblesCatalog") {
-    return crawlRoblesCatalog(source, requestConfig, globalFilters);
+    return crawlRoblesCatalog(source, requestConfig, globalFilters, logger);
   }
 
   const visitedPages = new Set();
@@ -199,19 +199,49 @@ async function crawlMardelCatalog(source, requestConfig, globalFilters, logger) 
   return listings;
 }
 
-async function crawlRoblesCatalog(source, requestConfig, globalFilters) {
+async function crawlRoblesCatalog(source, requestConfig, globalFilters, logger) {
   const listings = [];
   const filters = mergeFilters(globalFilters, source.filters || {});
+  let detailsAvailable = true;
 
   for (const startUrl of source.startUrls || []) {
     const catalog = await fetchJson(startUrl, requestConfig);
     const items = Array.isArray(catalog?.data) ? catalog.data : [];
 
     for (const item of items) {
+      if (!item.id || !item.slug) continue;
       const url = absolutizeUrl(`/propiedades/${item.slug}`, source.siteUrl || startUrl);
-      const listing = finalizeListing(source.name, url, catalogFields(item));
+      const fields = catalogFields(item);
+      const listing = finalizeListing(source.name, url, fields);
+      if (!matchesFilters(listing, filters)) continue;
+      if (listing.totalAreaM2 && listing.areaKind === "cubierta") {
+        listings.push(listing);
+        continue;
+      }
+      if (!detailsAvailable) {
+        if (!listing.totalAreaM2) listing.totalAreaM2 = undefined;
+        listings.push(listing);
+        continue;
+      }
 
-      if (matchesFilters(listing, filters)) listings.push(listing);
+      try {
+        const html = await fetchHtml(url, requestConfig);
+        const detail = embeddedCatalogProperty(cheerio.load(html));
+        if (String(detail?.id) !== String(item.id)) throw new Error("La ficha no corresponde al inmueble solicitado");
+        const detailFields = catalogFields(detail);
+        for (const key of ["areaRaw", "totalAreaRaw"]) {
+          if (!detailFields[key]) continue;
+          fields[key] = detailFields[key];
+          fields.evidence[key] = { ...detailFields.evidence[key], selector: `Ficha Robles: ${key}` };
+        }
+        listings.push(finalizeListing(source.name, url, fields));
+      } catch (error) {
+        logger?.(`  ${source.name}: ficha ${url}: ${error.message}`);
+        if (/HTTP 429\b/.test(error.message)) detailsAvailable = false;
+        if (!listing.totalAreaM2) listing.totalAreaM2 = undefined;
+        listings.push(listing);
+      }
+      await sleep(requestConfig.delayMs || 1000);
     }
   }
 
