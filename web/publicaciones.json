@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:12:27.387Z",
+  "generatedAt": "2026-12-04T13:38:11.939Z",
   "neighborhoods": [
     "Divino Rostro",
     "Loma de Stella Maris",
@@ -18,9 +18,9 @@
     "Casa",
     "Chalet"
   ],
-  "count": 185,
+  "count": 209,
   "quality": {
-    "needingReview": 83,
+    "needingReview": 84,
     "byAgency": [
       {
         "name": "Robles Casas & Campos",
@@ -54,7 +54,7 @@
       },
       {
         "name": "Ucci Propiedades",
-        "listings": 0,
+        "listings": 8,
         "needingReview": 0
       },
       {
@@ -716,70 +716,20 @@
         "name": "Michalopulos Propiedades",
         "listings": 0,
         "needingReview": 0
+      },
+      {
+        "name": "Pernice Propiedades",
+        "listings": 15,
+        "needingReview": 0
+      },
+      {
+        "name": "Insabella Propiedades",
+        "listings": 1,
+        "needingReview": 1
       }
     ]
   },
   "listings": [
-    {
-      "inmobiliaria": "Zamboni Propiedades",
-      "direccion": "Alvear al 3700",
-      "barrio": "Los Troncos",
-      "fotoPortada": "https://static.tokkobroker.com/sm_pics/120049594_og.jpg",
-      "metros": 173,
-      "metrosTotales": 183,
-      "ambientes": null,
-      "cochera": "No informado",
-      "superficieTipo": "cubierta",
-      "precio": 305000,
-      "moneda": "USD",
-      "link": "https://www.zambonipropiedades.com.ar/p/7891371-Casa-en-Venta-en-Los-Troncos-Alvear-al-3700",
-      "fechaExtraccion": "2026-12-04T13:12:25.923Z",
-      "operacion": "Venta",
-      "tipo": "Casa",
-      "titulo": "Casa en Venta en Los Troncos - Alvear al 3700",
-      "resumen": "",
-      "revision": [
-        "ambientes: missing or uncertain"
-      ],
-      "evidencia": {
-        "totalAreaRaw": {
-          "selector": ".ficha_detalle_item:has(b:contains('Total'))",
-          "value": "Total construido 183 m²"
-        },
-        "address": {
-          "selector": ".title-address",
-          "value": "Alvear al 3700"
-        },
-        "title": {
-          "selector": "meta[property='og:title']::attr(content)",
-          "value": "Casa en Venta en Los Troncos - Alvear al 3700"
-        },
-        "priceRaw": {
-          "selector": "price within matching operation block",
-          "value": "USD305.000"
-        },
-        "areaRaw": {
-          "selector": "#lista_superficies li:contains('Cubierta:')",
-          "value": "Cubierta: 173 m²"
-        },
-        "neighborhood": {
-          "selector": ".ficha_detalle_item:has(b:contains('Ubicación'))",
-          "value": "Los Troncos"
-        },
-        "operation": {
-          "selector": "operation block matching property URL",
-          "value": "Venta"
-        },
-        "propertyType": {
-          "selector": ".ficha_detalle_item:has(b:contains(\"Tipo de Propiedad\"))",
-          "value": "Tipo de PropiedadCasa"
-        },
-        "city": {
-          "selector": ".slider-thumb::attr(alt)",
-          "value": "Foto Casa en Venta en Los Troncos, Mar Del Plata Alvear al 3700"
-        }
-      }
-    },
     {
       "inmobiliaria": "Robles Casas & Campos",
       "direccion": "Gascón 1262",
@@ -3351,6 +3301,1636 @@
         "parkingRaw": {
           "selector": "Robles property JSON: parkingRaw",
           "value": ""
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Zamboni Propiedades",
+      "direccion": "Alvear al 3700",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/120049594_og.jpg",
+      "metros": 173,
+      "metrosTotales": 183,
+      "ambientes": null,
+      "cochera": "No informado",
+      "superficieTipo": "cubierta",
+      "precio": 305000,
+      "moneda": "USD",
+      "link": "https://www.zambonipropiedades.com.ar/p/7891371-Casa-en-Venta-en-Los-Troncos-Alvear-al-3700",
+      "fechaExtraccion": "2026-12-04T13:12:25.923Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Casa en Venta en Los Troncos - Alvear al 3700",
+      "resumen": "",
+      "revision": [
+        "ambientes: missing or uncertain"
+      ],
+      "evidencia": {
+        "totalAreaRaw": {
+          "selector": ".ficha_detalle_item:has(b:contains('Total'))",
+          "value": "Total construido 183 m²"
+        },
+        "address": {
+          "selector": ".title-address",
+          "value": "Alvear al 3700"
+        },
+        "title": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Casa en Venta en Los Troncos - Alvear al 3700"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD305.000"
+        },
+        "areaRaw": {
+          "selector": "#lista_superficies li:contains('Cubierta:')",
+          "value": "Cubierta: 173 m²"
+        },
+        "neighborhood": {
+          "selector": ".ficha_detalle_item:has(b:contains('Ubicación'))",
+          "value": "Los Troncos"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".ficha_detalle_item:has(b:contains(\"Tipo de Propiedad\"))",
+          "value": "Tipo de PropiedadCasa"
+        },
+        "city": {
+          "selector": ".slider-thumb::attr(alt)",
+          "value": "Foto Casa en Venta en Los Troncos, Mar Del Plata Alvear al 3700"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Viamonte 3800, Mar del Plata",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F9a89727c-5578-4bd7-99ab-0c4b17bbcd25%2F1796330092553-ewsibnubhxq.jpg&w=1200&q=75",
+      "metros": 200,
+      "metrosTotales": 2200,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 700000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/9a89727c-5578-4bd7-99ab-0c4b17bbcd25",
+      "fechaExtraccion": "2026-12-04T13:35:52.153Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "Venta Importante Chalet de Categoría – Barrio Los Troncos",
+      "resumen": "Chalet en venta en Mar del Plata. US$ 700.000. CHALET DE CATEGORÍA EN VENTA | LOS TRONCOS Ubicado sobre calle Viamonte, entre Matheu y Formosa, en el tradicional barr",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "Venta Importante Chalet de Categoría – Barrio Los Troncos"
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Mar del Plata. US$ 700.000. CHALET DE CATEGORÍA EN VENTA | LOS TRONCOS Ubicado sobre calle Viamonte, entre Matheu y Formosa, en el tradicional barr"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 2.200 m²"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 200 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "2"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "5"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Viamonte 3800, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 700000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Los Troncos"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Formosa 1600, Mar del Plata",
+      "barrio": "Divino Rostro",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F11702356-0fb6-48ae-96ec-3223ffbd7462%2F1793888154830-2rct6c03cl7.jpg&w=1200&q=75",
+      "metros": 200,
+      "metrosTotales": 342,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 440000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/11702356-0fb6-48ae-96ec-3223ffbd7462",
+      "fechaExtraccion": "2026-12-04T13:35:57.517Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "VENTA Chalet 4 ambientes | Formosa 1600, Divino Rostro",
+      "resumen": "Chalet en venta en Mar del Plata. US$ 440.000. CHALET EN VENTA Ubicado sobre la calle Formosa al 1600, en el tradicional barrio Divino Rostro, este chalet de cinco a",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "VENTA Chalet 4 ambientes | Formosa 1600, Divino Rostro"
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Mar del Plata. US$ 440.000. CHALET EN VENTA Ubicado sobre la calle Formosa al 1600, en el tradicional barrio Divino Rostro, este chalet de cinco a"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 342 m²"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 200 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "1"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "5"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Formosa 1600, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 440000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Divino Rostro"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Alsina 3800, Mar del Plata",
+      "barrio": "Divino Rostro",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F1c4832e8-93bf-42a7-bc3c-3d0444796a0b%2F1793103098489-f2o7luletou.jpg&w=1200&q=75",
+      "metros": 314,
+      "metrosTotales": null,
+      "ambientes": 4,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 680000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/1c4832e8-93bf-42a7-bc3c-3d0444796a0b",
+      "fechaExtraccion": "2026-12-04T13:36:06.952Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "VENTA Chalet de 4 ambientes – Barrio Divino Rostro | Sobre Lote de 844 m2",
+      "resumen": "Chalet en venta en Mar del Plata. US$ 680.000. Ubicado en uno de los barrios residenciales más tradicionales y exclusivos de Mar del Plata, este chalet se desarrolla s",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "VENTA Chalet de 4 ambientes – Barrio Divino Rostro | Sobre Lote de 844 m2"
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Mar del Plata. US$ 680.000. Ubicado en uno de los barrios residenciales más tradicionales y exclusivos de Mar del Plata, este chalet se desarrolla s"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 314 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "2"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "4"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Alsina 3800, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 680000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Divino Rostro"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "San Lorenzo 1100, Mar del Plata",
+      "barrio": "Güemes",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F21e7b0c0-ad2f-4334-92a2-3fb31f713112%2F1793018614712-l23hca6dwt.jpg&w=1200&q=75",
+      "metros": 175,
+      "metrosTotales": 342,
+      "ambientes": 3,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 295000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/21e7b0c0-ad2f-4334-92a2-3fb31f713112",
+      "fechaExtraccion": "2026-12-04T13:36:18.982Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "VENTA Chalet 3 ambientes | San Lorenzo 1100, Zona Güemes",
+      "resumen": "Chalet en venta en Mar del Plata. US$ 295.000. CHALET EN VENTA | ZONA GÜEMES Ubicado sobre calle San Lorenzo, a metros de su intersección con Viamonte, encontramos es",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "VENTA Chalet 3 ambientes | San Lorenzo 1100, Zona Güemes"
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Mar del Plata. US$ 295.000. CHALET EN VENTA | ZONA GÜEMES Ubicado sobre calle San Lorenzo, a metros de su intersección con Viamonte, encontramos es"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 342 m²"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 175 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "2"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "3"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "San Lorenzo 1100, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 295000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Güemes"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Almafuerte 1000, Mar del Plata",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2Fd30c43dc-d62b-4676-979e-2d61e653ba4f%2F1788376975007-xy6eiec1ruo.jpg&w=1200&q=75",
+      "metros": 200,
+      "metrosTotales": 576,
+      "ambientes": 4,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 440000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/d30c43dc-d62b-4676-979e-2d61e653ba4f",
+      "fechaExtraccion": "2026-12-04T13:36:24.314Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "VENTA Chalet 4 ambientes | Almafuerte 1000, Los Troncos.",
+      "resumen": "Chalet en venta en Los Troncos, Mar del Plata. US$ 440.000. Chalet de 4 ambientes en Venta – Los Troncos Ubicado en el corazón de Los Troncos, sobre calle Almafuerte, entre Viamon",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "VENTA Chalet 4 ambientes | Almafuerte 1000, Los Troncos."
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Los Troncos, Mar del Plata. US$ 440.000. Chalet de 4 ambientes en Venta – Los Troncos Ubicado en el corazón de Los Troncos, sobre calle Almafuerte, entre Viamon"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 576 m²"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 200 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "1"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "4"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Almafuerte 1000, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 440000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet en Los Troncos"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Los Troncos"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Leandro N. Alem 3200, Mar del Plata",
+      "barrio": "Playa Grande",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F769e8612-0a5b-4f2b-a5a6-37c90c0dffb1%2F1788187503622-7foavnfxg7j.jpg&w=1200&q=75",
+      "metros": 194,
+      "metrosTotales": 147,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 330000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/769e8612-0a5b-4f2b-a5a6-37c90c0dffb1",
+      "fechaExtraccion": "2026-12-04T13:36:33.657Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "VENTA Chalet 5 ambientes | Alem & Gral Roca, Playa Grande",
+      "resumen": "Chalet en venta en Playa Grande, Mar del Plata. US$ 330.000. Chalet en venta sobre importante esquina – Playa Grande Ubicado en una importante esquina del barrio Playa Grande, este",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "VENTA Chalet 5 ambientes | Alem & Gral Roca, Playa Grande"
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Playa Grande, Mar del Plata. US$ 330.000. Chalet en venta sobre importante esquina – Playa Grande Ubicado en una importante esquina del barrio Playa Grande, este"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 147 m²"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 194 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "1"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "5"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Leandro N. Alem 3200, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 330000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet en Playa Grande"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Playa Grande"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Saavedra 1400, Mar del Plata",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2F4b15730f-fab7-48bc-9f5e-8edbc8fd2730%2F1788187176445-i746lir8zy.jpg&w=1200&q=75",
+      "metros": 430,
+      "metrosTotales": 736,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 470000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/4b15730f-fab7-48bc-9f5e-8edbc8fd2730",
+      "fechaExtraccion": "2026-12-04T13:36:34.994Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "VENTA Chalet 5 ambientes con dependencia | Saavedra 1400, Los Troncos.",
+      "resumen": "Chalet en venta en Los Troncos, Mar del Plata. US$ 470.000. CHALET EN VENTA | LOS TRONCOS Importante chalet de cinco ambientes desarrollado en dos plantas, emplazado sobre un ampl",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "VENTA Chalet 5 ambientes con dependencia | Saavedra 1400, Los Troncos."
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Los Troncos, Mar del Plata. US$ 470.000. CHALET EN VENTA | LOS TRONCOS Importante chalet de cinco ambientes desarrollado en dos plantas, emplazado sobre un ampl"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 736 m²"
+        },
+        "areaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie cubierta + text",
+          "value": "Cubierta: 430 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "2"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "5"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Saavedra 1400, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 470000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet en Los Troncos"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Los Troncos"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Ucci Propiedades",
+      "direccion": "Carlos Pellegrini 3100, Mar del Plata",
+      "barrio": "Playa Grande",
+      "fotoPortada": "https://www.uccipropiedades.com/_next/image?url=https%3A%2F%2Fozkgdwemrszodajnqvcz.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproperty-images%2Fproperties%2Fb77f5676-158b-405b-a3b6-b004abfa2dbb%2F1793125700986-w90zdjxi0yq.jpg&w=1200&q=75",
+      "metros": 150,
+      "metrosTotales": 150,
+      "ambientes": 4,
+      "cochera": "Sí",
+      "superficieTipo": "",
+      "precio": 300000,
+      "moneda": "USD",
+      "link": "https://www.uccipropiedades.com/propiedades/b77f5676-158b-405b-a3b6-b004abfa2dbb",
+      "fechaExtraccion": "2026-12-04T13:36:39.008Z",
+      "operacion": "Venta",
+      "tipo": "Chalet",
+      "titulo": "Chalet 4 ambientes | De categoría en venta en el corazón de Playa Grande",
+      "resumen": "Chalet en venta en Mar del Plata. US$ 300.000. Chalet de categoría en venta en el corazón de Playa Grande Ubicado en una excelente esquina de Carlos Pellegrini y San",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": "h1",
+          "value": "Chalet 4 ambientes | De categoría en venta en el corazón de Playa Grande"
+        },
+        "summary": {
+          "selector": "meta[property='og:description']::attr(content)",
+          "value": "Chalet en venta en Mar del Plata. US$ 300.000. Chalet de categoría en venta en el corazón de Playa Grande Ubicado en una excelente esquina de Carlos Pellegrini y San"
+        },
+        "totalAreaRaw": {
+          "selector": "p.text-xs.text-gray-500: superficie total + text",
+          "value": "Total: 150 m²"
+        },
+        "parkingRaw": {
+          "selector": "p.text-xs.text-gray-500: cocheras + text",
+          "value": "2"
+        },
+        "roomsRaw": {
+          "selector": "p.text-xs.text-gray-500: ambientes + text",
+          "value": "4"
+        },
+        "address": {
+          "selector": "JSON-LD",
+          "value": "Carlos Pellegrini 3100, Mar del Plata"
+        },
+        "city": {
+          "selector": "JSON-LD",
+          "value": "Mar del Plata"
+        },
+        "areaRaw": {
+          "selector": "JSON-LD",
+          "value": "150 m2"
+        },
+        "priceRaw": {
+          "selector": "JSON-LD",
+          "value": "USD 300000"
+        },
+        "propertyType": {
+          "selector": "JSON-LD",
+          "value": "Chalet"
+        },
+        "operation": {
+          "selector": "JSON-LD",
+          "value": "Venta"
+        },
+        "neighborhood": {
+          "selector": "property URL/title/address",
+          "value": "Playa Grande"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Rodriguez Peña al 1100",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/12839305_56280146666111069943610514507129273018356244738783518384855101425605582654233_og.jpg",
+      "metros": 230,
+      "metrosTotales": 293,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 483000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/12839305-Casa-en-Venta-en-Los-Troncos-Rodriguez-Pe%C3%B1a--al-1100",
+      "fechaExtraccion": "2026-12-04T13:35:56.370Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Casa en Venta de 5 ambientes en Los Troncos",
+      "resumen": "Esta encantadora casa de estilo tradicional con detalles contemporáneos, ubicada en la prestigiosa zona de Los Troncos en Mar del Plata, ofrece un equilibrio perfecto entre estética moderna y calidez hogareña. Desarrollada en dos plantas, la propiedad recibe a sus visitantes con un amplio living comedor, destacado por un hogar revestido en piedra que aporta un toque acogedor. Desde este espacio, una puerta conduce a un pasillo que conecta dos dormitorios con placares y un baño completo, proporcionando comodidad y privacidad.La planta alta alberga dos dormitorios adicionales; uno orientado al frente y otro al contrafrente con acceso a una terraza privada. En esta planta se encuentra también un baño con antebaño. Además, una escalera interna conecta la planta alta con la amplia cocina, equipada con parrilla a gas y salida al patio, lo que otorga una doble circulaciónLa casa cuenta con un garaje con portón eléctrico, espacio de lavadero, trotadora, galería y guardilla, brindando funcionalidad y almacenamiento adicional. Apta para crédito, esta propiedad es ideal para quienes buscan establecerse en una ubicación privilegiada, disfrutando de una excelente calidad de vida.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Casa en Venta de 5 ambientes en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 483.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO12839305 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Esta encantadora casa de estilo tradicional con detalles contemporáneos, ubicada en la prestigiosa zona de Los Troncos en Mar del Plata, ofrece un equilibrio perfecto entre estética moderna y calidez hogareña. Desarrollada en dos plantas, la propiedad recibe a sus visitantes con un amplio living comedor, destacado por un hogar revestido en piedra que aporta un toque acogedor. Desde este espacio, una puerta conduce a un pasillo que conecta dos dormitorios con placares y un baño completo, proporcionando comodidad y privacidad.La planta alta alberga dos dormitorios adicionales; uno orientado al frente y otro al contrafrente con acceso a una terraza privada. En esta planta se encuentra también un baño con antebaño. Además, una escalera interna conecta la planta alta con la amplia cocina, equipada con parrilla a gas y salida al patio, lo que otorga una doble circulaciónLa casa cuenta con un garaje con portón eléctrico, espacio de lavadero, trotadora, galería y guardilla, brindando funcionalidad y almacenamiento adicional. Apta para crédito, esta propiedad es ideal para quienes buscan establecerse en una ubicación privilegiada, disfrutando de una excelente calidad de vida."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "2"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Rodriguez Peña al 1100"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "5"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "230 m²"
+        },
+        "totalAreaRaw": {
+          "selector": "Total: + value",
+          "value": "Total: 293 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Alvear al 3600",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/117886211_og.jpg",
+      "metros": 295,
+      "metrosTotales": null,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 430000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/4233676-Casa-en-Venta-en-Los-Troncos-Alvear-al-3600",
+      "fechaExtraccion": "2026-12-04T13:36:15.980Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Chalet en Venta de 5 ambientes en Los Troncos",
+      "resumen": "Propiedad sobre dos lotes con amplios espacios y doble quincho – Ideal para disfrutarEsta vivienda, emplazada sobre dos lotes, ofrece un amplio living comedor y cocina comedor, tres dormitorios y un moderno escritorio para múltiples usos.Cuenta con baño completo y toilette, lavadero, y dos quinchos con parrilla y toilette, perfectos para reuniones y momentos al aire libre. Además, incluye un jardín de invierno que aporta luz y calidez durante todo el año.El garage tiene espacio para dos autos, sumado a una trotadora para dos vehículos más.La propiedad se encuentra en gran estado de mantenimiento y acepta propuestas, incluyendo propiedad de menor valor en parte de pago, facilitando la operación.Una excelente opción para quienes buscan confort, espacio y flexibilidad en la compra.Escucha propuestas",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Chalet en Venta de 5 ambientes en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 430.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "968955 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Propiedad sobre dos lotes con amplios espacios y doble quincho – Ideal para disfrutarEsta vivienda, emplazada sobre dos lotes, ofrece un amplio living comedor y cocina comedor, tres dormitorios y un moderno escritorio para múltiples usos.Cuenta con baño completo y toilette, lavadero, y dos quinchos con parrilla y toilette, perfectos para reuniones y momentos al aire libre. Además, incluye un jardín de invierno que aporta luz y calidez durante todo el año.El garage tiene espacio para dos autos, sumado a una trotadora para dos vehículos más.La propiedad se encuentra en gran estado de mantenimiento y acepta propuestas, incluyendo propiedad de menor valor en parte de pago, facilitando la operación.Una excelente opción para quienes buscan confort, espacio y flexibilidad en la compra.Escucha propuestas"
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "2"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Alvear al 3600"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "5"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "295 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Rodriguez Peña al 1300",
+      "barrio": "Güemes",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/13727729_101606792149192207038724420631685418942915752804630830082605032331500287151443_og.jpg",
+      "metros": 209,
+      "metrosTotales": null,
+      "ambientes": 4,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 350000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/13727729-Casa-en-Venta-en-Guemes-Rodriguez-Pe%C3%B1a-al-1300",
+      "fechaExtraccion": "2026-12-04T13:36:17.615Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Chalet en Venta 4 ambientes Apto profesional en Zona Guemes",
+      "resumen": "Importante chalet tradicional en venta en Guemes, Mar del Plata, ubicada en Rodriguez Peña 1300. Esta propiedad de dos plantas ofrece un diseño funcional y amplios espacios, ideal para una familia que busca comodidad y estilo.Planta baja:- Hall de distribución que da acceso a los diferentes ambientes.- Living comedor amplio, perfecto para reuniones familiares.- Cocina comedor separada, que ofrece un espacio ideal para compartir en familia.- Dos dormitorios, uno de ellos en suite, ambos con acceso al jardín, proporcionando un ambiente lleno de luz natural.- Dos baños completos, brindando comodidad y privacidad.- Lavadero conectado al patio interno, facilitando las tareas del hogar.- Jardín lateral con conexión directa a la calle y al dormitorio, un espacio perfecto para disfrutar del aire libre.- Garaje cubierto para un auto y espacio adicional en trotadora.Planta alta:- Espacio común, ideal para un pequeño escritorio o zona de estudio.- Un dormitorio adicional, perfecto para huéspedes o como oficina.- Una habitación extra que puede transformarse en un dormitorio adicional, oficina o espacio de guardado.- Baño completo, añadiendo practicidad a la planta superior.La propiedad cuenta con calefacción por radiadores, asegurando una temperatura agradable durante todo el año. Apta crédito y apta profesional, esta casa luminosa es una oportunidad única en una ubicación privilegiada. Escritura inmediata disponible.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Chalet en Venta 4 ambientes Apto profesional en Zona Guemes"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 350.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO13727729 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Importante chalet tradicional en venta en Guemes, Mar del Plata, ubicada en Rodriguez Peña 1300. Esta propiedad de dos plantas ofrece un diseño funcional y amplios espacios, ideal para una familia que busca comodidad y estilo.Planta baja:- Hall de distribución que da acceso a los diferentes ambientes.- Living comedor amplio, perfecto para reuniones familiares.- Cocina comedor separada, que ofrece un espacio ideal para compartir en familia.- Dos dormitorios, uno de ellos en suite, ambos con acceso al jardín, proporcionando un ambiente lleno de luz natural.- Dos baños completos, brindando comodidad y privacidad.- Lavadero conectado al patio interno, facilitando las tareas del hogar.- Jardín lateral con conexión directa a la calle y al dormitorio, un espacio perfecto para disfrutar del aire libre.- Garaje cubierto para un auto y espacio adicional en trotadora.Planta alta:- Espacio común, ideal para un pequeño escritorio o zona de estudio.- Un dormitorio adicional, perfecto para huéspedes o como oficina.- Una habitación extra que puede transformarse en un dormitorio adicional, oficina o espacio de guardado.- Baño completo, añadiendo practicidad a la planta superior.La propiedad cuenta con calefacción por radiadores, asegurando una temperatura agradable durante todo el año. Apta crédito y apta profesional, esta casa luminosa es una oportunidad única en una ubicación privilegiada. Escritura inmediata disponible."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "1"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Guemes"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Rodriguez Peña al 1300"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "4"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "209 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Primera Junta al 2000",
+      "barrio": "Divino Rostro",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/106326102_og.jpg",
+      "metros": 150,
+      "metrosTotales": 171.65,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 250000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/6073335-Casa-en-Venta-en-Divino-Rostro-Primera-Junta-al-2000",
+      "fechaExtraccion": "2026-12-04T13:36:19.441Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Casa en Venta de 5 ambientes en Divino Rostro",
+      "resumen": "Chalet 5 ambientes en barrio Divino Rostro – Espacios bien distribuidos y confort para toda la familiaEste chalet desarrollado en dos plantas combina comodidad y funcionalidad en un entorno residencial tranquilo.En planta baja ofrece un living comedor con hogar, cocina comedor semi integrada con barra y salida al patio, toilette de recepción, un patio con parrilla y garage para dos autos con reja y portón automatizadosEn planta alta se encuentran tres dormitorios con placares, incluyendo el principal con balcón al frente, un baño completo, toilette adicional y un espacio flexible que puede usarse como escritorio o cuarto dormitorio.La calefacción es por radiadores, las aberturas son de doble vidriado hermético (DVH) y los pisos combinan parquet, flotante y cerámico. El techo es de tejas, aportando un estilo clásico y duradero.Una propiedad ideal para quienes buscan calidad, amplitud y detalles pensados para el confort diario.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Casa en Venta de 5 ambientes en Divino Rostro"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 250.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO6073335 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Chalet 5 ambientes en barrio Divino Rostro – Espacios bien distribuidos y confort para toda la familiaEste chalet desarrollado en dos plantas combina comodidad y funcionalidad en un entorno residencial tranquilo.En planta baja ofrece un living comedor con hogar, cocina comedor semi integrada con barra y salida al patio, toilette de recepción, un patio con parrilla y garage para dos autos con reja y portón automatizadosEn planta alta se encuentran tres dormitorios con placares, incluyendo el principal con balcón al frente, un baño completo, toilette adicional y un espacio flexible que puede usarse como escritorio o cuarto dormitorio.La calefacción es por radiadores, las aberturas son de doble vidriado hermético (DVH) y los pisos combinan parquet, flotante y cerámico. El techo es de tejas, aportando un estilo clásico y duradero.Una propiedad ideal para quienes buscan calidad, amplitud y detalles pensados para el confort diario."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "2"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Divino Rostro"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Primera Junta al 2000"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "5"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "150 m²"
+        },
+        "totalAreaRaw": {
+          "selector": "Total: + value",
+          "value": "Total: 171.65 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Mendoza al 4100",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/9860972_7981934609645987173207332935268541601599327206736354331714985973139009725721_og.jpg",
+      "metros": 150,
+      "metrosTotales": null,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 460000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/9860972-Casa-en-Venta-en-Los-Troncos-Mendoza--al-4100",
+      "fechaExtraccion": "2026-12-04T13:36:21.196Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Venta Chalet 5 ambientes en Los Troncos",
+      "resumen": "Chalet desarrollado en dos plantas cuenta con:En la planta baja, encontrará un amplio living comedor con hogar, ideal para reuniones familiares. La cocina esta separada, perfectamente equipada, ademas de un lavadero con toilette añade funcionalidad, mientras que el quincho con ventanales y salida al jardín proporciona un espacio versátil para el ocio y la relajación. Completa esta planta un dormitorio amplio y un baño completo. El jardín, con pileta, invita a disfrutar de momentos al aire libre, complementado por un patio o galería. El garaje semicubierto tiene capacidad para dos autos, asegurando comodidad y protección.En la planta alta, se encuentran tres dormitorios adicionales, incluyendo una suite principal con vestidor y otro baño completo.La calefacción por radiadores garantiza un ambiente cálidoNo pierda la oportunidad de adquirir esta maravillosa propiedad en una ubicación estratégica de Mar del Plata. Ideal para familias que buscan tranquilidad y confort.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Chalet 5 ambientes en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 460.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO9860972 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Chalet desarrollado en dos plantas cuenta con:En la planta baja, encontrará un amplio living comedor con hogar, ideal para reuniones familiares. La cocina esta separada, perfectamente equipada, ademas de un lavadero con toilette añade funcionalidad, mientras que el quincho con ventanales y salida al jardín proporciona un espacio versátil para el ocio y la relajación. Completa esta planta un dormitorio amplio y un baño completo. El jardín, con pileta, invita a disfrutar de momentos al aire libre, complementado por un patio o galería. El garaje semicubierto tiene capacidad para dos autos, asegurando comodidad y protección.En la planta alta, se encuentran tres dormitorios adicionales, incluyendo una suite principal con vestidor y otro baño completo.La calefacción por radiadores garantiza un ambiente cálidoNo pierda la oportunidad de adquirir esta maravillosa propiedad en una ubicación estratégica de Mar del Plata. Ideal para familias que buscan tranquilidad y confort."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "2"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Mendoza al 4100"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "5"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "150 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Sarmiento 3600",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/113201654_og.jpg",
+      "metros": 360,
+      "metrosTotales": null,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 590000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/4189803-Casa-en-Venta-en-Los-Troncos-Sarmiento--3600",
+      "fechaExtraccion": "2026-12-04T13:36:24.685Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Venta importante chalet en Los Troncos",
+      "resumen": "Residencia con gran jardín y doble circulación – Espacios amplios y múltiples opciones en zona residencial Esta propiedad, desarrollada sobre 750 m² de lote y con 360 m² cubiertos, ofrece una distribución funcional y ambientes generosos, ideales para la vida familiar o proyectos de mayor escala.En planta baja cuenta con hall de recepción, un amplio living comedor, toilette de recepción, cocina comedor independiente, quincho, garage, lavadero y un amplio jardín para disfrutar al aire libre.En planta alta se ubican cuatro dormitorios, siendo el principal en suite con balcón saliente, más dos dependencias de servicio (ideal también como dormitorios adicionales u oficinas) y un segundo lavadero.Posee calefacción por radiadores, doble circulación y estructura sólida con múltiples posibilidades de uso o actualización.Acepta valores, permuta y se evalúa posibilidad de financiación.Una casa amplia y versátil, en un entorno tranquilo y residencial, lista para adaptarse a tus necesidades.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta importante chalet en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 590.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "180503 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Residencia con gran jardín y doble circulación – Espacios amplios y múltiples opciones en zona residencial Esta propiedad, desarrollada sobre 750 m² de lote y con 360 m² cubiertos, ofrece una distribución funcional y ambientes generosos, ideales para la vida familiar o proyectos de mayor escala.En planta baja cuenta con hall de recepción, un amplio living comedor, toilette de recepción, cocina comedor independiente, quincho, garage, lavadero y un amplio jardín para disfrutar al aire libre.En planta alta se ubican cuatro dormitorios, siendo el principal en suite con balcón saliente, más dos dependencias de servicio (ideal también como dormitorios adicionales u oficinas) y un segundo lavadero.Posee calefacción por radiadores, doble circulación y estructura sólida con múltiples posibilidades de uso o actualización.Acepta valores, permuta y se evalúa posibilidad de financiación.Una casa amplia y versátil, en un entorno tranquilo y residencial, lista para adaptarse a tus necesidades."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "2"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Sarmiento 3600"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "5"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "360 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Pellegrini al 2700",
+      "barrio": "Stella Maris",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/113761131_og.jpg",
+      "metros": 220,
+      "metrosTotales": 220,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 380000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/7247204-Casa-en-Venta-en-Stella-Maris-Pellegrini--al-2700",
+      "fechaExtraccion": "2026-12-04T13:36:26.453Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Venta Chalet 6 ambientes con jardín en Stella Maris",
+      "resumen": "En el prestigioso barrio de Stella Maris, Mar del Plata, se encuentra esta imponente propiedad en ph, ideal tanto para vivienda como para uso profesional, como estudio de abogados o geriátrico. Esta propiedad combina amplitud, calidez y funcionalidad.En la planta baja, el chalet ofrece un luminoso living comedor equipado con un acogedor hogar a leña, un toilette de recepción y una cocina comedor con acceso directo al patio. Además, cuenta con un garaje cubierto para un auto y un extenso jardín, perfecto para disfrutar del aire libre.En la planta alta, encontrará 3 dormitorios, destacándose el principal en suite, acompañados de un baño completo. Ademas de contar con un escritorio o dependencia. La calefacción es mediante radiadores, asegurando el confort en todos los ambientes.La propiedad, apta crédito, se encuentra sobre un lote de 234 m² y dispone de 220 m² cubiertos, distribuidos en dos plantas. Entre los servicios esenciales que ofrece, se incluyen agua corriente, cloaca, gas natural, electricidad, internet y más.Esta es una excelente oportunidad para quienes buscan un hogar en una ubicación privilegiada, con la versatilidad de ser utilizado también para fines profesionales. No pierda la oportunidad de invertir en esta destacada propiedad en uno de los barrios más buscados de la ciudad. >> Se alquila sin muebles",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Chalet 6 ambientes con jardín en Stella Maris"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 380.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO7247204 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "En el prestigioso barrio de Stella Maris, Mar del Plata, se encuentra esta imponente propiedad en ph, ideal tanto para vivienda como para uso profesional, como estudio de abogados o geriátrico. Esta propiedad combina amplitud, calidez y funcionalidad.En la planta baja, el chalet ofrece un luminoso living comedor equipado con un acogedor hogar a leña, un toilette de recepción y una cocina comedor con acceso directo al patio. Además, cuenta con un garaje cubierto para un auto y un extenso jardín, perfecto para disfrutar del aire libre.En la planta alta, encontrará 3 dormitorios, destacándose el principal en suite, acompañados de un baño completo. Ademas de contar con un escritorio o dependencia. La calefacción es mediante radiadores, asegurando el confort en todos los ambientes.La propiedad, apta crédito, se encuentra sobre un lote de 234 m² y dispone de 220 m² cubiertos, distribuidos en dos plantas. Entre los servicios esenciales que ofrece, se incluyen agua corriente, cloaca, gas natural, electricidad, internet y más.Esta es una excelente oportunidad para quienes buscan un hogar en una ubicación privilegiada, con la versatilidad de ser utilizado también para fines profesionales. No pierda la oportunidad de invertir en esta destacada propiedad en uno de los barrios más buscados de la ciudad. >> Se alquila sin muebles"
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "1"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Stella Maris"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Pellegrini al 2700"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "5"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "220 m²"
+        },
+        "totalAreaRaw": {
+          "selector": "Total: + value",
+          "value": "Total: 220 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Saavedra al 1700",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/105022886_og.jpg",
+      "metros": 178.79,
+      "metrosTotales": 513,
+      "ambientes": 4,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 360000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/7206580-Casa-en-Venta-en-Los-Troncos-Saavedra--al-1700",
+      "fechaExtraccion": "2026-12-04T13:36:29.838Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Exclusivo Chalet en Los Troncos",
+      "resumen": "Arquitectura con alma en Saavedra 1769, Mar del PlataHay casas que cuentan historias, y esta es una de ellas. En pleno corazón del Barrio Los Troncos, esta vivienda se alza como un verdadero testimonio de la arquitectura modernista marplatense, diseñada en 1971 por sus propios dueños e inspirada en el legado de Richard Neutra.Con un terreno de 513 m² y un estilo que dialoga con el entorno natural, la propiedad fue pensada desde el biorealismo: una forma de habitar que privilegia la conexión con el paisaje, la luz y los espacios abiertos. Años después, entre 2007 y 2012, sumó influencias de la arquitectura japonesa, integrando aún más la serenidad y el diseño funcional.¿Qué vas a encontrar?Un amplio living-comedor con ventanales de piso a techo que invitan al verde del jardín.Cocina funcional y toilette de recepción.Tres dormitorios, incluyendo una suite principal con hogar a leña.Garage para un auto.Un jardín frondoso y privado, para vivir la calma todos los días.Calefaccion por radiadoresCada rincón de esta casa fue pensado para convivir con la naturaleza sin resignar comodidad ni estilo. Es una propuesta única: no solo por su diseño y su historia, sino también por su ubicación privilegiada, en uno de los barrios más emblemáticos de Mar del Plata.Una casa para quienes valoran la arquitectura con identidad y alma.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Exclusivo Chalet en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 360.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO7206580 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Arquitectura con alma en Saavedra 1769, Mar del PlataHay casas que cuentan historias, y esta es una de ellas. En pleno corazón del Barrio Los Troncos, esta vivienda se alza como un verdadero testimonio de la arquitectura modernista marplatense, diseñada en 1971 por sus propios dueños e inspirada en el legado de Richard Neutra.Con un terreno de 513 m² y un estilo que dialoga con el entorno natural, la propiedad fue pensada desde el biorealismo: una forma de habitar que privilegia la conexión con el paisaje, la luz y los espacios abiertos. Años después, entre 2007 y 2012, sumó influencias de la arquitectura japonesa, integrando aún más la serenidad y el diseño funcional.¿Qué vas a encontrar?Un amplio living-comedor con ventanales de piso a techo que invitan al verde del jardín.Cocina funcional y toilette de recepción.Tres dormitorios, incluyendo una suite principal con hogar a leña.Garage para un auto.Un jardín frondoso y privado, para vivir la calma todos los días.Calefaccion por radiadoresCada rincón de esta casa fue pensado para convivir con la naturaleza sin resignar comodidad ni estilo. Es una propuesta única: no solo por su diseño y su historia, sino también por su ubicación privilegiada, en uno de los barrios más emblemáticos de Mar del Plata.Una casa para quienes valoran la arquitectura con identidad y alma."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "1"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Saavedra al 1700"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "4"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "178.79 m²"
+        },
+        "totalAreaRaw": {
+          "selector": "Total: + value",
+          "value": "Total: 513 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "General Rivas al 3100",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/8652869_103361219763112668969036844346200100062214895324986732461213942812392192438595_og.jpg",
+      "metros": 142,
+      "metrosTotales": null,
+      "ambientes": 3,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 298000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/8652869-Casa-en-Venta-en-Los-Troncos-General-Rivas-al-3100",
+      "fechaExtraccion": "2026-12-04T13:36:35.105Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Venta Casa reciclada a nueva con quincho con parrilla en Los Troncos",
+      "resumen": "Ubicada en el prestigioso barrio de Stella Maris, en Mar del Plata, se encuentra esta excepcional casa desarrollada en una planta y reciclada a nuevo. Con un diseño moderno y funcional, esta propiedad ofrece un amplio living comedor ideal para reuniones familiares, un toilette de recepción para mayor comodidad, y una cocina equipada con barra que se integra a un sector de lavadero.La casa dispone de dos dormitorios en suite, garantizando privacidad y confort. Uno de los baños destaca por contar con hidromasaje, proporcionando un espacio de relajación personal. El área de quincho con parrilla es perfecta para disfrutar de asados con amigos y familia. El exterior de la propiedad cuenta con un jardín delantero que recibe abundante sol por la tarde, así como un amplio patio trasero. Además, ofrece una entrada para dos vehículos con portón automatizado.Equipada con calefacción central por radiadores y aire acondicionado en el living comedor y dormitorio principal, la casa asegura un ambiente confortable durante todo el año. La seguridad está reforzada con cámaras y un sistema de alarma. Apta para crédito, representa una inversión ideal para quienes buscan calidad de vida en una ubicación privilegiada.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Casa reciclada a nueva con quincho con parrilla en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 298.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO8652869 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Ubicada en el prestigioso barrio de Stella Maris, en Mar del Plata, se encuentra esta excepcional casa desarrollada en una planta y reciclada a nuevo. Con un diseño moderno y funcional, esta propiedad ofrece un amplio living comedor ideal para reuniones familiares, un toilette de recepción para mayor comodidad, y una cocina equipada con barra que se integra a un sector de lavadero.La casa dispone de dos dormitorios en suite, garantizando privacidad y confort. Uno de los baños destaca por contar con hidromasaje, proporcionando un espacio de relajación personal. El área de quincho con parrilla es perfecta para disfrutar de asados con amigos y familia. El exterior de la propiedad cuenta con un jardín delantero que recibe abundante sol por la tarde, así como un amplio patio trasero. Además, ofrece una entrada para dos vehículos con portón automatizado.Equipada con calefacción central por radiadores y aire acondicionado en el living comedor y dormitorio principal, la casa asegura un ambiente confortable durante todo el año. La seguridad está reforzada con cámaras y un sistema de alarma. Apta para crédito, representa una inversión ideal para quienes buscan calidad de vida en una ubicación privilegiada."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "2"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "General Rivas al 3100"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "3"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "142 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Laprida al 1800",
+      "barrio": "Divino Rostro",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/105876001_og.jpg",
+      "metros": 286,
+      "metrosTotales": 464,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 490000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/7250454-Casa-en-Venta-en-Divino-Rostro-Laprida-al-1800",
+      "fechaExtraccion": "2026-12-04T13:36:43.873Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Venta Casa de 5 ambientes con jardín y piscina en Divino Rostro",
+      "resumen": "Chalet de categoría de 5 ambientes en Barrio Divino Rostro, en uno de los barrios residenciales más buscados de la ciudad, este chalet combina confort, amplitud y un estado de conservación impecable. En cuanto a planta baja el corazón de la casa es su gran living comedor, con sector de estar con hogar a leña y ventanales que inundan de luz cada rincón, generando un ambiente cálido y acogedor. La cocina se integra de forma funcional a los espacios, acompañada por detalles de calidad y excelente circulación.El sector privado en planta alta ofrece un dormitorio principal en suite con vestidor, más tres dormitorios adicionales y otro baño completo.En el exterior, un amplio jardín con patio y piscina invita a disfrutar de momentos al aire libre, mientras que el garage doble —que también puede funcionar como quincho— cuenta con parrilla, ideal para reuniones con familia y amigos. La calefacción por radiadores garantiza confort en toda la propiedad.Una propuesta única para quienes buscan vivir en una zona residencial de excelencia, con espacios amplios y listos para disfrutar.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Casa de 5 ambientes con jardín y piscina en Divino Rostro"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 490.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO7250454 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Chalet de categoría de 5 ambientes en Barrio Divino Rostro, en uno de los barrios residenciales más buscados de la ciudad, este chalet combina confort, amplitud y un estado de conservación impecable. En cuanto a planta baja el corazón de la casa es su gran living comedor, con sector de estar con hogar a leña y ventanales que inundan de luz cada rincón, generando un ambiente cálido y acogedor. La cocina se integra de forma funcional a los espacios, acompañada por detalles de calidad y excelente circulación.El sector privado en planta alta ofrece un dormitorio principal en suite con vestidor, más tres dormitorios adicionales y otro baño completo.En el exterior, un amplio jardín con patio y piscina invita a disfrutar de momentos al aire libre, mientras que el garage doble —que también puede funcionar como quincho— cuenta con parrilla, ideal para reuniones con familia y amigos. La calefacción por radiadores garantiza confort en toda la propiedad.Una propuesta única para quienes buscan vivir en una zona residencial de excelencia, con espacios amplios y listos para disfrutar."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "2"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Divino Rostro"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Laprida al 1800"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "5"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "286 m²"
+        },
+        "totalAreaRaw": {
+          "selector": "Total: + value",
+          "value": "Total: 464 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Saavedra al 1700",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/121556975_og.jpg",
+      "metros": 114,
+      "metrosTotales": 121,
+      "ambientes": 5,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 190000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/7960746-Casa-en-Venta-en-Los-Troncos-Saavedra--al-1700",
+      "fechaExtraccion": "2026-12-04T13:36:51.116Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Venta Casa 2 plantas en Los Troncos",
+      "resumen": "Descubra esta encantadora casa de dos plantas ubicada en el prestigioso barrio de Los Troncos, Mar del Plata, en la Costa Atlántica. Esta propiedad ofrece un ambiente acogedor y funcional, ideal para familias o aquellos que buscan un espacio cómodo con todas las comodidades.En la planta baja, encontrará un amplio living comedor, perfecto para recibir invitados o disfrutar de momentos en familia. La cocina está diseñada para facilitar la preparación de comidas, y cuenta con un toilette de recepción para mayor comodidad. Dos dormitorios bien distribuidos y un baño completo garantizan privacidad y confort. Además, un patio ofrece un espacio al aire libre para relajarse, mientras que la cochera cubierta proporciona seguridad para su vehículo.La planta alta alberga un dormitorio adicional con un amplio vestidor, junto con un toilette, brindando un espacio privado y sofisticado.Esta casa, con 120 m2 de superficie total, es una oportunidad única en uno de los barrios más solicitados de Mar del Plata. No pierda la oportunidad de hacerla suya y disfrutar de un estilo de vida inigualable en Los Troncos.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Casa 2 plantas en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 190.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO7960746 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Descubra esta encantadora casa de dos plantas ubicada en el prestigioso barrio de Los Troncos, Mar del Plata, en la Costa Atlántica. Esta propiedad ofrece un ambiente acogedor y funcional, ideal para familias o aquellos que buscan un espacio cómodo con todas las comodidades.En la planta baja, encontrará un amplio living comedor, perfecto para recibir invitados o disfrutar de momentos en familia. La cocina está diseñada para facilitar la preparación de comidas, y cuenta con un toilette de recepción para mayor comodidad. Dos dormitorios bien distribuidos y un baño completo garantizan privacidad y confort. Además, un patio ofrece un espacio al aire libre para relajarse, mientras que la cochera cubierta proporciona seguridad para su vehículo.La planta alta alberga un dormitorio adicional con un amplio vestidor, junto con un toilette, brindando un espacio privado y sofisticado.Esta casa, con 120 m2 de superficie total, es una oportunidad única en uno de los barrios más solicitados de Mar del Plata. No pierda la oportunidad de hacerla suya y disfrutar de un estilo de vida inigualable en Los Troncos."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "1"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Saavedra al 1700"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "5"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "114 m²"
+        },
+        "totalAreaRaw": {
+          "selector": "Total: + value",
+          "value": "Total: 121 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Olavarria al 2200",
+      "barrio": "Stella Maris",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/114486497_og.jpg",
+      "metros": 194,
+      "metrosTotales": null,
+      "ambientes": 4,
+      "cochera": "No informado",
+      "superficieTipo": "cubierta",
+      "precio": 111111,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/4854850-Casa-en-Venta-en-Stella-Maris-Olavarria-al-2200",
+      "fechaExtraccion": "2026-12-04T13:37:03.370Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Oficina - Stella Maris",
+      "resumen": "Ubicado en el tradicional y exclusivo barrio Stella Maris, a pocos metros del mar y a tan solo una cuadra de la reconocida calle comercial Güemes, este chalet declarado Patrimonio Cultural combina el encanto arquitectónico clásico con la funcionalidad necesaria para uso profesional.Su estilo marplatense, con detalles originales preservados, le otorga una identidad única, ideal para estudios jurídicos, escribanías, consultorios, oficinas corporativas o instituciones que valoren la presencia y el carácter en su espacio de trabajo.La propiedad se distribuye en: despachos privados, luminosos y bien definidos, que permiten una organización eficiente del trabajo; sala de reuniones, cómoda y representativa, perfecta para recibir clientes o realizar encuentros profesionales; cocina independiente, funcional para el uso diario del equipo de trabajo; baños completos, adaptados a la dinámica profesional; patio interno, que aporta luz natural y ventilación, generando un entorno agradable y equilibrado. Cuenta además con calefacción por radiadores, garantizando confort durante todo el año.Una oportunidad única de instalar su actividad en un inmueble con historia, presencia y una ubicación estratégica en uno de los sectores más valorados de la ciudad.Consulte valor.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Oficina - Stella Maris"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 111.111"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "POF4854850 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Ubicado en el tradicional y exclusivo barrio Stella Maris, a pocos metros del mar y a tan solo una cuadra de la reconocida calle comercial Güemes, este chalet declarado Patrimonio Cultural combina el encanto arquitectónico clásico con la funcionalidad necesaria para uso profesional.Su estilo marplatense, con detalles originales preservados, le otorga una identidad única, ideal para estudios jurídicos, escribanías, consultorios, oficinas corporativas o instituciones que valoren la presencia y el carácter en su espacio de trabajo.La propiedad se distribuye en: despachos privados, luminosos y bien definidos, que permiten una organización eficiente del trabajo; sala de reuniones, cómoda y representativa, perfecta para recibir clientes o realizar encuentros profesionales; cocina independiente, funcional para el uso diario del equipo de trabajo; baños completos, adaptados a la dinámica profesional; patio interno, que aporta luz natural y ventilación, generando un entorno agradable y equilibrado. Cuenta además con calefacción por radiadores, garantizando confort durante todo el año.Una oportunidad única de instalar su actividad en un inmueble con historia, presencia y una ubicación estratégica en uno de los sectores más valorados de la ciudad.Consulte valor."
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Stella Maris"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Olavarria al 2200"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "4"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "194 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Rodriguez Peña al 1300",
+      "barrio": "Los Troncos",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/98179232_og.jpg",
+      "metros": 140,
+      "metrosTotales": 140,
+      "ambientes": 4,
+      "cochera": "No informado",
+      "superficieTipo": "cubierta",
+      "precio": 278000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/6914366-Casa-en-Venta-en-Los-Troncos-Rodriguez-Pe%C3%B1a--al-1300",
+      "fechaExtraccion": "2026-12-04T13:37:13.922Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Venta Chalet 4 ambientes en Los Troncos",
+      "resumen": "RETASADAAntes USD 320.000AHORA USD 278.000Chalet 4 ambientes en Los Troncos – Apto desarrolloEste chalet ofrece un living luminoso, comedor diario y cocina comedor integrados, creando ambientes cálidos y funcionales.Cuenta con tres dormitorios y dos baños completos que garantizan comodidad para toda la familia, además de un escritorio ideal para home office o estudio.El garage y el patio completan la propiedad, brindando espacios útiles y de disfrute.La propiedad es apta para desarrollo, ideal para quienes buscan invertir o proyectar a futuro en una zona privilegiada.Una oportunidad para vivir con confort y aprovechar el potencial del barrio Los Troncos.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Chalet 4 ambientes en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 278.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO6914366 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "RETASADAAntes USD 320.000AHORA USD 278.000Chalet 4 ambientes en Los Troncos – Apto desarrolloEste chalet ofrece un living luminoso, comedor diario y cocina comedor integrados, creando ambientes cálidos y funcionales.Cuenta con tres dormitorios y dos baños completos que garantizan comodidad para toda la familia, además de un escritorio ideal para home office o estudio.El garage y el patio completan la propiedad, brindando espacios útiles y de disfrute.La propiedad es apta para desarrollo, ideal para quienes buscan invertir o proyectar a futuro en una zona privilegiada.Una oportunidad para vivir con confort y aprovechar el potencial del barrio Los Troncos."
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Los Troncos"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Rodriguez Peña al 1300"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "4"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "140 m²"
+        },
+        "totalAreaRaw": {
+          "selector": "Total: + value",
+          "value": "Total: 140 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Garay al 600",
+      "barrio": "Stella Maris",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/8112367_77229495548323704023444225263346374246840633775599689466729264374994988340441_og.jpg",
+      "metros": 360,
+      "metrosTotales": 483,
+      "ambientes": 8,
+      "cochera": "Sí",
+      "superficieTipo": "cubierta",
+      "precio": 670000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/8112367-Casa-en-Venta-en-Stella-Maris-Garay-al-600",
+      "fechaExtraccion": "2026-12-04T13:37:42.905Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Venta Casa 8 ambientes con pileta, quincho y parrilla en Stella Maris",
+      "resumen": "Ubicada en el prestigioso barrio Stella Maris de Mar del Plata, esta espectacular casa ofrece un espacio amplio y cómodo para toda la familia. Con un total de 483 m2 de superficie, de los cuales 360 m2 son cubiertos, esta propiedad está diseñada para satisfacer las necesidades más exigentes.La planta baja cuenta con un garaje cubierto para un auto, un acogedor quincho con parrilla y baño ideal para reuniones y un lavadero funcional. El amplio living comedor y el comedor adicional proporcionan espacios ideales para el entretenimiento y la vida diaria. Además, cuenta con una sala de estar acogedora, un escritorio perfecto para trabajar desde casa y una cocina bien equipada. En la planta alta, encontrará cinco dormitorios en suite, cada uno equipado con amplios placares, garantizando privacidad y comodidad para todos los integrantes del hogar.El exterior de la propiedad no se queda atrás, ofreciendo un patio con una piscina perfecta para disfrutar los días soleados. Un depósito con tres termotanques asegura un suministro constante de agua caliente. La casa ha sido parcialmente reciclada, incorporando calefacción por placas eléctricas para un ambiente cálido y confortable.Además, la propiedad es apta crédito, brindando opciones de financiamiento accesibles. No pierda la oportunidad de vivir en esta residencia luminosa y bien ubicada en una de las zonas más deseadas de la Costa Atlántica.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta Casa 8 ambientes con pileta, quincho y parrilla en Stella Maris"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 670.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "PHO8112367 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Ubicada en el prestigioso barrio Stella Maris de Mar del Plata, esta espectacular casa ofrece un espacio amplio y cómodo para toda la familia. Con un total de 483 m2 de superficie, de los cuales 360 m2 son cubiertos, esta propiedad está diseñada para satisfacer las necesidades más exigentes.La planta baja cuenta con un garaje cubierto para un auto, un acogedor quincho con parrilla y baño ideal para reuniones y un lavadero funcional. El amplio living comedor y el comedor adicional proporcionan espacios ideales para el entretenimiento y la vida diaria. Además, cuenta con una sala de estar acogedora, un escritorio perfecto para trabajar desde casa y una cocina bien equipada. En la planta alta, encontrará cinco dormitorios en suite, cada uno equipado con amplios placares, garantizando privacidad y comodidad para todos los integrantes del hogar.El exterior de la propiedad no se queda atrás, ofreciendo un patio con una piscina perfecta para disfrutar los días soleados. Un depósito con tres termotanques asegura un suministro constante de agua caliente. La casa ha sido parcialmente reciclada, incorporando calefacción por placas eléctricas para un ambiente cálido y confortable.Además, la propiedad es apta crédito, brindando opciones de financiamiento accesibles. No pierda la oportunidad de vivir en esta residencia luminosa y bien ubicada en una de las zonas más deseadas de la Costa Atlántica."
+        },
+        "parkingRaw": {
+          "selector": "parking label + value",
+          "value": "1"
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Stella Maris"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Garay al 600"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "8"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "360 m²"
+        },
+        "totalAreaRaw": {
+          "selector": "Total: + value",
+          "value": "Total: 483 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Pernice Propiedades",
+      "direccion": "Quintana 700",
+      "barrio": "Playa Grande",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/110158057_og.jpg",
+      "metros": 205,
+      "metrosTotales": 684,
+      "ambientes": 6,
+      "cochera": "No informado",
+      "superficieTipo": "cubierta",
+      "precio": 500000,
+      "moneda": "USD",
+      "link": "https://www.pernicepropiedades.com/p/4189596-Casa-en-Venta-en-Playa-Grande-Quintana-700",
+      "fechaExtraccion": "2026-12-04T13:37:46.329Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Venta importante chalet en Los Troncos",
+      "resumen": "Chalet en Playa Grande con gran parque y excelente distribuciónUbicado en el exclusivo barrio Playa Grande, este chalet ofrece comodidad, funcionalidad y muy buen entorno.En planta baja cuenta con living con ventanal al parque, estar-comedor, cocina, baño completo, lavadero, habitación de servicio y un escritorio o dormitorio adicional. Además, dos dormitorios, uno de ellos en suite.En planta alta se encuentran dos dormitorios más y un baño compartimentado.La propiedad dispone de parque, calefacción por radiadores, ventanas con postigones y rejas con portón eléctrico.Una muy buena opción para quienes buscan espacio y calidad de construcción en una de las mejores zonas de la ciudad.",
+      "revision": [],
+      "evidencia": {
+        "title": {
+          "selector": ".single_property_title h2",
+          "value": "Venta importante chalet en Los Troncos"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD 500.000"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".prop-ref-code",
+          "value": "826761 | Casa"
+        },
+        "summary": {
+          "selector": ".full-description",
+          "value": "Chalet en Playa Grande con gran parque y excelente distribuciónUbicado en el exclusivo barrio Playa Grande, este chalet ofrece comodidad, funcionalidad y muy buen entorno.En planta baja cuenta con living con ventanal al parque, estar-comedor, cocina, baño completo, lavadero, habitación de servicio y un escritorio o dormitorio adicional. Además, dos dormitorios, uno de ellos en suite.En planta alta se encuentran dos dormitorios más y un baño compartimentado.La propiedad dispone de parque, calefacción por radiadores, ventanas con postigones y rejas con portón eléctrico.Una muy buena opción para quienes buscan espacio y calidad de construcción en una de las mejores zonas de la ciudad."
+        },
+        "neighborhood": {
+          "selector": ".single_property_title p",
+          "value": "Playa Grande"
+        },
+        "address": {
+          "selector": ".single_property_title p",
+          "value": "Quintana 700"
+        },
+        "roomsRaw": {
+          "selector": "Ambientes: + value",
+          "value": "6"
+        },
+        "areaRaw": {
+          "selector": "Cubierta: + value",
+          "value": "205 m²"
+        },
+        "totalAreaRaw": {
+          "selector": "Total: + value",
+          "value": "Total: 684 m²"
+        }
+      }
+    },
+    {
+      "inmobiliaria": "Insabella Propiedades",
+      "direccion": "Alsina 3851 entre Formosa y Matheu",
+      "barrio": "Divino Rostro",
+      "fotoPortada": "https://static.tokkobroker.com/sm_pics/8540624_101573167826767116933709052204419607777922615669612895235372248269632660411012_og.jpg",
+      "metros": null,
+      "metrosTotales": 200,
+      "ambientes": 5,
+      "cochera": "No informado",
+      "superficieTipo": "",
+      "precio": 420000,
+      "moneda": "USD",
+      "link": "https://www.insabellapropiedades.com/p/8540624-Casa-en-Venta-en-Divino-Rostro-Alsina-3851--entre-Formosa-y-Matheu",
+      "fechaExtraccion": "2026-12-04T13:35:56.792Z",
+      "operacion": "Venta",
+      "tipo": "Casa",
+      "titulo": "Casa en Venta en Divino Rostro - Alsina 3851 entre Formosa y Matheu",
+      "resumen": "",
+      "revision": [
+        "metros: missing or uncertain"
+      ],
+      "evidencia": {
+        "totalAreaRaw": {
+          "selector": "#lista_superficies li:contains('Total Construido:')",
+          "value": "Total Construido: 200 m²"
+        },
+        "roomsRaw": {
+          "selector": "#lista_informacion_basica li:contains('Ambientes')",
+          "value": "Ambientes : 5"
+        },
+        "address": {
+          "selector": ".title-address",
+          "value": "Alsina 3851 entre Formosa y Matheu"
+        },
+        "title": {
+          "selector": "meta[property='og:title']::attr(content)",
+          "value": "Casa en Venta en Divino Rostro - Alsina 3851 entre Formosa y Matheu"
+        },
+        "priceRaw": {
+          "selector": "price within matching operation block",
+          "value": "USD420.000"
+        },
+        "neighborhood": {
+          "selector": ".ficha_detalle_item:has(b:contains('Ubicación'))",
+          "value": "Divino Rostro"
+        },
+        "operation": {
+          "selector": "operation block matching property URL",
+          "value": "Venta"
+        },
+        "propertyType": {
+          "selector": ".ficha_detalle_item:has(b:contains('Tipo de Propiedad'))",
+          "value": "Tipo de PropiedadCasa"
+        },
+        "city": {
+          "selector": ".slider-thumb::attr(alt)",
+          "value": "Foto Casa en Venta en Divino Rostro, Mar Del Plata Alsina 3851 entre Formosa y Matheu"
         }
       }
     },

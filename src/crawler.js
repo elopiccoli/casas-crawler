@@ -335,7 +335,7 @@ export function extractDetailListing(html, source, url = "", requestedOperation 
     result.city=commentedLocation[1];result.neighborhood=commentedLocation[2];
     for(const field of ['city','neighborhood'])result.evidence[field]={selector:`property location comment: ${source.locationCommentSelector}`,value:result[field]};
   }
-  for (const field of ["address", "city", "areaRaw", "priceRaw", "propertyType", "title", "roomsRaw"]) {
+  for (const field of ["address", "city", "areaRaw", "priceRaw", "propertyType", "operation", "title", "roomsRaw"]) {
     if (field === "roomsRaw" && source.skipJsonLdRooms) continue;
     if (!result[field] && jsonLdListing[field] && !(field === "priceRaw" && (result.priceAmbiguous || result.priceWithheld))) {
       result[field] = jsonLdListing[field];
@@ -436,21 +436,26 @@ function extractJsonLdListing($, pageUrl = "") {
 
       const offer = node.offers || node.offer || {};
       const images = Array.isArray(node.image) ? node.image : [node.image];
-      const address = typeof node.address === "string"
-        ? node.address
-        : [node.address?.streetAddress, node.address?.addressLocality].filter(Boolean).join(", ");
+      const subject = /RealEstateListing/i.test(type) && /House|Apartment|Residence/i.test(node.about?.["@type"] || "")
+        ? node.about : node;
+      const address = typeof subject.address === "string"
+        ? subject.address
+        : [subject.address?.streetAddress, subject.address?.addressLocality].filter(Boolean).join(", ");
+      const businessFunction = offer.businessFunction || "";
 
       return {
         imageUrl: firstImage(images.flatMap(value => typeof value === "string" ? [value] : [value?.contentUrl, value?.url]), pageUrl),
-        roomsRaw: node.numberOfRooms?.value ?? node.numberOfRooms ?? "",
+        roomsRaw: subject.numberOfRooms?.value ?? subject.numberOfRooms ?? "",
         address: normalizeText(address),
-        city: normalizeText(node.address?.addressLocality),
-        areaRaw: node.floorSize?.value
-          ? (!node.floorSize.unitCode || /^(MTK|M2|m²)$/i.test(node.floorSize.unitCode) ? `${node.floorSize.value} m2` : "")
-          : normalizeText(node.floorSize || node.area || ""),
+        city: normalizeText(subject.address?.addressLocality),
+        areaRaw: subject.floorSize?.value
+          ? (!subject.floorSize.unitCode || /^(MTK|M2|m²)$/i.test(subject.floorSize.unitCode) ? `${subject.floorSize.value} m2` : "")
+          : normalizeText(subject.floorSize || subject.area || ""),
         priceRaw: normalizeText([offer.priceCurrency || node.priceCurrency, offer.price || node.price].filter(Boolean).join(" ")),
         title: normalizeText(node.name),
-        propertyType: /Apartment/i.test(type) ? "Departamento" : /House/i.test(type) ? "Casa" : ""
+        operation: /(?:^|\/)Sell$/i.test(businessFunction) ? "Venta" : /(?:^|\/)LeaseOut$/i.test(businessFunction) ? "Alquiler" : "",
+        propertyType: subject !== node ? normalizeText(subject.name)
+          : /Apartment/i.test(type) ? "Departamento" : /House/i.test(type) ? "Casa" : ""
       };
     }
   }

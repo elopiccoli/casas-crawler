@@ -21,7 +21,6 @@ test("active configuration lists sales up to its published USD limit", async () 
   for (const operation of ["Alquiler", "Alquiler temporario", "Venta / Alquiler", ""]) {
     assert.equal(matchesFilters({ ...listing, operation }, config.filters), false, operation);
   }
-  assert(!config.sources.some(s => /pernice/i.test(s.name)));
   assert(matchesFilters({ ...listing, operation: "Venta", neighborhood: "Lomas de Stella Maris" }, config.filters));
   assert.equal(matchesFilters({ ...listing, operation: "Venta", neighborhood: "Centro" }, config.filters), false);
 });

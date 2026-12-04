@@ -650,3 +650,35 @@ sources:
       propertyType: .ficha_detalle_item:has(b:contains('Tipo de Propiedad'))
     preferConfiguredFields: true
     skipJsonLdRooms: true
+  - name: Pernice Propiedades
+    website: https://www.pernicepropiedades.com/
+    startUrls:
+      - https://www.pernicepropiedades.com/Casas-en-Venta
+    pagination:
+      maxPages: 20
+      pageParam: p
+      firstPage: 2
+      params:
+        o: 2,2
+    listingSelector: a[href^='/p/']
+    publicationUrlRegex: /p/\d+
+    detailFields: {}
+  - name: Insabella Propiedades
+    website: https://www.insabellapropiedades.com/
+    startUrls:
+      - https://www.insabellapropiedades.com/Casas-en-Venta
+    pagination:
+      maxPages: 8
+      pageParam: p
+      firstPage: 2
+      params:
+        o: 2,2
+    listingSelector: a[href^='/p/']
+    publicationUrlRegex: /p/\d+
+    detailFields:
+      area: ".ficha_detalle_item:has(b:contains('Superficie cubierta')), #lista_superficies li:contains('Cubierta:')"
+      totalArea: "#lista_superficies li:contains('Total Construido:')"
+      propertyType: .ficha_detalle_item:has(b:contains('Tipo de Propiedad'))
+      rooms: "#lista_informacion_basica li:contains('Ambientes')"
+    preferConfiguredFields: true
+    skipJsonLdRooms: true

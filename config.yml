@@ -141,20 +141,20 @@ sources:
       summary: meta[name='description']::attr(content), meta[property='og:description']::attr(content), body
     website: https://vapropiedades.com.ar
   - name: Ucci Propiedades
-    notes: Activada con ruta publica /venta. El listado real se carga por API cliente y puede devolver cero en HTML.
+    website: https://www.uccipropiedades.com/
     startUrls:
-      - https://www.uccipropiedades.com/venta/
+      - https://www.uccipropiedades.com/propiedades
     pagination:
-      maxPages: 1
-    listingSelector: a[href]
-    publicationUrlRegex: (propiedad|propiedades|venta|casa|chalet)
+      maxPages: 15
+      pageParam: page
+      firstPage: 2
+    listingSelector: a[href^='/propiedades/']
+    publicationUrlRegex: /propiedades/[0-9a-f-]{36}(?:$|[/?#])
+    detailLabelSelector: p.text-xs.text-gray-500
+    detailLabelValueSelector: p.font-medium
     detailFields:
-      address: meta[name='description']::attr(content), meta[property='og:description']::attr(content), h1, body
-      area: body
-      price: meta[name='description']::attr(content), meta[property='og:description']::attr(content), body
-      propertyType: meta[name='description']::attr(content), meta[property='og:description']::attr(content), h1
-      title: meta[property='og:title']::attr(content), h1, title
-      summary: meta[name='description']::attr(content), meta[property='og:description']::attr(content), body
+      title: h1
+      summary: meta[property='og:description']::attr(content)
   - name: Coste Propiedades
     notes: WordPress/Houzez.
     startUrls:

@@ -81,6 +81,24 @@ test("JSON-LD preserves currency and area units", () => {
   assert.equal(listing.areaM2, 140);
 });
 
+test("a listing reads the address and operation of its own nested property", () => {
+  const html = `<h1>Chalet en Divino Rostro</h1>
+   <div><p class="label">Superficie cubierta</p><p class="value">200 m²</p></div>
+   <div><p class="label">Superficie total</p><p class="value">342 m²</p></div>
+   <script type="application/ld+json">{"@type":"RealEstateListing",
+   "about":{"@type":"House","name":"Chalet","address":{"streetAddress":"Formosa 1600","addressLocality":"Mar del Plata"},"numberOfRooms":5},
+   "offers":{"businessFunction":"https://schema.org/Sell","price":440000,"priceCurrency":"USD"}}</script>`;
+  const url = "https://agency.example/propiedades/123";
+  const fields = extractDetailListing(html, { detailLabelSelector: "p.label", detailLabelValueSelector: "p.value" }, url);
+  const listing = finalizeListing("Example", url, fields);
+  assert.equal(listing.city, "Mar del Plata");
+  assert.equal(listing.operation, "Venta");
+  assert.equal(listing.propertyType, "Chalet");
+  assert.equal(listing.rooms, 5);
+  assert.equal(listing.areaM2, 200);
+  assert.equal(listing.totalAreaM2, 342);
+});
+
 test("JSON-LD skips related properties and never labels square feet as square meters", () => {
   const html = `<script type="application/ld+json">[
     {"@type":"House","url":"https://agency.com/other","offers":{"price":100,"priceCurrency":"USD"}},

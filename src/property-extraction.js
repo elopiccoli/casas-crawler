@@ -72,7 +72,7 @@ export function extractPropertyFields($, source, url = "", requestedOperation = 
     }
   }
   if (source.detailLabelSelector) {
-    const labels = { ambientes: "roomsRaw", cocheras: "parkingRaw", "superficie total": "totalAreaRaw", "superficie cub.": "areaRaw" };
+    const labels = { ambientes: "roomsRaw", cocheras: "parkingRaw", "superficie total": "totalAreaRaw", "superficie cub.": "areaRaw", "superficie cubierta": "areaRaw" };
     for (const element of $(source.detailLabelSelector).toArray()) {
       const label = normalizeText($(element).text()).toLowerCase();
       const field = labels[label];
@@ -80,6 +80,7 @@ export function extractPropertyFields($, source, url = "", requestedOperation = 
       let value = "";
       for (let node = element.nextSibling; node && node.type === "text"; node = node.nextSibling) value += node.data;
       value = normalizeText(value);
+      if (!value && source.detailLabelValueSelector) value = normalizeText($(element).next(source.detailLabelValueSelector).text());
       if (!validField(field, value)) continue;
       result[field] = field === "areaRaw" ? `Cubierta: ${value}` : field === "totalAreaRaw" ? `Total: ${value}` : value;
       result.evidence[field] = { selector: `${source.detailLabelSelector}: ${label} + text`, value: result[field] };
