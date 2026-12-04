@@ -99,6 +99,17 @@ test("a listing reads the address and operation of its own nested property", () 
   assert.equal(listing.totalAreaM2, 342);
 });
 
+test("a configured description fills a generic barrio only when it explicitly locates the property", () => {
+  const source = {
+    detailFields: { summary: "#prop-desc" },
+    descriptionNeighborhoodPattern: "en el corazón del barrio\\s+([^,.;]{1,80})"
+  };
+  const fixture = description => `<div class="ficha_detalle_item"><b>Ubicación</b>Mar Del Plata</div>
+    <div id="prop-desc">${description}</div>`;
+  assert.equal(extractDetailListing(fixture("Casa en el corazón del Barrio Los Troncos."), source).neighborhood, "Los Troncos");
+  assert.equal(extractDetailListing(fixture("Casa a minutos de Los Troncos."), source).neighborhood, "Mar Del Plata");
+});
+
 test("JSON-LD skips related properties and never labels square feet as square meters", () => {
   const html = `<script type="application/ld+json">[
     {"@type":"House","url":"https://agency.com/other","offers":{"price":100,"priceCurrency":"USD"}},

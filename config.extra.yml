@@ -684,3 +684,67 @@ sources:
       rooms: "#lista_informacion_basica li:contains('Ambientes')"
     preferConfiguredFields: true
     skipJsonLdRooms: true
+  - name: Lams Propiedades
+    website: https://www.lams-propiedades.com/
+    startUrls:
+      - https://www.lams-propiedades.com/Casas-en-Venta
+      - https://www.lams-propiedades.com/Terrenos-en-Venta
+    pagination:
+      maxPages: 12
+      pageParam: p
+      firstPage: 2
+      params:
+        o: 2,2
+    listingSelector: a[href^='/p/']
+    publicationUrlRegex: /p/\d+
+    detailFields:
+      area: "#lista_superficies li:contains('Cubierta:'), #lista_superficies li:contains('Terreno:')"
+      propertyType: .ficha_detalle_item:has(b:contains('Tipo de Propiedad'))
+      rooms: "#lista_informacion_basica li:contains('Ambientes')"
+  - name: Arriola Propiedades
+    descriptionNeighborhoodPattern: 'en el corazón del barrio\s+([^,.;]{1,80})'
+    website: https://www.arriolapropiedades.com.ar/
+    startUrls:
+      - https://www.arriolapropiedades.com.ar/Casas-en-Venta
+      - https://www.arriolapropiedades.com.ar/Terrenos-en-Venta
+    pagination:
+      maxPages: 10
+      pageParam: p
+      firstPage: 2
+      params:
+        o: 2,2
+    listingSelector: a[href^='/p/']
+    publicationUrlRegex: /p/\d+
+    detailFields:
+      area: "#lista_superficies li:contains('Cubierta:'), #lista_superficies li:contains('Terreno:')"
+      propertyType: .ficha_detalle_item:has(b:contains('Tipo de Propiedad'))
+      rooms: "#lista_informacion_basica li:contains('Ambientes')"
+      summary: "#prop-desc"
+  - name: Gausachs Propiedades
+    website: https://www.gausachspropiedades.com.ar/
+    startUrls:
+      - https://www.gausachspropiedades.com.ar/
+    format: adincoCatalog
+    realEstateId: 13342
+    propertySlug: gausachs
+    pagination:
+      maxPages: 40
+  - name: Etchegorry Bienes Raíces
+    website: https://www.etchegorrybienesraices.com/
+    startUrls:
+      - https://www.etchegorrybienesraices.com/
+      - https://www.etchegorrybienesraices.com/buscar-casas-en-venta
+      - https://www.etchegorrybienesraices.com/buscar-terrenos-en-venta
+    pagination:
+      maxPages: 1
+    listingSelector: a[href*='/p/']
+    publicationUrlRegex: /p/\d+
+    preferConfiguredFields: true
+    filters:
+      city: null
+    detailFields:
+      title: .single-property-content h2
+      address: .single-property-content .text-address p
+      price: h3.fz40, h3.fz30
+      area: .single-property-content .property-meta span:contains('m²')
+      rooms: .single-property-content .property-meta

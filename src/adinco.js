@@ -49,7 +49,10 @@ export async function crawlAdinco(source, requestConfig, globalFilters, logger) 
       const key = `${item.id}|${item.operation}`;
       if (seen.has(key) || !item.code) continue;
       seen.add(key); discovered++;
-      if (!matchesFilters({ propertyType: item.type }, { propertyTypes: filters.propertyTypes })) continue;
+      if (!matchesFilters({ propertyType: item.type, operation: item.operation }, {
+        propertyTypes: filters.propertyTypes,
+        operation: item.operation ? filters.operation : undefined
+      })) continue;
       const url = new URL(`/${source.propertySlug}-${item.code}`, source.website).href;
       try {
         const detail = await fetch(url, { signal: AbortSignal.timeout(requestConfig.timeoutMs || 20000) });

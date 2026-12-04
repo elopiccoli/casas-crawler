@@ -1,6 +1,6 @@
 import { normalizeText, parseRooms } from "./utils.js";
 import { parkingStatus } from "./parking.js";
-import { parseOperation, urlPath } from "../web/property-fields.js";
+import { neighborhoodIn, parseOperation, urlPath } from "../web/property-fields.js";
 import { firstImage } from "./property-images.js";
 
 const money = /(?:u\$s|u\$d|usd|us\$|\$|ars)\s*\d/i;
@@ -172,6 +172,15 @@ export function extractPropertyFields($, source, url = "", requestedOperation = 
     }
   }
   result.city ||= normalizeText($(".list-info-1a li:contains('Ciudad:'), #Description .list-info-2 li:contains('Ciudad:')").first().text()).replace(/^Ciudad:\s*/i, "");
+  if (source.descriptionNeighborhoodPattern && (!result.neighborhood || /^mar del plata$/i.test(result.neighborhood))) {
+    const description = $("<div>").html(result.summary || "").text();
+    const explicit = description.match(new RegExp(source.descriptionNeighborhoodPattern, "i"));
+    const neighborhood = neighborhoodIn(explicit?.[1]);
+    if (neighborhood) {
+      result.neighborhood = neighborhood;
+      result.evidence.neighborhood = { selector: "Barrio explícito en la descripción de la ficha", value: neighborhood };
+    }
+  }
   if (!result.neighborhood) {
     const description = normalizeText($(".descripcionDeFicha").first().text());
     const labeled = description.match(/(?:Ubicación|Barrio)\s*:\s*([^,.;\n]{1,80})/i);
