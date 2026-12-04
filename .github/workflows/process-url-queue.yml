@@ -1,0 +1,72 @@
+name: Procesar enlaces de la web
+
+on:
+  schedule:
+    - cron: "27 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/process-url-queue.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicaciones-production
+  cancel-in-progress: false
+
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      FIREBASE_PROJECT: casas-crawler
+      FIREBASE_DATABASE: casas-crawler-default-rtdb
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Consultar enlaces pendientes
+        id: pending
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          set -euo pipefail
+          umask 077
+          test -n "$FIREBASE_SERVICE_ACCOUNT"
+          printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$RUNNER_TEMP/firebase.json"
+          export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/firebase.json"
+          npx --yes firebase-tools@15.33.0 database:get /solicitudes --project "$FIREBASE_PROJECT" --instance "$FIREBASE_DATABASE" --order-by estado --equal-to '"pendiente"' --limit-to-first 4 --output "$RUNNER_TEMP/pending.json" --non-interactive
+          if jq -e 'type == "object" and length > 0' "$RUNNER_TEMP/pending.json" >/dev/null; then
+            echo "has_pending=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Procesar los enlaces
+        if: steps.pending.outputs.has_pending == 'true'
+        run: |
+          npm ci
+          node scripts/process-url-queue.mjs "$RUNNER_TEMP/pending.json" "$RUNNER_TEMP/statuses.json"
+      - name: Publicar los avisos y actualizar el estado
+        if: steps.pending.outputs.has_pending == 'true'
+        run: |
+          set -euo pipefail
+          export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/firebase.json"
+          if ! git diff --quiet -- web/publicaciones.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add web/publicaciones.json
+            git commit -m "Procesar enlaces de la web [skip ci]"
+            git pull --rebase origin master
+            git push origin HEAD:master
+            npx --yes firebase-tools@15.33.0 deploy --only hosting --project "$FIREBASE_PROJECT" --non-interactive
+          fi
+          if jq -e 'length > 0' "$RUNNER_TEMP/statuses.json" >/dev/null; then
+            npx --yes firebase-tools@15.33.0 database:update /solicitudes "$RUNNER_TEMP/statuses.json" --project "$FIREBASE_PROJECT" --instance "$FIREBASE_DATABASE" --force --non-interactive
+          fi
+      - name: Quitar credenciales temporales
+        if: always()
+        run: rm -f "$RUNNER_TEMP/firebase.json"

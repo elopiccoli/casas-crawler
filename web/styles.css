@@ -62,6 +62,9 @@ p {
   border-radius: 6px;
   text-decoration: none;
   font-weight: 700;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
 }
 
 .run-workflow {
@@ -77,6 +80,21 @@ p {
   color: var(--accent);
   background: var(--panel);
 }
+
+.request-dialog {
+  width: min(440px, calc(100% - 28px));
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--text);
+}
+
+.request-dialog::backdrop { background: #18202a80; }
+.request-dialog form { display: grid; gap: 14px; }
+.request-dialog h2 { margin: 0; font-size: 20px; }
+.request-status { color: var(--muted); font-size: 14px; }
+.request-status:empty { display: none; }
+.request-dialog button:disabled { opacity: .6; cursor: wait; }
 
 main {
   width: min(1120px, 100%);

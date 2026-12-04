@@ -355,6 +355,7 @@ async function fetchHtml(url, requestConfig, listingRequest) {
         method: "POST",
         body: new URLSearchParams({ ...listingRequest.form, ...Object.fromEntries(new URL(url).searchParams) })
       } : {}),
+      redirect: requestConfig.rejectRedirects ? "error" : "follow",
       signal: controller.signal,
       headers: {
         "user-agent": requestConfig.userAgent || "Mozilla/5.0 (compatible; CasasCrawler/0.1)",

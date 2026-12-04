@@ -45,7 +45,9 @@ El filtro **Superficie mínima (m²)** usa el mayor valor entre la superficie cu
 
 ### Agregar URLs sin recorrer las anteriores
 
-En la web, **Agregar URLs** abre la accion de GitHub correspondiente. Con tu sesion de GitHub iniciada, elegi **Run workflow**, pega una o varias URLs separadas por espacios o comas y selecciona **Inmobiliarias** (sitio o listado) o **Publicaciones** (fichas individuales).
+En la web, **Agregar URL** abre un formulario donde podés pegar el enlace de una inmobiliaria o un aviso sin iniciar sesión. Los pedidos se procesan cada hora. El formulario muestra el estado del último pedido desde el mismo navegador. Las inmobiliarias o rutas nuevas se marcan para revisión. **Recargar listado** vuelve a leer los avisos publicados.
+
+El flujo manual con **Run workflow** sigue disponible en GitHub para incorporar nuevas fuentes. Acepta una o varias URLs separadas por espacios o comas, de **Inmobiliarias** o **Publicaciones**.
 
 La accion consulta solo esas fuentes, combina sus publicaciones con las que estan publicadas y conserva las anteriores. Una misma URL y operacion se actualiza sin duplicarse. Las nuevas fuentes con resultados se guardan en `config.extra.yml` para las actualizaciones completas futuras. El Excel combinado se descarga desde el artifact **publicaciones-incrementales** de esa ejecucion.
 

@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Casas Mar del Plata</title>
-    <link rel="stylesheet" href="styles.css?v=listado-por-paginas">
+    <link rel="stylesheet" href="styles.css?v=solicitudes">
   </head>
   <body>
     <header class="topbar">
@@ -13,20 +13,8 @@
         <p id="status">Cargando publicaciones...</p>
       </div>
       <nav class="header-actions" aria-label="Acciones">
-        <a
-          class="refresh"
-          href="https://github.com/elopiccoli/casas-crawler/actions/workflows/add-urls.yml"
-          target="_blank"
-          rel="noopener noreferrer"
-          title="Agregar inmobiliarias o publicaciones sin recorrer las fuentes anteriores"
-        >Agregar URLs</a>
-        <a
-          class="run-workflow"
-          href="https://github.com/elopiccoli/casas-crawler/actions/workflows/deploy-firebase.yml"
-          target="_blank"
-          rel="noopener noreferrer"
-          title="Abrir GitHub Actions para iniciar una actualización"
-        >Actualizar</a>
+        <button class="run-workflow" id="openRequest" type="button">Agregar URL</button>
+        <button class="refresh" id="reloadCatalog" type="button">Recargar listado</button>
         <a class="refresh" href="./publicaciones.json" target="_blank" rel="noopener noreferrer">JSON</a>
       </nav>
     </header>
@@ -101,6 +89,28 @@
       <button id="showMore" class="show-more" type="button" hidden>Mostrar más</button>
     </main>
 
+    <dialog id="requestDialog" class="request-dialog" aria-labelledby="requestTitle">
+      <form id="urlRequestForm">
+        <h2 id="requestTitle">Agregar una inmobiliaria o un aviso</h2>
+        <label>
+          Enlace
+          <input id="requestUrl" type="text" inputmode="url" maxlength="1024" placeholder="https://…" required>
+        </label>
+        <label>
+          Tipo de enlace
+          <select id="requestType">
+            <option value="inmobiliaria">Web de una inmobiliaria</option>
+            <option value="publicacion">Aviso de una propiedad</option>
+          </select>
+        </label>
+        <div class="header-actions">
+          <button class="run-workflow" id="submitRequest" type="submit">Enviar enlace</button>
+          <button class="refresh" id="closeRequest" type="button">Cerrar</button>
+        </div>
+        <p class="request-status" id="requestStatus" role="status"></p>
+      </form>
+    </dialog>
     <script type="module" src="app.js?v=superficie-maxima"></script>
+    <script type="module" src="url-requests.js?v=1"></script>
   </body>
 </html>

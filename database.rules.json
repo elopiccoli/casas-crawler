@@ -1,0 +1,29 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "solicitudes": {
+      ".indexOn": ["estado"],
+      "$id": {
+        ".read": "$id.matches(/^[a-f0-9]{32}$/)",
+        ".write": "$id.matches(/^[a-f0-9]{32}$/) && !data.exists() && newData.exists()",
+        ".validate": "newData.hasChildren(['url', 'tipo', 'estado', 'creado']) && newData.getPriority() === null",
+        "url": {
+          ".validate": "newData.isString() && newData.val().length <= 1024 && newData.val().beginsWith('https://') && !newData.val().contains('?') && !newData.val().contains('#')"
+        },
+        "tipo": {
+          ".validate": "newData.val() === 'inmobiliaria' || newData.val() === 'publicacion'"
+        },
+        "estado": {
+          ".validate": "newData.val() === 'pendiente'"
+        },
+        "creado": {
+          ".validate": "newData.isNumber() && newData.val() === now"
+        },
+        "$otro": {
+          ".validate": false
+        }
+      }
+    }
+  }
+}
