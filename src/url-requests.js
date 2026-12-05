@@ -9,7 +9,9 @@ export function sourceForUrlRequest(config, request) {
 
   for (const source of config.sources) {
     if (source.enabled === false) continue;
-    const knownUrls = [source.website, source.siteUrl, ...(source.startUrls || []), ...(source.detailUrls || [])]
+    const lookup = source.profilePath ? [source.website]
+      : [source.website, source.siteUrl, ...(source.startUrls || []), ...(source.detailUrls || [])];
+    const knownUrls = lookup
       .filter(Boolean).map(url => new URL(url));
     const known = knownUrls.find(url => url.protocol === "https:" && domain(url) === domain(input));
     if (!known) continue;

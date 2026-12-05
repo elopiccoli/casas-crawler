@@ -748,3 +748,25 @@ sources:
       price: h3.fz40, h3.fz30
       area: .single-property-content .property-meta span:contains('m²')
       rooms: .single-property-content .property-meta
+  - name: López Bisoglio y Oyarbide
+    website: https://lopezbisoglioyoyarbide.com.ar/
+    profilePath: /agente/lopez-bisoglio-oyarbide-2ac8-ac5f-cbc2af1a-987caf1287d9-45ac
+    startUrls:
+      - https://www.icasas.com.ar/agente/lopez-bisoglio-oyarbide-2ac8-ac5f-cbc2af1a-987caf1287d9-45ac
+    pagination:
+      maxPages: 12
+      nextSelector: link[rel='next']
+    listingSelector: .vivienda-item
+    linkSelector: a[href^='/inmueble/']
+    publicationUrlRegex: /inmueble/[^/?#]+
+    prefilterCards: true
+    includeCover: false
+    fields:
+      title: h2.title
+      city: h2.title
+      price: .price
+    detailFields:
+      title: h1
+      city: .location_info
+      price: .price
+      area: .details_list .dimensions

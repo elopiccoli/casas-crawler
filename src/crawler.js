@@ -144,9 +144,12 @@ async function crawlSource(source, requestConfig, globalFilters, logger) {
   }
 
   logger?.(`  ${source.name}: ${detailUrls.size} fichas por revisar`);
+  const filters = mergeFilters(globalFilters, source.filters || {});
   let checked = 0;
   for (const cardListing of detailUrls.values()) {
     const { url, requestedOperation } = cardListing;
+    if (source.prefilterCards && !(source.detailUrls || []).includes(url)
+      && !matchesFilters(finalizeListing(source.name, url, cardListing), { ...filters, operation: undefined })) continue;
     const detailListing = await crawlDetail(url, source, requestConfig, requestedOperation).catch((error) => {
       logger?.(`  ${source.name}: ficha ${url}: ${error.message}`);
       return { error: error.message };
@@ -155,13 +158,15 @@ async function crawlSource(source, requestConfig, globalFilters, logger) {
       logger?.(`  ${source.name}: límite temporal de consultas; se detiene esta fuente y se conservan ${listings.length} publicaciones obtenidas.`);
       break;
     }
+    if (source.profilePath && detailListing.error) continue;
 
     const listing = finalizeListing(source.name, url, {
       ...cardListing,
-      ...emptyToFallback(detailListing, cardListing)
+      ...emptyToFallback(detailListing, cardListing),
+      ...(source.includeCover === false ? { imageUrl: null } : {})
     });
 
-    if ((source.detailUrls || []).includes(url) || matchesFilters(listing, mergeFilters(globalFilters, source.filters || {}))) {
+    if ((source.detailUrls || []).includes(url) || matchesFilters(listing, filters)) {
       listings.push(listing);
     }
 
@@ -316,6 +321,9 @@ async function crawlDetail(url, source, requestConfig, requestedOperation) {
 
 export function extractDetailListing(html, source, url = "", requestedOperation = "") {
   const $ = cheerio.load(html);
+  if (source.profilePath && !$("a[href]").toArray().some(link => $(link).attr("href") === source.profilePath)) {
+    throw new Error("La publicación no identifica el perfil público de la inmobiliaria");
+  }
   const jsonLdListing = extractJsonLdListing($, url);
   // Some catalog templates retain the property's location breadcrumb in an
   // HTML comment beside its own heading, rather than in a visible element.
